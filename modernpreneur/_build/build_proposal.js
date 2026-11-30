@@ -1,4 +1,4 @@
-// Membuat proposal docx Modernpreneur versi 3 (versi 2 ditambah visual SVG di ringkasan). Arsip: build_proposal_v1.js, build_proposal_v2.js
+// Membuat proposal docx Modernpreneur versi 4 (biaya per peserta, tim ramping, pembanding harga, nilai waktu Mas Putra). Arsip: build_proposal_v1.js sampai build_proposal_v3.js
 // Semua angka anggaran dan proyeksi dihitung di berkas ini. Ringkasan hitungan dicetak ke layar untuk catatan tim.
 const fs = require("fs");
 const path = require("path");
@@ -133,43 +133,53 @@ const FASE0 = [
   ["Keputusan", "Laporan validasi dan bahan rapat keputusan", 1, "paket", 1000000, "J"],
   ["Lintas tahap", "Manajer proyek (Desember 2026 sampai awal Januari 2027)", 0.25, "orang-bulan", 10000000, "J"],
 ];
+// v4: baris bertanda fungsi di kolom ke-7 dihitung per peserta (n). Tabel anggaran menampilkan volume pada kapasitas penuh.
+// v4: jasa tim dirampingkan, lihat 04-CATATAN-TIM.md bagian 9.
+const TIM_W = 8; // tim dan cadangan yang ikut makan di workshop: MC, 4 kru, manajer proyek, dokumentasi, pembicara
+const TIM_C = 3; // tim di setiap pertemuan coaching: kru, manajer proyek atau dokumentasi, coach
+const KAP_W = 40, KAP_C = 12;
 const FASE1 = [
   ["Persiapan", "Rancangan workshop: alur, jadwal acara, halaman pendaftaran", 1, "paket", 2000000, "J"],
   ["Persiapan", "Penyusunan buku kerja peserta dari materi Mas Putra", 1, "paket", 3000000, "J"],
   ["Pemasaran dan penjualan", "Pengelolaan iklan dan laporan penjualan", 1, "bulan", 1500000, "J"],
   ["Pemasaran dan penjualan", "Dana iklan Meta, sasaran Jabodetabek", 1, "paket", 3000000, "L"],
-  ["Pemasaran dan penjualan", "Desain konten promosi", 1, "paket", 2000000, "J"],
-  ["Pemasaran dan penjualan", "Admin penjualan dan layanan peserta lewat WhatsApp", 0.5, "orang-bulan", 6000000, "J"],
+  ["Pemasaran dan penjualan", "Desain konten promosi, memakai ulang bahan Fase 0", 1, "paket", 1000000, "J"],
+  ["Pemasaran dan penjualan", "Admin penjualan dan layanan peserta lewat WhatsApp", 0.25, "orang-bulan", 6000000, "J"],
   ["Pemasaran dan penjualan", "Kemitraan komunitas dan masjid kantor (10 mitra dihubungi)", 1, "paket", 1000000, "J"],
-  ["Hari acara", "Paket meeting sehari penuh: ruang, 2 rehat kopi, 1 makan (40 peserta, 10 tim dan cadangan)", 50, "orang", 350000, "L"],
-  ["Hari acara", "Buku kerja dan perlengkapan peserta", 40, "set", 75000, "L"],
+  ["Hari acara", `Paket meeting sehari penuh: ruang, 2 rehat kopi, 1 makan. Dihitung per peserta ditambah ${TIM_W} tim`, KAP_W + TIM_W, "orang", 350000, "L", (n) => n + TIM_W],
+  ["Hari acara", "Buku kerja dan perlengkapan peserta, dihitung per peserta", KAP_W, "set", 75000, "L", (n) => n],
   ["Hari acara", "X-banner 60 x 160 cm", 2, "unit", 150000, "L"],
-  ["Hari acara", "MC", 1, "acara", 1500000, "J"],
-  ["Hari acara", "Kru: registrasi, logistik, operator, pendamping peserta", 5, "orang-hari", 350000, "J"],
+  ["Hari acara", "MC", 1, "acara", 750000, "J"],
+  ["Hari acara", "Kru: registrasi, logistik, operator, pendamping peserta", 4, "orang-hari", 350000, "J"],
   ["Hari acara", "Dokumentasi foto, video sorotan, 5 reels", 1, "paket", 3000000, "L"],
   ["Hari acara", "Transport lokal tim dan kebutuhan hari acara", 1, "hari acara", 300000, "J"],
   ["Setelah acara", "Survei peserta, rekap data hadir dan sumber pendaftar", 1, "paket", 1000000, "J"],
-  ["Lintas tahap", "Manajer proyek (Januari 2027)", 0.4, "orang-bulan", 10000000, "J"],
+  ["Lintas tahap", "Manajer proyek (Januari 2027)", 0.3, "orang-bulan", 10000000, "J"],
 ];
 const FASE2 = [
   ["Persiapan", "Rancangan program coaching kelompok", 1, "paket", 2000000, "J"],
   ["Persiapan", "Penyusunan buku kerja coaching", 1, "paket", 3000000, "J"],
-  ["Pemasaran dan penjualan", "Desain konten promosi coaching", 1, "paket", 2000000, "J"],
+  ["Pemasaran dan penjualan", "Desain konten promosi coaching, memakai ulang templat workshop", 1, "paket", 1000000, "J"],
   ["Pemasaran dan penjualan", "Admin penjualan dan layanan peserta", 0.25, "orang-bulan", 6000000, "J"],
-  ["Hari acara", "Paket meeting sehari penuh (12 peserta, 3 tim, 3 pertemuan)", 45, "orang-hari", 350000, "L"],
-  ["Hari acara", "Buku kerja coaching", 12, "set", 75000, "L"],
-  ["Hari acara", "Kru (2 orang, 3 pertemuan)", 6, "orang-hari", 350000, "J"],
+  ["Hari acara", `Paket meeting sehari penuh, 3 pertemuan. Dihitung per peserta ditambah ${TIM_C} tim`, (KAP_C + TIM_C) * 3, "orang-hari", 350000, "L", (n) => (n + TIM_C) * 3],
+  ["Hari acara", "Buku kerja coaching, dihitung per peserta", KAP_C, "set", 75000, "L", (n) => n],
+  ["Hari acara", "Kru (1 orang, 3 pertemuan)", 3, "orang-hari", 350000, "J"],
   ["Hari acara", "Dokumentasi foto pertemuan pertama", 1, "paket", 1500000, "L"],
   ["Hari acara", "Transport lokal tim dan kebutuhan hari acara", 3, "hari acara", 300000, "J"],
   ["Setelah acara", "Survei peserta dan rekap data", 1, "paket", 1000000, "J"],
   ["Setelah acara", "Admin grup pendampingan selama 6 minggu", 1, "paket", 1500000, "J"],
   ["Setelah acara", "Laporan program dan usulan putaran berikutnya", 1, "paket", 2500000, "J"],
-  ["Lintas tahap", "Manajer proyek (Februari sampai Juni 2027)", 0.4, "orang-bulan", 10000000, "J"],
+  ["Lintas tahap", "Manajer proyek (Februari sampai Juni 2027)", 0.3, "orang-bulan", 10000000, "J"],
 ];
 const sum = (rows, jenis) => rows.filter((r) => !jenis || r[5] === jenis).reduce((a, r) => a + r[2] * r[4], 0);
+const biayaN = (rows, jenis, n) => rows.filter((r) => r[5] === jenis).reduce((a, r) => a + (r[6] ? r[6](n) : r[2]) * r[4], 0);
 const F0L = sum(FASE0, "L"), F0J = sum(FASE0, "J");
+// nilai pada kapasitas penuh (dipakai di tabel anggaran dan sebagai batas atas)
 const F1L = sum(FASE1, "L"), F1J = sum(FASE1, "J"), F1D = F1L + F1J, F1T = F1D * (1 + FEE);
 const F2L = sum(FASE2, "L"), F2J = sum(FASE2, "J"), F2D = F2L + F2J, F2T = F2D * (1 + FEE);
+// nilai menurut jumlah peserta
+const L1 = (n) => biayaN(FASE1, "L", n), T1 = (n) => (L1(n) + F1J) * (1 + FEE);
+const L2 = (n) => biayaN(FASE2, "L", n), T2 = (n) => (L2(n) + F2J) * (1 + FEE);
 
 const HARGA = {
   W: { nama: "Workshop sehari", normal: 1500000, awal: 1200000, tandaJadi: 250000 },
@@ -178,32 +188,37 @@ const HARGA = {
 const avg = (k) => (HARGA[k].normal + HARGA[k].awal) / 2; // asumsi separuh pembeli memakai harga kursi prioritas
 const bersih1 = (k) => avg(k) * (1 - PLATFORM);
 const rev = (k, n) => n * bersih1(k);
-const impas = (biaya, k) => Math.ceil(biaya / bersih1(k));
+const cari = (f, max) => { for (let n = 1; n <= max; n++) if (f(n)) return n; return 999; };
 const BE = {
-  W_uang: impas(F1L, "W"), W_penuh: impas(F1T, "W"),
-  C_uang: impas(F2L, "C"), C_penuh: impas(F2T, "C"),
+  W_uang: cari((n) => rev("W", n) >= L1(n), 200), W_penuh: cari((n) => rev("W", n) >= T1(n), 200),
+  C_uang: cari((n) => rev("C", n) >= L2(n), 50), C_penuh: cari((n) => rev("C", n) >= T2(n), 50),
 };
 const GATE = { W_lanjut: 25, W_ubah: 15, minat_lanjut: 170, minat_ubah: 100, C_lanjut: 5, C_ubah: 3, Cminat_lanjut: 15, Cminat_ubah: 8 };
+// jam kerja Mas Putra dan honor narasumber pembanding (STANDAR-HARGA.md bagian 4A, standar Rp 1.000.000 per jam)
+const JAM = { F0: 8, F1: 18, F2: 24 };
+const HONOR_STANDAR = 1000000;
 
 function skenario(nW, nC) {
-  const h1 = nW ? rev("W", nW) - F1T : 0;
-  const h2 = nC ? rev("C", nC) - F2T : 0;
+  const h1 = nW ? rev("W", nW) - T1(nW) : 0;
+  const h2 = nC ? rev("C", nC) - T2(nC) : 0;
   const labaProgram = -F0L + h1 + h2;
   const bagi = labaProgram > 0 ? labaProgram * BAGI_HASIL : 0;
   const mp = labaProgram - bagi;
-  const sb = -F0J + (nW ? F1D * FEE : 0) + (nC ? F2D * FEE : 0) + bagi; // dibanding tarif jasa penuh
-  return { nW, nC, h1, h2, labaProgram, bagi, mp, sb, pendapatan: rev("W", nW) + rev("C", nC) };
+  const fee = (nW ? (L1(nW) + F1J) * FEE : 0) + (nC ? (L2(nC) + F2J) * FEE : 0);
+  const sb = -F0J + fee + bagi; // dibanding tarif jasa penuh
+  const jam = JAM.F0 + (nW ? JAM.F1 : 0) + (nC ? JAM.F2 : 0);
+  const bayar = F0L + (nW ? T1(nW) : 0) + (nC ? T2(nC) : 0);
+  return { nW, nC, h1, h2, labaProgram, bagi, mp, sb, jam, perJam: mp / jam, bayar, pendapatan: rev("W", nW) + rev("C", nC) };
 }
 const SK = {
-  "Berhenti di Fase 0": { ...skenario(0, 0), mp: -F0L, sb: -F0J },
+  "Berhenti di Fase 0": { ...skenario(0, 0), mp: -F0L, sb: -F0J, perJam: -F0L / JAM.F0 },
   "Batas bawah": skenario(GATE.W_lanjut, 0),
   Dasar: skenario(30, 7),
   Optimis: skenario(40, 10),
 };
-// program impas penuh bila workshop 30 orang: berapa kursi coaching
-const impasCoaching30 = (() => { for (let n = 1; n <= 12; n++) if (skenario(30, n).labaProgram >= 0) return n; return 99; })();
+const impasCoaching30 = cari((n) => skenario(30, n).labaProgram >= 0, 12);
 
-console.log(JSON.stringify({ F0L, F0J, F1L, F1J, F1D, F1T, F2L, F2J, F2D, F2T, BE, impasCoaching30,
+console.log(JSON.stringify({ F0L, F0J, F1L, F1J, F1D, F1T, F2L, F2J, F2D, F2T, BE, impasCoaching30, L1_25: L1(25), T1_25: T1(25),
   SK: Object.fromEntries(Object.entries(SK).map(([k, v]) => [k, Object.fromEntries(Object.entries(v).map(([a, b]) => [a, Math.round(b)]))])) }, null, 1));
 
 // =====================================================================
@@ -226,7 +241,7 @@ const cover = [
           new Paragraph({ spacing: { after: 2200 }, border: { bottom: { style: BorderStyle.SINGLE, size: 24, color: GOLD, space: 14 } }, children: [new TextRun({ text: "Mulai dari validasi bersama. Biaya besar baru keluar setelah pendaftar melewati titik impas", font: FONT, size: 24, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Disiapkan untuk Mas Putra, Founder Modernpreneur", font: FONT, size: 22, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Diajukan oleh Sanggabiz", font: FONT, bold: true, size: 22, color: "FFFFFF" })] }),
-          new Paragraph({ children: [new TextRun({ text: "Versi 3, 30 November 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
+          new Paragraph({ children: [new TextRun({ text: "Versi 4, 30 November 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
         ],
       })],
     })],
@@ -255,22 +270,27 @@ const S = SK.Dasar, SB0 = SK["Berhenti di Fase 0"], SBB = SK["Batas bawah"], SO 
 // ---------- Ringkasan (v3: visual SVG dengan PNG cadangan, dibuat oleh visual.js) ----------
 const V = require("./visual");
 const visSpecs = {
-  "v0-keadaan-lapangan": V.keadaanLapangan(),
+  "v0-keadaan-lapangan": V.keadaanLapangan([
+    ["11.073", "followers di Jabodetabek", "Empat kali Bandung, kota berikutnya"],
+    ["74 persen", "followers berusia 25 - 44 tahun", "Usia karyawan dan profesional"],
+    ["Rp 0,6 - 4 juta", "workshop sehari di Jakarta", "Personal branding 8 jam Rp 4 juta"],
+    ["Rp 15 - 17 juta", "program pendampingan premium", "Coaching kita Rp 8 - 10 juta"],
+  ]),
   "v1-alur-dan-titik-keputusan": V.alur({
-    f0: `${jt(F0L)} (iklan)`, f1: jt(F1T), f2: jt(F2T), bagi: `${Math.round(BAGI_HASIL * 100)} persen`,
+    f0: `${jt(F0L)} (iklan)`, f1: `sampai ${jt(F1T)}`, f2: `sampai ${jt(F2T)}`, bagi: `${Math.round(BAGI_HASIL * 100)} persen`,
     g1: [`${GATE.W_lanjut} atau lebih`, `${GATE.W_ubah} - ${GATE.W_lanjut - 1}`, `di bawah ${GATE.W_ubah}`],
     g2: [`${GATE.C_lanjut} atau lebih`, `${GATE.C_ubah} - ${GATE.C_lanjut - 1}`, `di bawah ${GATE.C_ubah}`],
   }),
   "v2-siapa-keluar-apa": V.siapaKeluar({
     mp: [
       { orang: "Mas Putra sekitar 8 jam, tim sekitar 4 jam", uang: `${jt(F0L)} untuk uji iklan` },
-      { orang: "Mas Putra 1 hari acara dan sekitar 10 jam persiapan", uang: `${jt(F1T)}, sebagian besar dari uang tiket` },
-      { orang: "Mas Putra 3 hari pertemuan dan grup 6 minggu", uang: `${jt(F2T)}, sebagian besar dari uang coaching` },
+      { orang: "Mas Putra 1 hari acara dan sekitar 10 jam persiapan", uang: `${jt(T1(30))} bila 30 peserta, dibayar dari uang tiket` },
+      { orang: "Mas Putra 3 hari pertemuan dan grup 6 minggu", uang: `${jt(T2(7))} bila 7 peserta, dibayar dari uang coaching` },
     ],
     sb: [
       { orang: "Sekitar 1 orang-bulan dari 5 peran", uang: `Rp 0 tunai. Waktu tim ${jt(F0J)} tidak ditagih` },
-      { orang: "Sekitar 1,2 orang-bulan, MC, 5 kru hari acara", uang: `Menerima ${jt(F1T)}, lalu membayar vendor ${jt(F1L)}` },
-      { orang: "Sekitar 0,9 orang-bulan, 2 kru tiap pertemuan", uang: `Menerima ${jt(F2T)}, lalu membayar vendor ${jt(F2L)}` },
+      { orang: "Sekitar 1 orang-bulan, MC, 4 kru hari acara", uang: `Menerima ${jt(T1(30))}, lalu membayar vendor ${jt(L1(30))}` },
+      { orang: "Sekitar 0,8 orang-bulan, 1 kru tiap pertemuan", uang: `Menerima ${jt(T2(7))}, lalu membayar vendor ${jt(L2(7))}` },
     ],
   }),
   "v3-hasil-tiap-pihak": V.hasil({
@@ -291,7 +311,8 @@ const visSpecs = {
     ],
     c: [
       { n: BE.C_uang, lab: "impas vendor", c: "#B7791F" },
-      { n: BE.C_penuh, lab: "impas penuh dan batas lanjut", c: "#B42318" },
+      { n: BE.C_penuh, lab: "impas penuh", c: "#B42318" },
+      { n: GATE.C_lanjut, lab: "batas lanjut", c: "#1F7A4D" },
       { n: 7, lab: "skenario dasar", c: NAVY_HEX },
     ],
   }),
@@ -303,6 +324,7 @@ function visImg(vis, name) {
     fallback: { type: "png", data: fs.readFileSync(v.png) },
   })] });
 }
+const rbJam = (v) => (v < 0 ? "minus " : "") + "Rp " + rp(Math.round(Math.abs(v) / 10000) * 10000);
 const tanya = (judul, inti) => [h3(judul), p(inti, { after: 60, run: { bold: true, size: 18 } })];
 function buatRingkasan(vis) {
   return [
@@ -314,9 +336,9 @@ function buatRingkasan(vis) {
     visImg(vis, "v1-alur-dan-titik-keputusan"),
     ...tanya("Keluar berapa, oleh siapa", `Fase 0 hanya ${jt(F0L)} uang Modernpreneur dan waktu tim Sanggabiz. Uang besar baru keluar setelah lolos titik keputusan.`),
     visImg(vis, "v2-siapa-keluar-apa"),
-    ...tanya("Dapat berapa", `Bila berhenti di Fase 0, Modernpreneur hanya kehilangan ${jt(-SB0.mp)}. Kerugian terbesar setelah lolos Fase 0 sekitar ${jt(-SBB.mp)}. Laba datang bila coaching terisi.`),
+    ...tanya("Dapat berapa", `Skenario dasar: Modernpreneur ${jt(S.mp)}, setara ${rbJam(S.perJam)} per jam waktu Mas Putra. Bila berhenti di Fase 0, Modernpreneur hanya kehilangan ${jt(-SB0.mp)}. Kerugian terbesar setelah lolos Fase 0 sekitar ${jt(-SBB.mp)}.`),
     visImg(vis, "v3-hasil-tiap-pihak"),
-    ...tanya("Titik impas", `Workshop menutup biaya vendornya mulai ${BE.W_uang} peserta. Program impas penuh bila workshop terisi 30 dan coaching ${impasCoaching30}.`),
+    ...tanya("Titik impas", `Workshop menutup biaya vendornya mulai ${BE.W_uang} peserta dan biaya penuhnya mulai ${BE.W_penuh} peserta. Program impas penuh bila workshop terisi 30 dan coaching ${impasCoaching30}.`),
     visImg(vis, "v4-titik-impas"),
     p("Harga program high-ticket Modernpreneur yang sudah berjalan adalah angka terpenting yang belum kami terima, karena menentukan harga coaching.", { before: 80, run: { size: 17 } }),
     h3("Keputusan yang kami minta"),
@@ -346,12 +368,14 @@ const bab1 = [
     "Satu acara di Jakarta bisa dijangkau dari seluruh Jabodetabek lewat KRL dan MRT.",
   ]),
   h2("1.3 Harga kelas serupa di Jakarta"),
-  table([2300, 4300, 3038], ["Jenis", "Contoh", "Harga"], [
-    ["Seminar", "Sekolah Seller Jakarta Pusat, KONEK 2025, Indonesia Summit 2026, Hijrahfest Ramadan", "Rp 97 ribu - 350 ribu"],
-    ["Workshop sehari", "Remote Skills Academy offline workshop", "Rp 599 ribu - 999 ribu"],
-    ["Kelas coach dan personal branding", "NCA NLP Coaching Workshop, Certrova Trainerpreneur, SITRA ITS Personal Branding, Berkarya Training", "Rp 2,5 juta - 6,5 juta"],
-    ["Program premium", "Program NextLevel, Smart Business Coach, private workshop iklan", "Rp 15 juta - 17 juta"],
+  table([2300, 3500, 1900, 1938], ["Jenis", "Contoh", "Harga", "Pembanding untuk"], [
+    ["Seminar", "Sekolah Seller Jakarta Pusat, KONEK 2025, Indonesia Summit 2026, Hijrahfest Ramadan", "Rp 97 ribu - 350 ribu", "Tidak dipakai"],
+    ["Workshop sehari", "Remote Skills Academy offline workshop (satu contoh, halaman belum terkonfirmasi)", "Rp 599 ribu - 999 ribu", "Workshop"],
+    ["Personal branding 8 jam", "SITRA ITS Personal Branding Accelerator, offline", "Rp 4 juta", "Workshop"],
+    ["Kelas untuk menjadi coach atau trainer", "NCA NLP Coaching Workshop, Certrova Trainerpreneur, 2 - 3 hari bersertifikat", "Rp 2,5 juta - 5,5 juta", "Bukan pembanding. Produknya berbeda"],
+    ["Program pendampingan premium", "Program NextLevel, Smart Business Coach, private workshop iklan", "Rp 15 juta - 17 juta", "Coaching"],
   ], { firstBold: true }),
+  p(`Posisi harga kita. Workshop ${fmt(HARGA.W.awal)} - ${fmt(HARGA.W.normal)} berada di antara workshop sehari biasa dan kelas personal branding 8 jam, karena kelasnya terbatas 40 orang, ada buku kerja, dan peserta pulang membawa penawaran yang sudah diuji. Coaching ${fmt(HARGA.C.awal)} - ${fmt(HARGA.C.normal)} dibandingkan dengan program pendampingan, bukan dengan kelas untuk menjadi coach, karena isinya pendampingan sampai peserta mendapat klien. Harganya di bawah program pendampingan premium. Kedua harga belum diuji ke audiens. Survei Fase 0 dan kursi prioritas mengujinya.`, { before: 80 }),
   p("Sumber semua contoh di rujukan [8]. Kami belum menemukan kelas tatap muka bertema monetisasi keahlian untuk profesional Muslim di Jakarta yang mencantumkan harga terbuka.", { before: 60, run: { size: 16, color: MUTED } }),
   h2("1.4 Cara pemain lain memulai"),
   table([2300, 7338], ["Pemain", "Yang mereka lakukan"], [
@@ -369,16 +393,16 @@ const bab2 = [
   h2("2.1 Alur"),
   table([1500, 2700, 2700, 2738], ["Fase", "Yang terjadi", "Uang yang keluar", "Titik keputusan"], [
     ["Fase 0\n7 Des - 9 Jan", "Survei, pendaftaran minat, kursi prioritas dengan tanda jadi, uji iklan. Tempat belum dipesan", `Modernpreneur ${fmt(F0L)} untuk iklan. Sanggabiz waktu tim, tidak ditagih`, "Rapat Senin 11 Januari 2027"],
-    ["Fase 1\n11 - 30 Jan", "Penjualan sisa kursi, workshop sehari Sabtu 30 Januari 2027, penawaran coaching di akhir workshop", `${fmt(F1T)}, sebagian besar dari uang tiket`, "Cek penjualan Sabtu 16 Januari 2027 (H-14)"],
-    ["Fase 2\nFeb - Jun", "Penjualan coaching selama Ramadan, coaching 17 April, 8 Mei, 22 Mei 2027, pendampingan grup 6 minggu", `${fmt(F2T)}, sebagian besar dari uang coaching`, "Rapat Sabtu 3 April 2027"],
+    ["Fase 1\n11 - 30 Jan", "Penjualan sisa kursi, workshop sehari Sabtu 30 Januari 2027, penawaran coaching di akhir workshop", `Sampai ${fmt(F1T)} pada 40 kursi, mengikuti jumlah peserta. Dibayar dari uang tiket`, "Cek penjualan Sabtu 16 Januari 2027 (H-14)"],
+    ["Fase 2\nFeb - Jun", "Penjualan coaching selama Ramadan, coaching 17 April, 8 Mei, 22 Mei 2027, pendampingan grup 6 minggu", `Sampai ${fmt(F2T)} pada 12 kursi, mengikuti jumlah peserta. Dibayar dari uang coaching`, "Rapat Sabtu 3 April 2027"],
   ], { firstBold: true }),
   h2("2.2 Angka keputusan"),
-  p(`Angka di bawah dihitung dari titik impas. Workshop menutup biaya vendornya (tempat, makan, cetak, iklan, dokumentasi) mulai ${BE.W_uang} peserta pada harga rata-rata ${fmt(avg("W"))}. Kami memasang batas lanjut ${GATE.W_lanjut} kursi supaya ada ruang aman. Coaching menutup biaya penuhnya mulai ${BE.C_penuh} peserta.`),
+  p(`Angka di bawah dihitung dari titik impas. Workshop menutup biaya vendornya (tempat, makan, cetak, iklan, dokumentasi) mulai ${BE.W_uang} peserta pada harga rata-rata ${fmt(avg("W"))}, dan biaya penuh termasuk jasa tim dan fee mulai ${BE.W_penuh} peserta. Tempat, makan, dan buku kerja dihitung per peserta yang membayar. Kami memasang batas lanjut ${GATE.W_lanjut} kursi, di antara kedua titik impas itu. Coaching menutup biaya penuhnya mulai ${BE.C_penuh} peserta.`),
   table([3300, 2113, 2113, 2112], ["Ukuran", "Lanjut", "Ubah cara", "Berhenti"], [
     [{ text: "Rapat 11 Januari: kursi prioritas workshop berbayar tanda jadi, domisili Jabodetabek", bold: true }, `${GATE.W_lanjut} atau lebih`, `${GATE.W_ubah} - ${GATE.W_lanjut - 1}`, `Di bawah ${GATE.W_ubah}`],
     ["Rapat 11 Januari: pendaftar minat gratis domisili Jabodetabek", `${GATE.minat_lanjut} atau lebih`, `${GATE.minat_ubah} - ${GATE.minat_lanjut - 1}`, `Di bawah ${GATE.minat_ubah}`],
     ["Rapat 11 Januari: peminat program coaching berbayar dari survei", `${GATE.Cminat_lanjut} orang atau lebih`, `${GATE.Cminat_ubah} - ${GATE.Cminat_lanjut - 1}`, `Di bawah ${GATE.Cminat_ubah}`],
-    [{ text: "16 Januari (H-14): kursi workshop lunas", bold: true }, `${GATE.W_lanjut} atau lebih`, `${BE.W_uang} - ${GATE.W_lanjut - 1}: ruang dan pesanan makan disesuaikan`, `Di bawah ${BE.W_uang}: geser ke April, tanda jadi bisa diminta kembali`],
+    [{ text: "16 Januari (H-14): kursi workshop lunas", bold: true }, `${GATE.W_lanjut} atau lebih`, `${GATE.W_ubah} - ${GATE.W_lanjut - 1}: ruang dan pesanan makan disesuaikan`, `Di bawah ${GATE.W_ubah}: geser ke April, tanda jadi bisa diminta kembali`],
     [{ text: "3 April: kursi coaching lunas atau bertanda jadi", bold: true }, `${GATE.C_lanjut} atau lebih`, `${GATE.C_ubah} - ${GATE.C_lanjut - 1}: pindah ke ruang yang lebih hemat`, `Di bawah ${GATE.C_ubah}: batal, uang dikembalikan`],
   ], { size: 16, align: [AlignmentType.LEFT, AlignmentType.CENTER, AlignmentType.CENTER, AlignmentType.CENTER] }),
   p(`Ukuran yang dicetak tebal menentukan keputusan. Ukuran lain membantu memilih cara bila hasilnya di kolom "ubah cara". Angka pendaftar minat ${GATE.minat_lanjut} berasal dari ${GATE.W_lanjut} kursi dibagi perkiraan 15 persen pendaftar minat yang akhirnya membayar. Angka 15 persen ini perkiraan kami dan akan diganti dengan angka nyata dari Fase 0.`, { before: 80 }),
@@ -456,10 +480,10 @@ function anggaran(rows, judul) {
   return table(widths, ["No", "Uraian", "Vol", "Satuan", "Harga satuan", "Jumlah (Rp)"], out,
     { size: 15, align: [AlignmentType.CENTER, AlignmentType.LEFT, AlignmentType.CENTER, AlignmentType.LEFT, AlignmentType.RIGHT, AlignmentType.RIGHT] });
 }
-function siapaKeluar(fase, orangMp, orangSb, L, J) {
+function siapaKeluar(fase, orangMp, orangSb, L, J, nCatatan) {
   return table([2400, 3600, 3638], ["", "Modernpreneur", "Sanggabiz"], [
     ["Orang", orangMp, orangSb],
-    ["Uang", `Membayar ${fmt((L + J) * (1 + FEE))}: biaya vendor ${fmt(L)} dan jasa tim ${fmt(J)} ditambah fee 10 persen. Biaya vendor dibayar dari uang tiket yang sudah masuk. Uang muka tempat ditalangi Modernpreneur`, `Menjalankan seluruh pekerjaan di tabel anggaran. Tidak ada uang Sanggabiz yang keluar untuk vendor`],
+    ["Uang", `Membayar ${fmt((L + J) * (1 + FEE))} ${nCatatan}: biaya vendor ${fmt(L)} dan jasa tim ${fmt(J)} ditambah fee 10 persen. Biaya vendor dibayar dari uang tiket yang sudah masuk. Uang muka tempat ditalangi Modernpreneur`, `Menjalankan seluruh pekerjaan di tabel anggaran. Tidak ada uang Sanggabiz yang keluar untuk vendor`],
   ], { firstBold: true });
 }
 
@@ -482,16 +506,17 @@ const bab4 = [
   h2("4.2 Siapa keluar apa"),
   siapaKeluar("Fase 1",
     "Mas Putra 1 hari acara dan sekitar 10 jam menyiapkan materi, siaran langsung, dan konten. Tim Modernpreneur mengirim undangan ke pelanggan",
-    "Manajer proyek 0,4 orang-bulan, admin penjualan 0,5 orang-bulan, pengelola iklan, desainer, MC, 5 kru hari acara",
-    F1L, F1J),
+    "Manajer proyek 0,3 orang-bulan, admin penjualan 0,25 orang-bulan, pengelola iklan, desainer, MC, 4 kru hari acara",
+    L1(30), F1J, "bila 30 peserta"),
   h2("4.3 Anggaran Fase 1"),
-  anggaran(FASE1, "Fase 1"),
+  p("Tabel di bawah dihitung pada kapasitas penuh 40 kursi. Baris tempat dan buku kerja mengikuti jumlah peserta yang membayar, sehingga angkanya turun bila peserta lebih sedikit (Bab 4.4).", { after: 80, run: { size: 17 } }),
+  anggaran(FASE1, "Fase 1 pada 40 kursi"),
   h2("4.4 Hasil Fase 1 menurut jumlah peserta"),
   table([2400, 1810, 1810, 1810, 1808], ["Peserta", `${BE.W_uang} (impas vendor)`, `${GATE.W_lanjut} (batas lanjut)`, "30 (dasar)", "40 (penuh)"], [
     ["Pendapatan bersih", ...[BE.W_uang, GATE.W_lanjut, 30, 40].map((n) => jt(rev("W", n)))],
-    ["Biaya vendor", ...[1, 1, 1, 1].map(() => jt(F1L))],
-    ["Sisa setelah biaya vendor", ...[BE.W_uang, GATE.W_lanjut, 30, 40].map((n) => jt(rev("W", n) - F1L))],
-    ["Hasil setelah jasa tim dan fee", ...[BE.W_uang, GATE.W_lanjut, 30, 40].map((n) => jt(rev("W", n) - F1T))],
+    ["Biaya vendor", ...[BE.W_uang, GATE.W_lanjut, 30, 40].map((n) => jt(L1(n)))],
+    ["Sisa setelah biaya vendor", ...[BE.W_uang, GATE.W_lanjut, 30, 40].map((n) => jt(rev("W", n) - L1(n)))],
+    ["Hasil setelah jasa tim dan fee", ...[BE.W_uang, GATE.W_lanjut, 30, 40].map((n) => jt(rev("W", n) - T1(n)))],
   ], { firstBold: true, align: [AlignmentType.LEFT, AlignmentType.RIGHT, AlignmentType.RIGHT, AlignmentType.RIGHT, AlignmentType.RIGHT] }),
   p("Biaya platform tiket 3,5 persen sudah dipotong [14]. Harga rata-rata memakai perkiraan separuh pembeli mendapat harga kursi prioritas.", { before: 60, run: { size: 16, color: MUTED } }),
 ];
@@ -504,14 +529,15 @@ const bab5 = [
   h2("5.1 Siapa keluar apa"),
   siapaKeluar("Fase 2",
     "Mas Putra 3 hari pertemuan sebagai coach dan menjawab di grup pendampingan. Menawarkan coaching di workshop",
-    "Manajer proyek 0,4 orang-bulan, admin penjualan, 2 kru setiap pertemuan, admin grup pendampingan 6 minggu",
-    F2L, F2J),
+    "Manajer proyek 0,3 orang-bulan, admin penjualan, 1 kru setiap pertemuan, admin grup pendampingan 6 minggu",
+    L2(7), F2J, "bila 7 peserta"),
   h2("5.2 Anggaran Fase 2"),
-  anggaran(FASE2, "Fase 2"),
+  p("Tabel di bawah dihitung pada kapasitas penuh 12 kursi. Baris tempat dan buku kerja mengikuti jumlah peserta.", { after: 80, run: { size: 17 } }),
+  anggaran(FASE2, "Fase 2 pada 12 kursi"),
   h2("5.3 Hasil Fase 2 menurut jumlah peserta"),
   table([2400, 1810, 1810, 1810, 1808], ["Peserta", `${GATE.C_ubah}`, `${GATE.C_lanjut} (batas lanjut)`, "7 (dasar)", "10 (optimis)"], [
     ["Pendapatan bersih", ...[GATE.C_ubah, GATE.C_lanjut, 7, 10].map((n) => jt(rev("C", n)))],
-    ["Hasil setelah semua biaya", ...[GATE.C_ubah, GATE.C_lanjut, 7, 10].map((n) => jt(rev("C", n) - F2T))],
+    ["Hasil setelah semua biaya", ...[GATE.C_ubah, GATE.C_lanjut, 7, 10].map((n) => jt(rev("C", n) - T2(n)))],
   ], { firstBold: true, align: [AlignmentType.LEFT, AlignmentType.RIGHT, AlignmentType.RIGHT, AlignmentType.RIGHT, AlignmentType.RIGHT] }),
   p("Kepekaan harga: setiap tambahan satu peserta coaching menambah sekitar " + jt(bersih1("C")) + " pendapatan bersih. Bila harga coaching Rp 15 juta, setiap peserta menambah sekitar " + jt(15000000 * 0.9 * (1 - PLATFORM)) + ".", { before: 80 }),
 ];
@@ -529,19 +555,30 @@ const bab6 = [
   h2("6.2 Orang yang terlibat"),
   table([2400, 3600, 3638], ["Fase", "Modernpreneur", "Sanggabiz"], [
     ["Fase 0", "Mas Putra sekitar 8 jam, tim sekitar 4 jam", "Sekitar 1 orang-bulan dari 5 peran"],
-    ["Fase 1", "Mas Putra 1 hari acara dan sekitar 10 jam persiapan", "Sekitar 1,2 orang-bulan ditambah MC dan 5 kru hari acara"],
-    ["Fase 2", "Mas Putra 3 hari pertemuan dan menjawab grup 6 minggu", "Sekitar 0,9 orang-bulan ditambah 2 kru setiap pertemuan"],
+    ["Fase 1", "Mas Putra 1 hari acara dan sekitar 10 jam persiapan", "Sekitar 1 orang-bulan ditambah MC dan 4 kru hari acara"],
+    ["Fase 2", "Mas Putra 3 hari pertemuan dan menjawab grup 6 minggu", "Sekitar 0,8 orang-bulan ditambah 1 kru setiap pertemuan"],
   ], { firstBold: true }),
   h2("6.3 Hasil tiap pihak"),
   table([2400, 1810, 1810, 1810, 1808], ["", "Berhenti di Fase 0", "Batas bawah", "Dasar", "Optimis"], [
     ["Peserta workshop / coaching", "0 / 0", `${SBB.nW} / ${SBB.nC}`, `${S.nW} / ${S.nC}`, `${SO.nW} / ${SO.nC}`],
     ["Pendapatan bersih Modernpreneur", jt(0), jt(SBB.pendapatan), jt(S.pendapatan), jt(SO.pendapatan)],
-    ["Uang dibayar Modernpreneur", jt(F0L), jt(F0L + F1T), jt(F0L + F1T + F2T), jt(F0L + F1T + F2T)],
+    ["Uang dibayar Modernpreneur", jt(F0L), jt(SBB.bayar), jt(S.bayar), jt(SO.bayar)],
     ["Laba program", jt(SB0.mp), jt(SBB.labaProgram), jt(S.labaProgram), jt(SO.labaProgram)],
     [{ text: "Hasil Modernpreneur", bold: true }, { text: jt(SB0.mp), bold: true }, { text: jt(SBB.mp), bold: true }, { text: jt(S.mp), bold: true }, { text: jt(SO.mp), bold: true }],
     [{ text: "Hasil Sanggabiz terhadap tarif penuh", bold: true }, { text: jt(SB0.sb), bold: true }, { text: jt(SBB.sb), bold: true }, { text: jt(S.sb), bold: true }, { text: jt(SO.sb), bold: true }],
+    ["Jam kerja Mas Putra", `${SB0.jam} jam`, `${SBB.jam} jam`, `${S.jam} jam`, `${SO.jam} jam`],
+    ["Hasil Modernpreneur per jam Mas Putra", rbJam(SB0.perJam), rbJam(SBB.perJam), rbJam(S.perJam), rbJam(SO.perJam)],
   ], { firstBold: true, size: 15, align: [AlignmentType.LEFT, AlignmentType.RIGHT, AlignmentType.RIGHT, AlignmentType.RIGHT, AlignmentType.RIGHT] }),
   p("Batas bawah berarti workshop jalan dengan jumlah minimum dan coaching tidak terisi. Hasil Sanggabiz terhadap tarif penuh adalah fee dan bagi hasil dikurangi waktu tim Fase 0 yang tidak ditagih.", { before: 60, run: { size: 16, color: MUTED } }),
+  h2("6.4 Nilai waktu Mas Putra"),
+  p(`Honor Mas Putra sebagai pembicara dan coach tidak masuk anggaran, karena pendapatan tiket menjadi milik Modernpreneur. Supaya nilai yang ia dapat terlihat jujur, hasil Modernpreneur dibagi jam kerja Mas Putra: Fase 0 sekitar ${JAM.F0} jam, Fase 1 sekitar ${JAM.F1} jam, Fase 2 sekitar ${JAM.F2} jam termasuk menjawab grup. Pada skenario dasar hasilnya ${rbJam(S.perJam)} per jam, dan pada skenario optimis ${rbJam(SO.perJam)} per jam. Sebagai pembanding, honor narasumber praktisi yang kami pakai di proposal pelatihan adalah ${fmt(HONOR_STANDAR)} per jam. Artinya, skenario dasar baru membayar waktu Mas Putra di bawah tarif narasumber. Selisihnya adalah nilai daftar pembeli dan program offline yang bisa diulang, dan tuas terbesarnya tetap harga dan jumlah peserta coaching.`),
+  h2("6.5 Pilihan bila hasil masih dirasa tipis"),
+  table([600, 5000, 4038], ["No", "Pilihan", "Pengaruh"], [
+    ["1", "Admin WhatsApp penjualan dipegang tim Modernpreneur", `Jasa tim turun ${fmt(1500000 * 2)} untuk Fase 1 dan 2. Modernpreneur menambah sekitar 0,25 orang-bulan per fase`],
+    ["2", "Harga coaching mengikuti program high-ticket Modernpreneur, misalnya Rp 15 juta", `Setiap peserta coaching menambah sekitar ${jt(15000000 * 0.9 * (1 - PLATFORM) - bersih1("C"))} dibanding harga opsi sekarang`],
+    ["3", "Sponsor atau mitra komunitas menanggung konsumsi workshop", "Biaya vendor turun sebesar porsi makan dan rehat kopi dalam paket hotel. [ISI TIM: harga sewa ruang tanpa makan untuk menghitung penghematannya]"],
+    ["4", "Workshop dibuat 50 kursi bila kursi prioritas di Fase 0 melewati 40", "Jasa tim hampir tetap, sehingga setiap kursi tambahan menambah laba"],
+  ], { align: [AlignmentType.CENTER] }),
   p("Pajak: [ISI TIM: tulis \"sudah termasuk pajak\" atau tambah baris PPN sesuai status PKP Sanggabiz].", { before: 60, run: { size: 17 } }),
 ];
 
@@ -670,7 +707,7 @@ const footer = new Footer({
     border: { top: { style: BorderStyle.SINGLE, size: 6, color: LINE, space: 6 } },
     tabStops: [{ type: TabStopType.RIGHT, position: W }],
     children: [
-      new TextRun({ text: "Sanggabiz  |  Kelas Offline Modernpreneur di Jakarta, versi 3", size: 14, color: MUTED }),
+      new TextRun({ text: "Sanggabiz  |  Kelas Offline Modernpreneur di Jakarta, versi 4", size: 14, color: MUTED }),
       new TextRun({ text: "\t", size: 14 }),
       new TextRun({ children: ["Halaman ", PageNumber.CURRENT], size: 14, color: MUTED }),
     ],
@@ -679,7 +716,7 @@ const footer = new Footer({
 const page = { size: { width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } };
 const isiSetelahRingkasan = [...bab1, ...bab2, ...bab3, ...bab4, ...bab5, ...bab6, ...bab7, ...bab8, ...bab9, ...lampiran];
 async function main() {
-const vis = await V.renderAll(visSpecs, path.join(__dirname, "visual"));
+const vis = await V.renderAll(visSpecs, path.join(__dirname, "visual-v4"));
 const isi = [...buatRingkasan(vis), ...isiSetelahRingkasan];
 const numRef = (ref) => ({ reference: ref, levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 340 } } } }] });
 const doc = new Document({
@@ -706,7 +743,7 @@ const doc = new Document({
 
 const outDir = path.join(__dirname, "..", "proposal");
 fs.mkdirSync(outDir, { recursive: true });
-const out = path.join(outDir, "v3 Proposal Kerja Sama Kelas Offline Modernpreneur - Jakarta.docx");
+const out = path.join(outDir, "v4 Proposal Kerja Sama Kelas Offline Modernpreneur - Jakarta.docx");
 const buf = await Packer.toBuffer(doc);
 fs.writeFileSync(out, buf);
 console.log("ditulis:", out);

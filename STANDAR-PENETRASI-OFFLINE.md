@@ -83,3 +83,4 @@ Angka awal di bawah adalah usulan untuk proyek pertama. Perbarui setelah ada dat
 |---|---|---|
 | 30 November 2026 | Modernpreneur, pilot Jakarta | Standar dibuat. Belum ada hasil lapangan |
 | 30 November 2026 | Modernpreneur, pilot Jakarta | Hitungan awal: tiga acara dalam enam bulan belum menutup biaya tim penuh. Laba datang dari acara bernilai tinggi (coaching), sehingga harga dan konversi acara puncak harus diketahui sebelum menjanjikan hasil. Acara pembuka di hotel tidak menutup biaya langsungnya sendiri |
+| 30 November 2026 | Modernpreneur, v4 | Biaya tempat, makan, dan perlengkapan dihitung per peserta yang membayar, bukan per kapasitas. Pembanding harga harus produk yang setara: kelas untuk menjadi coach bukan pembanding program coaching. Tulis nilai waktu mitra per jam supaya mitra melihat apa yang benar-benar ia dapat |

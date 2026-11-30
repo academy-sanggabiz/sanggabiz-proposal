@@ -125,3 +125,34 @@ Yang berubah dari v2: Ringkasan diganti lima visual dengan judul yang menjawab e
 
 Cara kerja: `_build/visual.js` membuat SVG dari angka yang dihitung `_build/build_proposal.js`, lalu membuat PNG cadangan lewat Chromium. Docx memuat SVG dengan PNG cadangan. Berkas visual ada di `_build/visual/`. Visual hasil tiap pihak adalah perkiraan hitungan kami dan diberi keterangan itu di dalam gambar.
 
+## 9. Versi 4 (30 November 2026)
+
+Masukan tim atas v3 (diringkas): keuntungan Mas Putra terlalu tipis, harga workshop dan coaching melampaui tabel pasar di v3, dan biaya tempat dihitung tetap untuk 50 orang. Hasil pengecekan Claude atas masukan itu:
+1. Benar. Tambahan: honor Mas Putra tidak masuk anggaran, jadi laba bagiannya belum membayar waktunya.
+2. Workshop benar sebagian: di atas baris workshop sehari, tetapi ada pembanding personal branding 8 jam Rp 4 juta. Coaching keliru pembanding: kelas untuk menjadi coach adalah produk lain. Pembanding yang setara adalah program pendampingan Rp 15 - 17 juta.
+3. Benar. Rp 15,3 juta bila hanya tempat per peserta, Rp 14,1 juta bila buku kerja juga per peserta (dengan jasa tim v3).
+
+Yang berubah di v4:
+1. Tempat, makan, dan buku kerja dihitung per peserta yang membayar. Workshop: peserta ditambah 8 tim. Coaching: peserta ditambah 3 tim per pertemuan. Tabel anggaran ditampilkan pada kapasitas penuh.
+2. Jasa tim dirampingkan. Fase 1 dari Rp 21.050.000 ke Rp 16.450.000: desain konten memakai ulang bahan Fase 0 (2 juta ke 1 juta), admin penjualan 0,5 ke 0,25 orang-bulan, MC Rp 1.500.000 ke Rp 750.000 (standar `STANDAR-HARGA.md` 4A), kru 5 ke 4, manajer proyek 0,4 ke 0,3 orang-bulan. Fase 2 dari Rp 20.500.000 ke Rp 17.450.000: desain 2 juta ke 1 juta, kru 6 ke 3 orang-hari, manajer proyek 0,4 ke 0,3.
+3. Tabel 1.3 memisahkan kelas untuk menjadi coach dari program pendampingan, ditambah paragraf posisi harga. Kartu visual keadaan lapangan diperbaiki.
+4. Bab 6.4 nilai waktu Mas Putra: hasil Modernpreneur dibagi jam kerja (Fase 0 8 jam, Fase 1 18 jam, Fase 2 24 jam), dibandingkan honor narasumber standar Rp 1.000.000 per jam.
+5. Bab 6.5 pilihan bila hasil masih tipis: admin dipegang Modernpreneur, harga coaching mengikuti high-ticket, sponsor konsumsi, workshop 50 kursi.
+6. Titik keputusan H-14 memakai batas 15 kursi (sebelumnya titik impas vendor).
+
+Hitungan v4:
+
+| Skenario | Workshop / coaching | Laba program | Modernpreneur | Per jam Mas Putra | Sanggabiz terhadap tarif penuh |
+|---|---|---|---|---|---|
+| Berhenti di Fase 0 | 0 / 0 | -1.000.000 | -1.000.000 | | -12.250.000 |
+| Batas bawah | 25 / 0 | -8.223.750 | -8.223.750 | | -8.632.500 |
+| Dasar | 30 / 7 | 23.775.000 | 19.020.000 | sekitar 380.000 | -667.500 |
+| Optimis | 40 / 10 | 54.470.000 | 43.576.000 | sekitar 870.000 | 6.234.000 |
+
+Titik impas: workshop 11 peserta untuk biaya vendor, 34 untuk biaya penuh. Coaching 1 untuk biaya vendor, 4 untuk biaya penuh. Program impas penuh pada workshop 30 dan coaching 4.
+
+Yang perlu dicek:
+1. Hotel biasanya punya jumlah minimum dan batas konfirmasi jumlah peserta. Asumsi per peserta harus tertulis di penawaran hotel. [ISI TIM: minimum pax dan batas konfirmasi]
+2. Jasa tim yang lebih ramping perlu disetujui tim pelaksana Sanggabiz: apakah 4 kru dan 0,25 orang-bulan admin cukup untuk 40 peserta.
+3. Pada skenario dasar, Mas Putra baru dibayar sekitar Rp 380.000 per jam, di bawah honor narasumber Rp 1.000.000. Ini ditulis terbuka di Bab 6.4.
+

@@ -41,9 +41,9 @@ function coin(cx, cy, color) {
 const sumber = (w, h, s) => text(20, h - 14, s, { size: 11.5, fill: MUTED });
 
 // ---------- V0: keadaan lapangan dalam angka ----------
-function keadaanLapangan() {
+function keadaanLapangan(kartu) {
   const W = 1100, H = 205;
-  const cards = [
+  const cards = kartu || [
     ["11.073", "followers di Jabodetabek", "Empat kali Bandung, kota berikutnya"],
     ["74 persen", "followers berusia 25 - 44 tahun", "Usia karyawan dan profesional"],
     ["Rp 0,6 - 1 juta", "harga workshop sehari di Jakarta", "Seminar Rp 100 - 350 ribu"],
