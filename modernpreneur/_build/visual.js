@@ -1,0 +1,237 @@
+// Visual SVG untuk Ringkasan untuk Pimpinan (proposal v2 dan seterusnya).
+// Semua angka diterima dari build_proposal.js, jadi gambar selalu sama dengan tabel anggaran.
+const fs = require("fs");
+const path = require("path");
+
+const NAVY = "#0B396D", NAVY_L = "#DCE6F2", GOLD = "#FFC00C", GOLD_L = "#FFF4CC", INK = "#1D1D1F", MUTED = "#5C5F66",
+  LINE = "#C9D2DE", BG = "#F5F8FC", GO = "#1F7A4D", GO_L = "#E3F2EA", MID = "#B7791F", MID_L = "#FDF1DC", STOP = "#B42318", STOP_L = "#FCE8E6", WHITE = "#FFFFFF";
+const FONT = "Arial, 'Liberation Sans', Helvetica, sans-serif";
+
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+function wrap(text, width, size, bold) {
+  const per = size * (bold ? 0.58 : 0.53);
+  const maxc = Math.max(4, Math.floor(width / per));
+  const out = [];
+  for (const para of String(text).split("\n")) {
+    let cur = "";
+    for (const w of para.split(" ")) {
+      const t = (cur + " " + w).trim();
+      if (t.length <= maxc) cur = t; else { if (cur) out.push(cur); cur = w; }
+    }
+    out.push(cur);
+  }
+  return out;
+}
+function text(x, y, s, o = {}) {
+  const size = o.size || 15, lh = o.lh || size * 1.3;
+  const lines = o.width ? wrap(s, o.width, size, o.bold) : String(s).split("\n");
+  const anchor = o.anchor || "start";
+  return lines.map((l, i) => `<text x="${x}" y="${y + i * lh}" font-size="${size}" fill="${o.fill || INK}" font-weight="${o.bold ? 700 : 400}" text-anchor="${anchor}">${esc(l)}</text>`).join("\n");
+}
+const nLines = (s, width, size, bold) => wrap(s, width, size, bold).length;
+const rect = (x, y, w, h, fill, o = {}) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${o.r ?? 10}" fill="${fill}"${o.stroke ? ` stroke="${o.stroke}" stroke-width="${o.sw || 1.5}"` : ""}/>`;
+const svg = (w, h, body) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" font-family="${FONT}">\n<rect width="${w}" height="${h}" fill="${WHITE}"/>\n${body}\n</svg>\n`;
+const arrow = (x1, y, x2, color = MUTED) => `<line x1="${x1}" y1="${y}" x2="${x2 - 9}" y2="${y}" stroke="${color}" stroke-width="2.5"/><polygon points="${x2},${y} ${x2 - 11},${y - 6} ${x2 - 11},${y + 6}" fill="${color}"/>`;
+function person(cx, cy, color) {
+  return `<circle cx="${cx}" cy="${cy - 6}" r="5" fill="${color}"/><path d="M ${cx - 9} ${cy + 9} Q ${cx - 9} ${cy + 1} ${cx} ${cy + 1} Q ${cx + 9} ${cy + 1} ${cx + 9} ${cy + 9} Z" fill="${color}"/>`;
+}
+function coin(cx, cy, color) {
+  return `<circle cx="${cx}" cy="${cy}" r="11" fill="${color}"/><text x="${cx}" y="${cy + 4}" font-size="9.5" font-weight="700" fill="${WHITE}" text-anchor="middle">Rp</text>`;
+}
+const sumber = (w, h, s) => text(20, h - 14, s, { size: 11.5, fill: MUTED });
+
+// ---------- V0: keadaan lapangan dalam angka ----------
+function keadaanLapangan() {
+  const W = 1100, H = 205;
+  const cards = [
+    ["11.073", "followers di Jabodetabek", "Empat kali Bandung, kota berikutnya"],
+    ["74 persen", "followers berusia 25 - 44 tahun", "Usia karyawan dan profesional"],
+    ["Rp 0,6 - 1 juta", "harga workshop sehari di Jakarta", "Seminar Rp 100 - 350 ribu"],
+    ["Rp 15 juta ke atas", "harga program premium", "Kelas coach Rp 2,5 - 6,5 juta"],
+  ];
+  const cw = 252, gap = 16;
+  let b = "";
+  cards.forEach(([big, label, note], i) => {
+    const x = 20 + i * (cw + gap);
+    b += rect(x, 14, cw, 152, BG);
+    b += `<rect x="${x}" y="14" width="6" height="152" rx="3" fill="${i < 2 ? NAVY : GOLD}"/>`;
+    b += text(x + 22, 58, big, { size: 23, bold: true, fill: NAVY });
+    b += text(x + 22, 90, label, { size: 14.5, bold: true, width: cw - 36 });
+    b += text(x + 22, 132, note, { size: 13, fill: MUTED, width: cw - 36 });
+  });
+  b += sumber(W, H, "Sumber: data Instagram @masputra.ip 27 November 2026, halaman harga acara Jakarta 2025 - 2026 (rujukan [2] dan [8])");
+  return svg(W, H, b);
+}
+
+// ---------- V1: alur fase dan titik keputusan ----------
+function alur(d) {
+  const W = 1100, H = 470;
+  let b = "";
+  const fase = [
+    { x: 20, w: 230, judul: "Fase 0", sub: "Validasi bersama", tgl: "7 Des 2026 - 9 Jan 2027", isi: "Survei, pendaftaran minat, kursi prioritas bertanda jadi, uji iklan. Tempat belum dipesan", uang: `Uang keluar: ${d.f0}` },
+    { x: 435, w: 230, judul: "Fase 1", sub: "Workshop sehari", tgl: "Sabtu 30 Januari 2027", isi: "40 kursi. Peserta pulang membawa satu penawaran jasa dari keahliannya", uang: `Anggaran: ${d.f1}` },
+    { x: 850, w: 230, judul: "Fase 2", sub: "Coaching kelompok", tgl: "17 Apr, 8 Mei, 22 Mei 2027", isi: "12 kursi, 3 pertemuan dan pendampingan grup 6 minggu", uang: `Anggaran: ${d.f2}` },
+  ];
+  const top = 20, fh = 250;
+  fase.forEach((f) => {
+    b += rect(f.x, top, f.w, fh, BG, { stroke: LINE });
+    b += `<rect x="${f.x}" y="${top}" width="${f.w}" height="64" rx="10" fill="${NAVY}"/><rect x="${f.x}" y="${top + 50}" width="${f.w}" height="14" fill="${NAVY}"/>`;
+    b += text(f.x + 16, top + 28, f.judul, { size: 14, bold: true, fill: GOLD });
+    b += text(f.x + 16, top + 50, f.sub, { size: 17, bold: true, fill: WHITE });
+    b += text(f.x + 16, top + 90, f.tgl, { size: 13.5, bold: true, fill: NAVY });
+    b += text(f.x + 16, top + 116, f.isi, { size: 13.5, width: f.w - 30, lh: 18 });
+    b += `<line x1="${f.x + 16}" y1="${top + 198}" x2="${f.x + f.w - 16}" y2="${top + 198}" stroke="${LINE}"/>`;
+    b += text(f.x + 16, top + 222, f.uang, { size: 13.5, bold: true, width: f.w - 30, lh: 17 });
+  });
+  const gates = [
+    { x: 262, tgl: "Rapat 11 Januari", ukur: "Kursi prioritas Jabodetabek", r: d.g1 },
+    { x: 677, tgl: "Rapat 3 April", ukur: "Kursi coaching", r: d.g2 },
+  ];
+  gates.forEach((g) => {
+    const gw = 161, gx = g.x;
+    b += rect(gx, top + 10, gw, 230, WHITE, { stroke: NAVY, sw: 2 });
+    b += text(gx + gw / 2, top + 36, "Titik keputusan", { size: 12, bold: true, fill: MUTED, anchor: "middle" });
+    b += text(gx + gw / 2, top + 56, g.tgl, { size: 14, bold: true, fill: NAVY, anchor: "middle" });
+    b += text(gx + gw / 2, top + 76, g.ukur, { size: 12, fill: MUTED, anchor: "middle", width: gw - 16 });
+    const rows = [[GO, GO_L, "Lanjut", g.r[0]], [MID, MID_L, "Ubah cara", g.r[1]], [STOP, STOP_L, "Berhenti", g.r[2]]];
+    rows.forEach(([c, cl, lab, val], i) => {
+      const y = top + 108 + i * 42;
+      b += rect(gx + 10, y, gw - 20, 36, cl, { r: 7 });
+      b += `<circle cx="${gx + 24}" cy="${y + 18}" r="6" fill="${c}"/>`;
+      b += text(gx + 36, y + 15, lab, { size: 12, bold: true, fill: c });
+      b += text(gx + 36, y + 30, val, { size: 12.5, fill: INK });
+    });
+  });
+  b += arrow(250, 145, 262);
+  b += arrow(423, 145, 435);
+  b += arrow(665, 145, 677);
+  b += arrow(838, 145, 850);
+  // pita bawah: uang tiket
+  b += rect(20, 300, 1060, 112, GOLD_L);
+  b += coin(48, 330, NAVY);
+  b += text(70, 326, "Aturan uang", { size: 15, bold: true, fill: NAVY });
+  b += text(70, 348, "Uang tiket dan tanda jadi masuk ke rekening Modernpreneur. Tempat baru dibayar setelah titik keputusan lolos. Bila berhenti, tanda jadi dikembalikan penuh. Fase 0 tidak ditagih.", { size: 13.5, width: 980, lh: 19 });
+  b += text(70, 392, `Bila program berlaba, ${d.bagi} laba menjadi bagian Sanggabiz.`, { size: 13.5, width: 980 });
+  b += sumber(W, H, "Angka keputusan dihitung dari titik impas di Bab 2.2. Tanggal Ramadan dan hari raya 2027 masih perkiraan");
+  return svg(W, H, b);
+}
+
+// ---------- V2: siapa keluar apa ----------
+function siapaKeluar(d) {
+  const W = 1100;
+  const cols = ["Fase 0  Validasi", "Fase 1  Workshop", "Fase 2  Coaching"];
+  const rows = [
+    { pihak: "Modernpreneur", warna: NAVY, sel: d.mp },
+    { pihak: "Sanggabiz", warna: "#8A6500", sel: d.sb },
+  ];
+  const x0 = 20, labW = 150, cw = 300, gap = 10;
+  let b = "", y = 14;
+  cols.forEach((c, i) => {
+    const x = x0 + labW + gap + i * (cw + gap);
+    b += rect(x, y, cw, 40, NAVY, { r: 8 });
+    b += text(x + cw / 2, y + 26, c, { size: 15, bold: true, fill: WHITE, anchor: "middle" });
+  });
+  y += 52;
+  rows.forEach((r) => {
+    // tinggi baris mengikuti teks terpanjang
+    const hOrang = Math.max(...r.sel.map((s) => nLines(s.orang, cw - 56, 13.5))) * 18;
+    const hUang = Math.max(...r.sel.map((s) => nLines(s.uang, cw - 56, 13.5, true))) * 18;
+    const rh = 30 + hOrang + 22 + hUang + 14;
+    b += rect(x0, y, labW, rh, r.warna === NAVY ? NAVY_L : GOLD_L, { r: 8 });
+    b += text(x0 + 14, y + 28, r.pihak, { size: 15.5, bold: true, fill: r.warna, width: labW - 20 });
+    r.sel.forEach((s, i) => {
+      const x = x0 + labW + gap + i * (cw + gap);
+      b += rect(x, y, cw, rh, BG, { r: 8, stroke: LINE });
+      b += person(x + 24, y + 26, r.warna);
+      b += text(x + 44, y + 26, s.orang, { size: 13.5, width: cw - 56, lh: 18 });
+      const yu = y + 30 + hOrang + 12;
+      b += coin(x + 24, yu + 6, r.warna);
+      b += text(x + 44, yu + 10, s.uang, { size: 13.5, bold: true, width: cw - 56, lh: 18 });
+    });
+    y += rh + 10;
+  });
+  const H = y + 34;
+  b += sumber(W, H, "Rincian per baris di Bab 3.3, 4.3, dan 5.2. Fase 1 dan 2 hanya keluar bila titik keputusan sebelumnya lolos");
+  return svg(W, H, b);
+}
+
+// ---------- V3: hasil tiap pihak bila berhenti di setiap titik ----------
+function hasil(d) {
+  const W = 1100, rowH = 74, top = 64, H = top + d.rows.length * rowH + 58;
+  const lab = 300, x0 = 20 + lab, chartW = 1060 - lab - 150;
+  const vals = d.rows.flatMap((r) => [r.mp, r.sb]);
+  const mn = Math.min(0, ...vals), mx = Math.max(0, ...vals);
+  const span = mx - mn, sc = chartW / span, zero = x0 + (-mn) * sc;
+  let b = "";
+  b += rect(x0 + 0, 14, 16, 16, NAVY, { r: 3 }) + text(x0 + 24, 27, "Modernpreneur", { size: 13.5, bold: true });
+  b += rect(x0 + 160, 14, 16, 16, GOLD, { r: 3 }) + text(x0 + 184, 27, "Sanggabiz, dibanding tarif jasa penuh", { size: 13.5, bold: true });
+  b += `<line x1="${zero}" y1="${top - 12}" x2="${zero}" y2="${top + d.rows.length * rowH}" stroke="${INK}" stroke-width="1.5"/>`;
+  b += text(zero, top + d.rows.length * rowH + 18, "Rp 0", { size: 12, fill: MUTED, anchor: "middle" });
+  b += text(x0, top + d.rows.length * rowH + 18, "rugi", { size: 12, fill: STOP });
+  b += text(x0 + chartW, top + d.rows.length * rowH + 18, "untung", { size: 12, fill: GO, anchor: "end" });
+  d.rows.forEach((r, i) => {
+    const y = top + i * rowH;
+    if (i % 2 === 0) b += `<rect x="20" y="${y - 6}" width="1060" height="${rowH}" fill="${BG}"/>`;
+    b += text(32, y + 20, r.label, { size: 14, bold: true, width: lab - 30 });
+    b += text(32, y + 40, r.ket, { size: 12.5, fill: MUTED, width: lab - 30 });
+    [[r.mp, NAVY, 10], [r.sb, GOLD, 36]].forEach(([v, c, dy]) => {
+      const w = Math.max(2, Math.abs(v) * sc), x = v < 0 ? zero - w : zero;
+      b += `<rect x="${x}" y="${y + dy - 6}" width="${w}" height="20" rx="3" fill="${c}"/>`;
+      const t = d.fmt(v);
+      b += v < 0 ? text(x - 6, y + dy + 9, t, { size: 12.5, bold: true, anchor: "end", fill: INK })
+        : text(x + w + 6, y + dy + 9, t, { size: 12.5, bold: true, fill: INK });
+    });
+  });
+  b += sumber(W, H, "Perkiraan hitungan Sanggabiz dari anggaran dan harga opsi di proposal ini, 30 November 2026. Rincian di Bab 6.3");
+  return svg(W, H, b);
+}
+
+// ---------- V4: titik impas ----------
+function titikImpas(d) {
+  const W = 1100, H = 330;
+  let b = "";
+  const scale = (y, title, max, cap, marks, unit) => {
+    const x0 = 230, x1 = 1060, sc = (x1 - x0) / max;
+    b += text(20, y + 6, title, { size: 15, bold: true, fill: NAVY, width: 190 });
+    b += rect(x0, y - 8, (x1 - x0), 16, "#EEF1F5", { r: 8 });
+    b += rect(x0, y - 8, cap * sc, 16, NAVY_L, { r: 8 });
+    b += text(x0 + cap * sc - 6, y - 16, `kapasitas ${cap} ${unit}`, { size: 12, fill: MUTED, anchor: "end" });
+    for (let t = 0; t <= max; t += max > 20 ? 10 : 2) if (!marks.some((m) => m.n === t)) b += text(x0 + t * sc, y + 28, String(t), { size: 11.5, fill: MUTED, anchor: "middle" });
+    marks.forEach((m, i) => {
+      const x = x0 + m.n * sc;
+      b += `<line x1="${x}" y1="${y - 14}" x2="${x}" y2="${y + 14}" stroke="${m.c}" stroke-width="3"/>`;
+      b += `<circle cx="${x}" cy="${y}" r="7" fill="${m.c}" stroke="${WHITE}" stroke-width="2"/>`;
+      const ly = y + 50 + (i % 2) * 34;
+      b += `<line x1="${x}" y1="${y + 36}" x2="${x}" y2="${ly - 12}" stroke="${m.c}" stroke-width="1" stroke-dasharray="3 3"/>`;
+      b += text(x, ly, `${m.n} ${unit}`, { size: 13, bold: true, fill: m.c, anchor: "middle" });
+      b += text(x, ly + 15, m.lab, { size: 11.5, fill: INK, anchor: "middle" });
+    });
+  };
+  scale(44, "Workshop sehari", 50, 40, d.w, "orang");
+  scale(196, "Coaching kelompok", 14, 12, d.c, "orang");
+  b += sumber(W, H, "Impas vendor: uang tiket menutup tempat, makan, cetak, iklan, dokumentasi. Impas penuh: termasuk jasa tim dan fee. Hitungan Bab 4.4 dan 5.3");
+  return svg(W, H, b);
+}
+
+// ---------- render ----------
+async function renderAll(specs, outDir) {
+  fs.mkdirSync(outDir, { recursive: true });
+  const { chromium } = require("playwright");
+  const browser = await chromium.launch();
+  const page = await browser.newPage({ deviceScaleFactor: 2 });
+  const out = {};
+  for (const [name, s] of Object.entries(specs)) {
+    const svgPath = path.join(outDir, name + ".svg"), pngPath = path.join(outDir, name + ".png");
+    fs.writeFileSync(svgPath, s);
+    const m = s.match(/viewBox="0 0 (\d+(?:\.\d+)?) (\d+(?:\.\d+)?)"/);
+    const w = Math.ceil(+m[1]), h = Math.ceil(+m[2]);
+    await page.setViewportSize({ width: w, height: h });
+    await page.setContent(`<html><body style="margin:0">${s}</body></html>`);
+    await page.screenshot({ path: pngPath, clip: { x: 0, y: 0, width: w, height: h } });
+    out[name] = { svg: svgPath, png: pngPath, w, h };
+  }
+  await browser.close();
+  return out;
+}
+
+module.exports = { keadaanLapangan, alur, siapaKeluar, hasil, titikImpas, renderAll };

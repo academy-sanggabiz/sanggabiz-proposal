@@ -116,3 +116,12 @@ Hitungan v2 (dari `_build/build_proposal.js`):
 | Optimis | 40 / 10 | 42.810.000 | 34.248.000 | 4.962.000 |
 
 Titik impas: workshop 21 peserta untuk biaya vendor, 41 untuk biaya penuh. Coaching 3 untuk biaya vendor, 5 untuk biaya penuh. Program impas penuh pada workshop 30 dan coaching 7.
+
+## 8. Versi 3 (30 November 2026)
+
+Permintaan tim: Ringkasan untuk Pimpinan diberi visual SVG supaya hal penting terbaca tanpa mencerna teks panjang.
+
+Yang berubah dari v2: Ringkasan diganti lima visual dengan judul yang menjawab empat pertanyaan pimpinan (keadaan lapangan, kita melakukan apa, keluar berapa oleh siapa, dapat berapa) ditambah titik impas. Tabel empat pertanyaan dan tabel hasil di ringkasan v2 dihapus karena isinya sudah ada di visual. Bab lain sama dengan v2.
+
+Cara kerja: `_build/visual.js` membuat SVG dari angka yang dihitung `_build/build_proposal.js`, lalu membuat PNG cadangan lewat Chromium. Docx memuat SVG dengan PNG cadangan. Berkas visual ada di `_build/visual/`. Visual hasil tiap pihak adalah perkiraan hitungan kami dan diberi keterangan itu di dalam gambar.
+

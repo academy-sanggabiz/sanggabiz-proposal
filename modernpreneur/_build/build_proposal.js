@@ -1,4 +1,4 @@
-// Membuat proposal docx Modernpreneur versi 2 (validasi bersama dan titik keputusan). Versi 1: build_proposal_v1.js
+// Membuat proposal docx Modernpreneur versi 3 (versi 2 ditambah visual SVG di ringkasan). Arsip: build_proposal_v1.js, build_proposal_v2.js
 // Semua angka anggaran dan proyeksi dihitung di berkas ini. Ringkasan hitungan dicetak ke layar untuk catatan tim.
 const fs = require("fs");
 const path = require("path");
@@ -8,6 +8,7 @@ const {
   VerticalAlign, TabStopType,
 } = require("docx");
 
+const NAVY_HEX = "#0B396D";
 const NAVY = "0B396D", GOLD = "FFC00C", INK = "1D1D1F", MUTED = "5C5F66", LIGHT = "EEF3F9", LINE = "C9D2DE";
 const FONT = "Montserrat";
 const W = 9638;
@@ -47,7 +48,7 @@ const spacer = (n = 120) => new Paragraph({ spacing: { after: n }, children: [] 
 const rp = (n) => Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ".");
 const fmt = (n) => (n < 0 ? "-Rp " : "Rp ") + rp(Math.abs(n));
 const jt = (n) => {
-  const v = Math.round(n / 100000) / 10;
+  const v = Math.sign(n) * Math.round(Math.abs(n) / 100000) / 10;
   const s = Math.abs(v).toFixed(1).replace(".", ",").replace(",0", "");
   return (v < 0 ? "minus Rp " : "Rp ") + s + " juta";
 };
@@ -225,7 +226,7 @@ const cover = [
           new Paragraph({ spacing: { after: 2200 }, border: { bottom: { style: BorderStyle.SINGLE, size: 24, color: GOLD, space: 14 } }, children: [new TextRun({ text: "Mulai dari validasi bersama. Biaya besar baru keluar setelah pendaftar melewati titik impas", font: FONT, size: 24, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Disiapkan untuk Mas Putra, Founder Modernpreneur", font: FONT, size: 22, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Diajukan oleh Sanggabiz", font: FONT, bold: true, size: 22, color: "FFFFFF" })] }),
-          new Paragraph({ children: [new TextRun({ text: "Versi 2, 30 November 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
+          new Paragraph({ children: [new TextRun({ text: "Versi 3, 30 November 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
         ],
       })],
     })],
@@ -251,36 +252,81 @@ const cover = [
 
 const S = SK.Dasar, SB0 = SK["Berhenti di Fase 0"], SBB = SK["Batas bawah"], SO = SK.Optimis;
 
-// ---------- Ringkasan ----------
-const ringkasan = [
-  h1("Ringkasan untuk Pimpinan", false),
-  p("Modernpreneur punya audiens online yang besar, tetapi belum pernah menjual kelas tatap muka. Karena itu kami tidak mengusulkan langsung menyewa tempat dan membuat acara. Kami mengusulkan lima minggu validasi bersama lebih dulu. Selama itu, peserta Jakarta mendaftar dan membayar tanda jadi kursi. Tempat baru dipesan bila jumlah tanda jadi sudah melewati titik impas. Bila belum, program dihentikan atau caranya diubah, dan tanda jadi dikembalikan penuh."),
-  table([2000, 7638], ["Pertanyaan", "Jawaban singkat"], [
-    ["Kita melakukan apa", `Fase 0 (7 Desember 2026 - 9 Januari 2027): validasi bersama. Membaca data pelanggan, survei minat, membuka pendaftaran minat dan kursi prioritas, uji iklan dengan dana terbatas. Fase 1: workshop sehari 40 kursi pada Sabtu 30 Januari 2027. Fase 2: coaching kelompok 12 kursi, tiga pertemuan pada April - Mei 2027. Setiap fase baru jalan bila angka di titik keputusan sebelumnya terpenuhi.`],
-    ["Keluar berapa", `Fase 0: Modernpreneur ${fmt(F0L)} untuk iklan, Sanggabiz menanggung waktu timnya senilai ${fmt(F0J)}. Fase 1: ${fmt(F1T)}. Fase 2: ${fmt(F2T)}. Fase 1 dan 2 hanya keluar bila lolos titik keputusan. Sebagian besar biaya acara dibayar dari uang tiket yang sudah masuk.`],
-    ["Dapat berapa", `Pendapatan tiket milik Modernpreneur. Skenario dasar (workshop 30 orang, coaching 7 orang): pendapatan bersih ${jt(S.pendapatan)}, laba program ${jt(S.labaProgram)}. Skenario optimis: laba ${jt(SO.labaProgram)}. Sanggabiz mendapat fee 10 persen dan bagi hasil ${Math.round(BAGI_HASIL * 100)} persen dari laba program.`],
-    ["Keadaan lapangan", "11.073 followers tinggal di Jabodetabek, empat kali Bandung di urutan kedua. 74 persen followers berusia 25 - 44 tahun. Di Jakarta, seminar dijual Rp 100 - 350 ribu, workshop sehari sekitar Rp 600 ribu - 1 juta, kelas coach dan personal branding Rp 2,5 - 6,5 juta, program premium Rp 15 juta ke atas. Yang belum diketahui: berapa pelanggan di Jakarta yang mau membayar untuk kelas tatap muka. Fase 0 menjawab ini."],
-  ], { firstBold: true, size: 16 }),
-  h3("Hasil bila berhenti di setiap titik"),
-  p("Tabel ini menjawab pertanyaan paling penting bagi pimpinan: bila hasilnya di bawah harapan, berapa yang hilang, dan bila baik, berapa yang didapat.", { after: 80 }),
-  table([3000, 2300, 2300, 2038], ["Bila berhenti setelah", "Modernpreneur", "Sanggabiz", "Keterangan"], [
-    ["Fase 0 (angka tidak tercapai)", jt(SB0.mp), `${jt(SB0.sb)} (waktu tim)`, "Tempat belum dipesan. Tanda jadi dikembalikan penuh"],
-    ["Fase 1 pada batas minimum, coaching tidak jalan", jt(SBB.mp), jt(SBB.sb), `Workshop jalan dengan ${GATE.W_lanjut} peserta. Uang tiket menutup seluruh biaya vendor`],
-    ["Program selesai, skenario dasar", jt(S.mp), jt(S.sb), `Workshop 30, coaching 7`],
-    ["Program selesai, skenario optimis", jt(SO.mp), jt(SO.sb), `Workshop 40, coaching 10`],
-  ], { firstBold: true, size: 16, align: [AlignmentType.LEFT, AlignmentType.RIGHT, AlignmentType.RIGHT, AlignmentType.LEFT] }),
-  p("Angka Sanggabiz dihitung terhadap tarif jasa penuh. Angka negatif berarti waktu tim yang tidak tertagih.", { before: 60, run: { size: 16, color: MUTED } }),
-  callout("YANG PERLU DIKETAHUI PIMPINAN", [
-    `Workshop sendiri belum menutup biaya penuhnya. Uang tiket menutup biaya vendor mulai ${BE.W_uang} peserta, tetapi biaya penuh termasuk jasa tim dan fee baru tertutup di sekitar ${BE.W_penuh} peserta. Workshop adalah pintu masuk. Laba datang dari coaching: program impas penuh bila workshop terisi 30 dan coaching terisi ${impasCoaching30} kursi.`,
-    "Harga program high-ticket Modernpreneur yang sudah berjalan adalah angka terpenting yang belum kami terima. Angka itu menentukan harga coaching.",
-  ]),
-  h3("Keputusan yang kami minta"),
-  ...numList([
-    "Persetujuan Fase 0 validasi bersama dan pembagian peran di Bab 3.",
-    "Data pelanggan dan audiens sesuai daftar di Bab 3.4, dengan perjanjian kerahasiaan.",
-    "Persetujuan angka keputusan di Bab 2.2 sebelum pendaftaran dibuka.",
-  ]),
-];
+// ---------- Ringkasan (v3: visual SVG dengan PNG cadangan, dibuat oleh visual.js) ----------
+const V = require("./visual");
+const visSpecs = {
+  "v0-keadaan-lapangan": V.keadaanLapangan(),
+  "v1-alur-dan-titik-keputusan": V.alur({
+    f0: `${jt(F0L)} (iklan)`, f1: jt(F1T), f2: jt(F2T), bagi: `${Math.round(BAGI_HASIL * 100)} persen`,
+    g1: [`${GATE.W_lanjut} atau lebih`, `${GATE.W_ubah} - ${GATE.W_lanjut - 1}`, `di bawah ${GATE.W_ubah}`],
+    g2: [`${GATE.C_lanjut} atau lebih`, `${GATE.C_ubah} - ${GATE.C_lanjut - 1}`, `di bawah ${GATE.C_ubah}`],
+  }),
+  "v2-siapa-keluar-apa": V.siapaKeluar({
+    mp: [
+      { orang: "Mas Putra sekitar 8 jam, tim sekitar 4 jam", uang: `${jt(F0L)} untuk uji iklan` },
+      { orang: "Mas Putra 1 hari acara dan sekitar 10 jam persiapan", uang: `${jt(F1T)}, sebagian besar dari uang tiket` },
+      { orang: "Mas Putra 3 hari pertemuan dan grup 6 minggu", uang: `${jt(F2T)}, sebagian besar dari uang coaching` },
+    ],
+    sb: [
+      { orang: "Sekitar 1 orang-bulan dari 5 peran", uang: `Rp 0 tunai. Waktu tim ${jt(F0J)} tidak ditagih` },
+      { orang: "Sekitar 1,2 orang-bulan, MC, 5 kru hari acara", uang: `Menerima ${jt(F1T)}, lalu membayar vendor ${jt(F1L)}` },
+      { orang: "Sekitar 0,9 orang-bulan, 2 kru tiap pertemuan", uang: `Menerima ${jt(F2T)}, lalu membayar vendor ${jt(F2L)}` },
+    ],
+  }),
+  "v3-hasil-tiap-pihak": V.hasil({
+    fmt: (v) => jt(v).replace("minus ", "-"),
+    rows: [
+      { label: "Berhenti di Fase 0", ket: "Angka validasi tidak tercapai", mp: SB0.mp, sb: SB0.sb },
+      { label: "Batas bawah", ket: `Workshop ${SBB.nW} orang, coaching batal`, mp: SBB.mp, sb: SBB.sb },
+      { label: "Skenario dasar", ket: `Workshop ${S.nW}, coaching ${S.nC}`, mp: S.mp, sb: S.sb },
+      { label: "Skenario optimis", ket: `Workshop ${SO.nW}, coaching ${SO.nC}`, mp: SO.mp, sb: SO.sb },
+    ],
+  }),
+  "v4-titik-impas": V.titikImpas({
+    w: [
+      { n: BE.W_uang, lab: "impas vendor", c: "#B7791F" },
+      { n: GATE.W_lanjut, lab: "batas lanjut", c: "#1F7A4D" },
+      { n: 30, lab: "skenario dasar", c: NAVY_HEX },
+      { n: BE.W_penuh, lab: "impas penuh", c: "#B42318" },
+    ],
+    c: [
+      { n: BE.C_uang, lab: "impas vendor", c: "#B7791F" },
+      { n: BE.C_penuh, lab: "impas penuh dan batas lanjut", c: "#B42318" },
+      { n: 7, lab: "skenario dasar", c: NAVY_HEX },
+    ],
+  }),
+};
+function visImg(vis, name) {
+  const v = vis[name], w = 640, h = Math.round(640 * v.h / v.w);
+  return new Paragraph({ alignment: AlignmentType.CENTER, spacing: { after: 60 }, children: [new ImageRun({
+    type: "svg", data: fs.readFileSync(v.svg), transformation: { width: w, height: h },
+    fallback: { type: "png", data: fs.readFileSync(v.png) },
+  })] });
+}
+const tanya = (judul, inti) => [h3(judul), p(inti, { after: 60, run: { bold: true, size: 18 } })];
+function buatRingkasan(vis) {
+  return [
+    h1("Ringkasan untuk Pimpinan", false),
+    p("Kami tidak mengusulkan langsung menyewa tempat. Program dibuka dengan lima minggu validasi bersama. Tempat baru dipesan bila peserta Jakarta yang membayar tanda jadi sudah melewati titik impas. Bila belum, program dihentikan atau caranya diubah, dan tanda jadi dikembalikan penuh."),
+    ...tanya("Keadaan lapangan", "Audiens terbesar ada di Jabodetabek, dan pasar Jakarta sudah terbiasa membayar kelas berjenjang."),
+    visImg(vis, "v0-keadaan-lapangan"),
+    ...tanya("Kita melakukan apa", "Tiga fase. Setiap fase baru jalan bila angka di titik keputusan sebelumnya terpenuhi."),
+    visImg(vis, "v1-alur-dan-titik-keputusan"),
+    ...tanya("Keluar berapa, oleh siapa", `Fase 0 hanya ${jt(F0L)} uang Modernpreneur dan waktu tim Sanggabiz. Uang besar baru keluar setelah lolos titik keputusan.`),
+    visImg(vis, "v2-siapa-keluar-apa"),
+    ...tanya("Dapat berapa", `Bila berhenti di Fase 0, Modernpreneur hanya kehilangan ${jt(-SB0.mp)}. Kerugian terbesar setelah lolos Fase 0 sekitar ${jt(-SBB.mp)}. Laba datang bila coaching terisi.`),
+    visImg(vis, "v3-hasil-tiap-pihak"),
+    ...tanya("Titik impas", `Workshop menutup biaya vendornya mulai ${BE.W_uang} peserta. Program impas penuh bila workshop terisi 30 dan coaching ${impasCoaching30}.`),
+    visImg(vis, "v4-titik-impas"),
+    p("Harga program high-ticket Modernpreneur yang sudah berjalan adalah angka terpenting yang belum kami terima, karena menentukan harga coaching.", { before: 80, run: { size: 17 } }),
+    h3("Keputusan yang kami minta"),
+    ...numList([
+      "Persetujuan Fase 0 validasi bersama dan pembagian peran di Bab 3.",
+      "Data pelanggan dan audiens sesuai daftar di Bab 3.4, dengan perjanjian kerahasiaan.",
+      "Persetujuan angka keputusan di Bab 2.2 sebelum pendaftaran dibuka.",
+    ]),
+  ];
+}
 
 // ---------- Bab 1 Keadaan lapangan ----------
 const bab1 = [
@@ -624,14 +670,17 @@ const footer = new Footer({
     border: { top: { style: BorderStyle.SINGLE, size: 6, color: LINE, space: 6 } },
     tabStops: [{ type: TabStopType.RIGHT, position: W }],
     children: [
-      new TextRun({ text: "Sanggabiz  |  Kelas Offline Modernpreneur di Jakarta, versi 2", size: 14, color: MUTED }),
+      new TextRun({ text: "Sanggabiz  |  Kelas Offline Modernpreneur di Jakarta, versi 3", size: 14, color: MUTED }),
       new TextRun({ text: "\t", size: 14 }),
       new TextRun({ children: ["Halaman ", PageNumber.CURRENT], size: 14, color: MUTED }),
     ],
   })],
 });
 const page = { size: { width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } };
-const isi = [...ringkasan, ...bab1, ...bab2, ...bab3, ...bab4, ...bab5, ...bab6, ...bab7, ...bab8, ...bab9, ...lampiran];
+const isiSetelahRingkasan = [...bab1, ...bab2, ...bab3, ...bab4, ...bab5, ...bab6, ...bab7, ...bab8, ...bab9, ...lampiran];
+async function main() {
+const vis = await V.renderAll(visSpecs, path.join(__dirname, "visual"));
+const isi = [...buatRingkasan(vis), ...isiSetelahRingkasan];
 const numRef = (ref) => ({ reference: ref, levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 340 } } } }] });
 const doc = new Document({
   creator: "Sanggabiz", title: "Kelas Offline Modernpreneur di Jakarta",
@@ -657,5 +706,9 @@ const doc = new Document({
 
 const outDir = path.join(__dirname, "..", "proposal");
 fs.mkdirSync(outDir, { recursive: true });
-const out = path.join(outDir, "v2 Proposal Kerja Sama Kelas Offline Modernpreneur - Jakarta.docx");
-Packer.toBuffer(doc).then((buf) => { fs.writeFileSync(out, buf); console.log("ditulis:", out); });
+const out = path.join(outDir, "v3 Proposal Kerja Sama Kelas Offline Modernpreneur - Jakarta.docx");
+const buf = await Packer.toBuffer(doc);
+fs.writeFileSync(out, buf);
+console.log("ditulis:", out);
+}
+main();
