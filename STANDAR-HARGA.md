@@ -217,6 +217,9 @@ Terlalu tinggi, klien akan memotong atau menolak:
 |---|---|---|---|---|---|
 | 17 Oktober 2026 | Seluruh tabel bagian 4 | lihat atas | SBM 2026 dan lainnya | Acuan awal | SLB Kaltim |
 | 17 Oktober 2026 | Pembicara, kit, fee, konsumsi, komponen tambahan | lihat `ARAHAN-PRIYO.md` | Pak Priyo Pamungkas | Draf ChatGPT untuk 80 peserta | SLB Kaltim |
+| 30 November 2026 | Paket meeting hotel Jakarta | Setengah hari Rp 250.000 - 400.000, sehari Rp 350.000 - 380.000 per orang [P] | Sofyan Hotel Tebet, Azka, Liberty Thamrin, Ambhara, Golden Boutique | Halaman paket publik, sebagian tidak bertanggal | Modernpreneur |
+| 30 November 2026 | Pendukung acara Jakarta | Usher Rp 300.000 - 700.000 per hari, MC mulai Rp 1.500.000, fotografer 4 jam Rp 750.000 - 2.400.000 [P] | Halaman vendor | Lihat `modernpreneur/02-RISET-HARGA-JAKARTA.md` | Modernpreneur |
+| 30 November 2026 | Platform tiket dan iklan | Loket 3,5 persen termasuk PPN. CPM Meta Indonesia sekitar Rp 27.393, CPC sekitar Rp 1.709 [P] | Loket, Adsumo | Lihat berkas riset yang sama | Modernpreneur |
 
 ## 9. Sumber
 
