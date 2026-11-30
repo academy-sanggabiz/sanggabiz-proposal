@@ -1,6 +1,6 @@
 # FORMAT STANDAR PROPOSAL SANGGABIZ
 
-Tiga bentuk halaman yang sudah dipakai Sanggabiz dan menjadi standar bila dibutuhkan. Contoh gambarnya ada di `reference/format-standar/`. Tidak semua proposal memakai ketiganya. Pakai sesuai isi.
+Empat bentuk halaman yang sudah dipakai Sanggabiz dan menjadi standar bila dibutuhkan. Contoh gambarnya ada di `reference/format-standar/`. Tidak semua proposal memakai keempatnya. Pakai sesuai isi.
 
 ## Unsur yang sama di semua halaman
 | Unsur | Isi |
@@ -32,6 +32,35 @@ Contoh: `03-strategi-dan-metode-pelaksanaan.png`.
 - Alur bernomor 1 sampai 8 berbentuk zig-zag. Tiap tahap adalah kotak abu `#D9D9D9` bersudut bulat dengan lingkaran nomor teal `#33BCCF`, judul tahap, deretan ikon kegiatan dengan teks di bawahnya, dan label ungu muda `#E2A9F1` berisi jumlah peserta atau dokumen keluaran (misalnya "#200 Peserta").
 - Panah putih menghubungkan kotak mengikuti urutan.
 - Dipakai untuk: gambaran pelaksanaan end to end yang rinci pada program besar.
+
+## Tipe 4: Silabus satu hari (standar silabus Sanggabiz)
+Ditetapkan 12 November 2026 sebagai standar silabus. Rujukan: `reference/format-standar/05-silabus-satu-hari-rujukan.pptx` dan gambar per halaman di `reference/format-standar/05-silabus-satu-hari/`. Berkas rujukan berasal dari proposal In-House Training Pelayanan Inklusif PT BPR NBP 27. Contoh penerapan: `asia-pramulia/proposal/` dengan skrip `asia-pramulia/_build/build_deck.py`.
+
+Bentuk umum: landscape 16:9. Kepala halaman berisi logo Sanggabiz kiri dan tahun kanan, dengan garis ungu `#8B5CF6`. Kaki halaman berisi garis hitam dan tiga kontak dengan ikon bulat. Judul huruf kapital tebal rata tengah, warna `#111111`, dengan satu baris subjudul abu di bawahnya. Font Inter untuk isi dan Montserrat untuk label. Warna utama teal `#15908F` (kepala tabel), teal muda `#D7ECEC` (kolom pertama), selang-seling `#F2F8F9`, navy `#13314F` dan `#145B78` (kepala kartu), ungu muda `#FBF3FE` dengan garis `#E2A9F1` (kotak catatan).
+
+Urutan halaman:
+| Halaman | Isi |
+|---|---|
+| Silabus satu hari | Judul "SILABUS PELATIHAN: ...", subjudul (program, klien, kota, jumlah peserta, jam), dua baris gambaran, tiga kartu angka (angka besar teal, label kapital, satu kalimat), lalu tabel rundown tiga kolom: Waktu (WIB), Kegiatan, Yang terjadi. Baris rehat miring dan abu |
+| Rincian modul | Dua modul per halaman. Tabel lima kolom: Modul (label teal, judul tebal navy, jam), Yang dipelajari (butir), Kegiatan peserta (butir yang menggambarkan kejadian nyata), Alat dan media ("Alat:" dan "Media:" teal tebal), Hasil (satu kalimat) |
+| Yang didapat klien | Tiga kartu berkepala navy: untuk peserta, untuk atasan atau manajemen, cara kami memastikan hasilnya. Di bawahnya satu kotak catatan ungu muda dengan kalimat pembuka tebal |
+| Contoh aset | Gambar aset yang dibawa pulang peserta dengan label kecil teal, ditambah tiga kotak keterangan: Apa ini, catatan, Dipakai di |
+| Rincian anggaran | Tabel per baris dengan volume dan harga satuan, dikelompokkan per tahap, satu baris Fee 10 persen, total sudah termasuk pajak. Di kanan: kartu total, kartu "Sudah termasuk", kartu "Disediakan klien", dan catatan efisiensi. Angka mengikuti `STANDAR-HARGA.md` |
+
+Halaman tambahan yang boleh dipakai bila program membutuhkannya: halaman alur (kartu per sesi yang menunjukkan hasil yang diteruskan ke sesi berikutnya) dan halaman daftar alat bantu (tabel Alat, Isi, Bentuk).
+
+Cara membuat: salin bentuk dari berkas rujukan, lalu ganti isinya. Jangan menggambar ulang dari nol, supaya ukuran dan warnanya sama persis. Lihat `asia-pramulia/_build/build_deck.py` sebagai contoh.
+
+## Tipe 4, catatan penerapan di pest-control
+Catatan penggabungan 30 November 2026: standar Tipe 4 ditulis di dua sesi berbeda pada hari yang sama. Rincian utamanya di bagian sebelum ini. Bagian ini mencatat bentuk yang dipakai di `pest-control/`. Tim perlu menyatukan keduanya bila ada perbedaan.
+
+Contoh: `05-silabus-dan-alat-bantu-IHT-Asia-Pramulia.pptx` (dan PDF-nya). Ditetapkan tim sebagai standar silabus pelatihan pada 12 November 2026, menggantikan bentuk spreadsheet untuk pelatihan korporat satu hari. Dipakai pertama di `pest-control/`.
+- Slide 16:9 berlatar putih. Kepala: logo Sanggabiz kiri, tahun kanan, garis ungu `#8B5CF6`. Kaki: garis hitam tipis dan tiga kontak dengan lingkaran cyan `#34BDCF`.
+- Judul huruf kapital Montserrat tebal, hitam, rata tengah. Subjudul Inter kecil abu. Isi memakai Inter.
+- Urutan halaman: (1) ringkasan dengan tiga kotak angka (topik, kasus atau peserta, alat) dan tabel rundown, (2) alur empat sesi berupa kartu berkepala biru tua `#145B78` dengan butir Topik, Pertanyaan, Diteruskan, dan kotak kasus pelatihan berlatar ungu muda, (3) satu slide per sesi berisi tabel kepala teal `#15908F`, (4) hasil untuk peserta, manajemen, dan cara memastikan hasil, ditambah kotak fasilitator, (5) toolkit alat bantu, (6) contoh alat bantu dengan tangkapan layar lembar kerja dan tiga kotak samping (Apa ini, Data kasus, Dipakai di).
+- Tabel sesi: kolom Topik (latar teal muda `#D7ECEC`, nomor topik, judul, jam), Yang dipelajari, Kegiatan peserta, Alat dan media, Hasil. Di `pest-control/` kolom kedua diberi "Tujuan" dengan kata kerja Bloom, kegiatan diberi menit, dan kolom Hasil memuat Output dan Ukuran, agar memenuhi `ATURAN-PROPOSAL.md` bagian 3.
+- Satu kasus latihan dipakai sepanjang hari dan hasil satu sesi diteruskan ke sesi berikutnya. Data kasus ditulis sebagai buatan Sanggabiz, bukan data klien.
+- Alat bantu berupa lembar kerja Excel dengan rumus hidup yang dibawa pulang peserta.
 
 ## Gaya silabus yang sudah ada
 Arahan tim, 26 November 2026: **setiap kali diminta membuat silabus, tanyakan dulu gaya mana yang dipakai.** Jangan memilih sendiri. Pilihan saat ini:
@@ -70,21 +99,3 @@ Format: Word A4 portrait dengan PDF, kepala halaman berisi nama modul dan status
 ## Catatan
 - Format ini memakai warna cyan dan biru. Compro Sanggabiz memakai navy `#0B396D` dan kuning `#FFC00C`. Pilih satu keluarga warna per dokumen dan konsisten. Proposal SLB Kaltim memakai keluarga compro.
 - Format standar belum dipasang di proposal SLB Kaltim. Dipakai bila nanti diperlukan.
-
-## Tipe 4: Silabus satu hari (standar silabus Sanggabiz)
-Ditetapkan 12 November 2026 sebagai standar silabus. Rujukan: `reference/format-standar/05-silabus-satu-hari-rujukan.pptx` dan gambar per halaman di `reference/format-standar/05-silabus-satu-hari/`. Berkas rujukan berasal dari proposal In-House Training Pelayanan Inklusif PT BPR NBP 27. Contoh penerapan: `asia-pramulia/proposal/` dengan skrip `asia-pramulia/_build/build_deck.py`.
-
-Bentuk umum: landscape 16:9. Kepala halaman berisi logo Sanggabiz kiri dan tahun kanan, dengan garis ungu `#8B5CF6`. Kaki halaman berisi garis hitam dan tiga kontak dengan ikon bulat. Judul huruf kapital tebal rata tengah, warna `#111111`, dengan satu baris subjudul abu di bawahnya. Font Inter untuk isi dan Montserrat untuk label. Warna utama teal `#15908F` (kepala tabel), teal muda `#D7ECEC` (kolom pertama), selang-seling `#F2F8F9`, navy `#13314F` dan `#145B78` (kepala kartu), ungu muda `#FBF3FE` dengan garis `#E2A9F1` (kotak catatan).
-
-Urutan halaman:
-| Halaman | Isi |
-|---|---|
-| Silabus satu hari | Judul "SILABUS PELATIHAN: ...", subjudul (program, klien, kota, jumlah peserta, jam), dua baris gambaran, tiga kartu angka (angka besar teal, label kapital, satu kalimat), lalu tabel rundown tiga kolom: Waktu (WIB), Kegiatan, Yang terjadi. Baris rehat miring dan abu |
-| Rincian modul | Dua modul per halaman. Tabel lima kolom: Modul (label teal, judul tebal navy, jam), Yang dipelajari (butir), Kegiatan peserta (butir yang menggambarkan kejadian nyata), Alat dan media ("Alat:" dan "Media:" teal tebal), Hasil (satu kalimat) |
-| Yang didapat klien | Tiga kartu berkepala navy: untuk peserta, untuk atasan atau manajemen, cara kami memastikan hasilnya. Di bawahnya satu kotak catatan ungu muda dengan kalimat pembuka tebal |
-| Contoh aset | Gambar aset yang dibawa pulang peserta dengan label kecil teal, ditambah tiga kotak keterangan: Apa ini, catatan, Dipakai di |
-| Rincian anggaran | Tabel per baris dengan volume dan harga satuan, dikelompokkan per tahap, satu baris Fee 10 persen, total sudah termasuk pajak. Di kanan: kartu total, kartu "Sudah termasuk", kartu "Disediakan klien", dan catatan efisiensi. Angka mengikuti `STANDAR-HARGA.md` |
-
-Halaman tambahan yang boleh dipakai bila program membutuhkannya: halaman alur (kartu per sesi yang menunjukkan hasil yang diteruskan ke sesi berikutnya) dan halaman daftar alat bantu (tabel Alat, Isi, Bentuk).
-
-Cara membuat: salin bentuk dari berkas rujukan, lalu ganti isinya. Jangan menggambar ulang dari nol, supaya ukuran dan warnanya sama persis. Lihat `asia-pramulia/_build/build_deck.py` sebagai contoh.
