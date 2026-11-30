@@ -77,3 +77,42 @@ Temuan utama untuk pimpinan: tiga acara dalam enam bulan belum cukup untuk menut
 ## 6. Riwayat
 
 - 30 November 2026: v1 dibuat dari MoM 27 November 2026, data followers @masputra.ip, dan riset harga dan pasar Jakarta.
+
+## 7. Versi 2 (30 November 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> untuk biaya mungkin jangan langsung ketika berhalan , itu terlihat tidak masuk akal dan beresiko, aku penegne proposalnya dilihat dair break time , jadi kita akan melakukan beberapa hal seperti pendaftaran dll, tapi kalau nanti angka sekian ada yang daftar di jakarta maka kita hentikan atau dirubah caraya, jadi di fase 0 itu seperti fase validasi bersama apakah kelas ini bagus dilakukan dengan syarat ini dan hal2 ini aja yang kana kita lakukan untuk kmelakuikan validasi itu. dan berikan kedua belah pihak harus ngapaiun dan habis berapa, jadi jelas tanggung jawba msing2 dan kelaur apa masing2(dari segi orang dan finance)
+
+Tafsiran Claude: "break time" dibaca sebagai titik impas (break-even) dan titik berhenti. Koreksi bila maksudnya lain.
+
+Yang berubah dari v1:
+1. Fase 0 validasi bersama 5 minggu (7 Desember 2026 - 9 Januari 2027). Tidak ada sewa tempat. Pendaftaran minat gratis dan kursi prioritas dengan tanda jadi Rp 250.000 yang dikembalikan penuh bila batal.
+2. Temu Audiens di hotel dihapus karena tidak menutup biaya vendornya sendiri walaupun penuh.
+3. Tiga titik keputusan dengan angka dari titik impas: 11 Januari (kursi prioritas 25), 16 Januari (kursi lunas, impas vendor 21), 3 April (coaching 5).
+4. Tabel siapa keluar apa (orang dan uang) per fase.
+5. Workshop dimajukan ke Sabtu 30 Januari 2027, harga opsi naik ke Rp 1.200.000 kursi prioritas dan Rp 1.500.000 normal. Coaching 17 April, 8 Mei, 22 Mei 2027.
+6. Skema uang disederhanakan: Fase 0 tidak ditagih (Modernpreneur dana iklan Rp 1 juta, Sanggabiz waktu tim Rp 12,25 juta). Fase 1 dan 2 dibayar penuh setelah lolos titik keputusan. Bagi hasil 20 persen laba program untuk Sanggabiz bila laba positif.
+7. Istilah akademik dihapus sesuai `ATURAN-PROPOSAL.md` bagian 0. Panjang 17 halaman.
+
+Keputusan yang perlu persetujuan pimpinan Sanggabiz:
+1. Waktu tim Fase 0 senilai Rp 12.250.000 tidak ditagih, apa pun hasilnya.
+2. Bagi hasil 20 persen laba program.
+3. Pada batas bawah (workshop 25 peserta, coaching batal) Modernpreneur rugi sekitar Rp 21,1 juta. Angka ini terlihat di ringkasan. Bila terlalu besar bagi Mas Putra, naikkan batas lanjut workshop atau pakai ruang yang lebih hemat.
+
+Hitungan v2 (dari `_build/build_proposal.js`):
+
+| Fase | Biaya vendor | Jasa tim | Total dengan fee |
+|---|---|---|---|
+| Fase 0 | 1.000.000 (iklan, dibayar Modernpreneur) | 12.250.000 (tidak ditagih) | tidak ditagih |
+| Fase 1 | 26.800.000 | 21.050.000 | 52.635.000 |
+| Fase 2 | 18.150.000 | 20.500.000 | 42.515.000 |
+
+| Skenario | Workshop / coaching | Laba program | Modernpreneur | Sanggabiz terhadap tarif penuh |
+|---|---|---|---|---|
+| Berhenti di Fase 0 | 0 / 0 | -1.000.000 | -1.000.000 | -12.250.000 |
+| Batas bawah | 25 / 0 | -21.066.250 | -21.066.250 | -7.465.000 |
+| Dasar | 30 / 7 | 3.727.500 | 2.982.000 | -2.854.500 |
+| Optimis | 40 / 10 | 42.810.000 | 34.248.000 | 4.962.000 |
+
+Titik impas: workshop 21 peserta untuk biaya vendor, 41 untuk biaya penuh. Coaching 3 untuk biaya vendor, 5 untuk biaya penuh. Program impas penuh pada workshop 30 dan coaching 7.

@@ -28,6 +28,15 @@ Standar ini ditambah setiap ada proyek baru. Pelajaran dicatat di bagian 7 denga
 | 8 | Tindak lanjut | Penjualan program berikutnya ke peserta, testimoni, konten pascaacara | H+1 sampai H+14 |
 | 9 | Evaluasi dan keputusan kota | Ulang di kota sama, naikkan harga atau kapasitas, atau buka kota kedua | Setelah acara ketiga |
 
+## 2a. Fase 0: validasi bersama sebelum biaya besar
+
+Ditambahkan 30 November 2026 dari arahan tim pada proposal Modernpreneur v2. Setiap proyek dibuka dengan Fase 0 yang murah, sebelum tempat dipesan.
+1. Isinya: baca data mitra, survei minat, pendaftaran minat gratis, kursi prioritas dengan tanda jadi yang dikembalikan penuh bila batal, dan uji iklan dengan dana terbatas.
+2. Tempat hanya ditahan tanggalnya tanpa uang muka.
+3. Angka keputusan dihitung dari titik impas acara pertama dan disepakati sebelum pendaftaran dibuka. Kolomnya lanjut, ubah cara, berhenti.
+4. Proposal menulis untuk setiap fase apa yang dikerjakan dan apa yang dikeluarkan masing-masing pihak, dari sisi orang (jam atau orang-bulan) dan uang.
+5. Proposal menampilkan hasil bila berhenti di setiap titik keputusan, supaya pimpinan melihat batas rugi sebelum setuju.
+
 ## 3. Data minimum yang diminta dari mitra
 
 | Data | Untuk apa |
