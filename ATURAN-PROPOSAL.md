@@ -35,6 +35,7 @@ Contoh penerapan: `aqiqah-alkautsar/proposal/v1 Proposal Training CS Closing - A
 
 4. Setiap proposal menyebut metode yang dipakai dan di bagian mana metode itu muncul (misalnya ADDIE pada alur program, Bloom pada rumusan tujuan, Kirkpatrick pada evaluasi).
    (Direvisi 3 November 2026, lihat bagian 0: nama metode tidak lagi ditulis di dokumen klien. Metode cukup dicatat di catatan tim proyek.)
+5. Sejak 3 November 2026 nama metode dan istilah akademiknya hanya ditulis di catatan tim. Di dokumen klien metode cukup terlihat dari cara kegiatannya ditulis, dengan bahasa sehari-hari (lihat bagian 0 dan 10).
 
 ## 2. Backward design (preferensi Nauval dan rekan kantor)
 Nauval dan beberapa rekan kantor menyukai pendekatan ini. Alurnya:
@@ -67,6 +68,9 @@ Silabus ditulis per sesi dan per topik, cukup rinci supaya semua pembaca memaham
 (Butir 2 sampai 4 direvisi pada 17 Oktober 2026. Versi sebelumnya melarang baris biaya manajemen dan menyerap fee ke komponen produk.)
 5. Honor pemateri dan harga tempat memakai acuan pasar atau standar biaya pemerintah yang dapat ditunjukkan. Pemateri lokal bila ada, untuk meniadakan biaya mobilisasi.
 6. Jumlah pengajar sesuai kebutuhan nyata. Tidak menambah orang agar terlihat besar.
+7. **Anggaran disusun dari sudut pandang klien** (arahan tim, 3 November 2026). Pertanyaannya: paket mana yang paling menarik bagi klien, bukan dari mana tim Sanggabiz berangkat. Kantor Sanggabiz di Yogyakarta, tetapi trainer, mentor, dan peraga dicari di dekat lokasi klien supaya tidak ada biaya menginap dan transport jauh. Pagu klien adalah batas keras. Bila harga standar melewati pagu, sesuaikan cakupan dan volume, lalu tulis alasan untuk setiap harga di luar rentang `STANDAR-HARGA.md` di catatan tim.
+   Kutipan arahan (tidak diubah):
+   > tim sanggabiz ada di kota jogja, tapi belum tentu dari sana juga, mungkin mentor malah cari di sekotar jakarta, jadi bukan rasional dari segi sanggabiz, tapi budget anggaran yang paling menarik dari segi user ya gitu pola pikir buat anggaran
 
 ## 4a. Menyusun proposal dari proses bisnis
 Usul Pak Priyo Pamungkas (Sanggabiz), diteruskan Muchson pada 17 Oktober 2026 saat membahas anggaran SLB Kaltim. Berlaku untuk proposal berikutnya. Kutipan chat, tidak diubah:
@@ -135,3 +139,20 @@ Arahan tim, 10 November 2026, dari proposal PT Asia Pramulia (`asia-pramulia/`).
 7. Proposal tidak menjanjikan angka hasil dari pemakaian alat dan tidak menyebut alat sebagai pengganti sistem milik klien.
 8. LMS Sanggabiz boleh ditawarkan sebagai opsi lanjutan untuk materi yang bisa dipelajari mandiri. Tulis fitur dan harga LMS hanya bila sudah diisi tim dan harganya mengikuti `STANDAR-HARGA.md`. Tulis juga bahwa belajar mandiri tidak menggantikan sesi praktik untuk topik yang butuh latihan dengan data.
 9. Bila klien belum tahu kebutuhannya, tawarkan katalog modul dan paket dengan kedalaman yang jelas (pengenalan atau praktik), dan jujur soal apa yang bisa dilakukan peserta setelah tiap kedalaman. Ini pengecualian dari bagian 4 butir 1 (satu opsi) dan perlu persetujuan Pak Priyo atau Muchson.
+
+## 10. Proposal untuk pembaca awam (arahan tim, 3 November 2026)
+Catatan penggabungan 30 November 2026: arahan yang sama juga tercatat di bagian 0 dari sesi lain. Bila ada perbedaan, bagian 0 yang berlaku.
+
+Arahan ini muncul saat meninjau draf v1 proposal IHT layanan disabilitas PT BPR NBP 27. Draf itu dinilai terlalu teknis. Tujuan proposal adalah **mudah dipahami dan meyakinkan**, bukan mencatat semua hal teknis. Orang awam yang membaca silabus harus langsung paham kegiatannya akan seperti apa.
+
+Kutipan arahan (tidak diubah):
+> jadi proposal tu objektifnya bukan nulis secara teknis semua hal. tapi nulis mudah di pahami dan meyaknkan orang ketika baca proposalnya. dan ketika orang awam baca silabus juga paham akan sepert apa dan apa kegiatannay
+
+Cara menerapkan:
+1. **Tanpa istilah akademik di dokumen klien.** Jangan menulis kode Bloom (C1 sampai C6), andragogi, Kirkpatrick, ADDIE, backward design, N-gain, rubrik, atau nama teori lain. Gantinya, tulis apa yang dilakukan dan dirasakan peserta. Contoh: "setiap peserta pernah memandu dan pernah dipandu" lebih jelas daripada "peserta mampu memperagakan (C3)". Nama metode tetap boleh dicatat di catatan tim.
+2. **Silabus dibaca seperti cerita kegiatan.** Kolom yang dipakai: modul dan waktu, yang dipelajari, kegiatan peserta, alat dan media, hasil. Kegiatan ditulis berurutan dengan kalimat biasa. Rincian menit per menit disimpan di panduan fasilitator, tidak di proposal.
+3. **Alat dan media ditulis umum.** Sebut benda yang dipakai (penutup mata, kursi roda, papan tulis genggam, slip kosong) dan medianya (presentasi, peragaan langsung, modul cetak). Jangan merujuk ke nomor aset, nomor slide, atau nama berkas kit.
+4. **Cukup satu contoh aset di proposal**, yang paling mudah membuat pembaca membayangkan hasil pelatihan. Contoh itu dibuat dengan desain terbaik. Aset lain (tes, lembar pengamatan, formulir, panduan fasilitator) cukup disebut di daftar hasil atau disimpan sebagai dokumen kerja.
+5. **Tonjolkan yang meyakinkan pembaca**: siapa yang memandu, apa yang benar-benar dipraktikkan, apa yang dibawa pulang, dan apa yang didapat klien. Tulis dari sudut pandang klien ("yang didapat PT X").
+6. **Istilah dari TOR klien tetap dipakai** (misalnya pre-test, post-test, role-play, sighted guide), dengan penjelasan singkat bila perlu.
+7. Dokumen kerja untuk tim (panduan fasilitator, catatan tim) tetap boleh rinci dan teknis.
