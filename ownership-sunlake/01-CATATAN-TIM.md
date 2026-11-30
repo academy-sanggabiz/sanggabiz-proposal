@@ -43,7 +43,8 @@ Semua juga ditandai stabilo kuning di docx.
 ## 4. Belum dikerjakan
 1. Anggaran. Chat hanya meminta silabus. Bila diminta, susun mengikuti `../STANDAR-HARGA.md` dan `../ARAHAN-PRIYO.md`. Daftar bahan di bagian 6 docx bisa dipakai sebagai dasar baris perlengkapan.
 2. Riset ruang Hotel Sunlake (ukuran, kapasitas round table, harga). Belum dilakukan karena tempat sudah ditentukan klien.
-3. Slide materi dan desain kartu kasus serta kartu komitmen.
+3. Slide materi trainer (isi Topik 1 dan Topik 2). Kartu kasus, kartu komitmen, papan skor, dan slide aturan game sudah ada di `aset-game/`.
+4. Foto nyata kegiatan. Ilustrasi di `aset-game/gambar/` adalah gambar skema. Bila ada foto pelatihan Sanggabiz sebelumnya yang memakai game ini, foto itu bisa menggantikan ilustrasi.
 
 ## 5. Daftar cek klaim
 | Klaim di docx | Sumber |

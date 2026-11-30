@@ -4,15 +4,19 @@
 >
 > Proyek terpisah. Jangan mencampur aturan, aset, atau klaim dengan folder lain.
 
-Dibuat: 30 November 2026. Status: **silabus v1 jadi, menunggu tinjauan Muchson dan Agatha.** Permintaan dari Agatha (Team BD) di grup, 26 November 2026. Nama klien belum disebut di chat.
+Dibuat: 30 November 2026. Status: **silabus v1 (docx dan pptx) dan aset game jadi, menunggu tinjauan Muchson dan Agatha.** Permintaan dari Agatha (Team BD) di grup, 26 November 2026. Nama klien belum disebut di chat.
 
 ## Isi folder
 | File | Fungsi |
 |---|---|
 | `silabus/v1 Silabus Ownership and Responsibility 2 Jam - Hotel Sunlake.docx` | **Silabus untuk klien.** 12 halaman: gambaran, tujuan, pendekatan, ringkasan sesi, rincian 6 sesi, bahan game, evaluasi, hasil, alternatif tema Ethics and Professionalism, kartu kasus, kartu komitmen |
+| `silabus/v1 Silabus Ownership and Responsibility 2 Jam - Hotel Sunlake.pptx` | **Silabus dalam pptx** (8 slide, format standar tipe 1 varian slide): sampul, gambaran dan tujuan, alur 120 menit, silabus bagian 1 dan 2, aktivitas dan ukuran, dua game, penutup. Dibuat 30 November 2026 atas permintaan pengguna: "silabusnya aja dan dalam bentuk pptx" |
+| `aset-game/v1 Aset Game - Menulis dengan Benang dan Marshmallow Challenge.pptx` | **Aset game** (19 slide): susunan meja, slide aturan dan pembahasan untuk layar, isi kit, cara mengukur, papan skor, 8 kartu kasus siap cetak, kartu komitmen 4 per halaman, daftar belanja. Catatan fasilitator ada di speaker notes |
+| `aset-game/gambar/` | Ilustrasi PNG: susunan Game 1 tampak atas (ronde 1 dan 2), isi kit Marshmallow Challenge, contoh menara dan cara mengukur. Digambar sendiri, bebas dipakai |
 | `01-CATATAN-TIM.md` | Keputusan desain dan alasannya, isian tim, pertanyaan untuk klien |
 | `sumber/chat-agatha-26-nov-2026.md` | Chat asli, tidak diubah |
 | `_build/build_silabus.js` | Skrip pembuat docx. Jalankan dari `_build/`: `NODE_PATH=$(npm root -g) node build_silabus.js` |
+| `_build/build_pptx.js`, `_build/gambar_game.js` | Skrip pembuat kedua pptx dan ilustrasi. Butuh `pptxgenjs`, `react-icons`, `react`, `react-dom`, `sharp` (npm global). Jalankan dari `_build/`: `NODE_PATH=$(npm root -g) node build_pptx.js` |
 
 ## Fakta dari chat
 | Butir | Isi | Sumber |
