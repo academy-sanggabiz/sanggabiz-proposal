@@ -3,7 +3,7 @@
 Isi catatan ini hanya untuk tim. Tidak dikirim ke klien.
 
 ## 0. Perubahan v2 (3 November 2026)
-Arahan tim: v1 terlalu teknis. Proposal harus mudah dipahami orang awam dan meyakinkan. Arahan ini dicatat sebagai aturan umum di `../ATURAN-PROPOSAL.md` bagian 9.
+Arahan tim: v1 terlalu teknis. Proposal harus mudah dipahami orang awam dan meyakinkan. Arahan ini dicatat sebagai aturan umum di `../ATURAN-PROPOSAL.md` bagian 10 (sama dengan bagian 0).
 1. Istilah akademik dihapus dari dokumen klien: kode Bloom, andragogi, Kirkpatrick, N-gain, rubrik. Metodenya tetap sama dan dicatat di sini: andragogi pada kegiatan, Bloom pada rumusan hasil, Kirkpatrick level 1 sampai 3 pada cara memastikan hasil.
 2. Silabus ditulis sebagai cerita kegiatan: yang dipelajari, kegiatan peserta, alat dan media, hasil. Rincian menit tetap ada di Panduan Fasilitator (kit 00).
 3. Alat dan media ditulis umum, tanpa nomor aset atau slide.
