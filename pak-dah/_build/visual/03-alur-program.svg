@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1223 555" width="1223" height="555" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<line x1="101.91666666666667" y1="60" x2="1121.0833333333333" y2="60" stroke="#D7ECEC" stroke-width="6"/>
+<circle cx="101.91666666666667" cy="60" r="34" fill="#0D5C5B"/><g transform="translate(82.4,40.5) scale(1.629)"><circle cx="10" cy="10" r="6.5" fill="none" stroke="#fff" stroke-width="2.8"/><path d="M15 15l6 6" stroke="#fff" stroke-width="3" stroke-linecap="round"/></g>
+<rect x="19.91666666666667" y="106" width="164" height="28" rx="14.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="101.91666666666667" y="123.3">H-14 sampai H-7</tspan></text>
+<text font-size="15.5" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="101.91666666666667" y="161.9">Pendaftaran</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="middle"><tspan x="101.91666666666667" y="185.2">Formulir pendaftaran per</tspan><tspan x="101.91666666666667" y="201.5">OPD. Peserta diminta membawa</tspan><tspan x="101.91666666666667" y="217.8">daftar dan salinan dokumen</tspan><tspan x="101.91666666666667" y="234.0">kerja sama OPD-nya.</tspan></text>
+<rect x="15.916666666666671" y="262" width="172" height="34" rx="17.0" fill="#E2A9F1"/><text font-size="12" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="101.91666666666667" y="274.8">Daftar peserta dan data</tspan><tspan x="101.91666666666667" y="289.8">awal</tspan></text>
+<circle cx="305.75" cy="60" r="34" fill="#0D5C5B"/><g transform="translate(286.2,40.5) scale(1.629)"><rect x="4" y="4" width="16" height="11" rx="1.5" fill="#fff"/><path d="M1.5 18h21l-2 2.5h-17z" fill="#fff"/></g>
+<rect x="223.75" y="106" width="164" height="28" rx="14.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="305.75" y="123.3">H-7 sampai H-1</tspan></text>
+<text font-size="15.5" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="305.75" y="161.9">Persiapan kelas</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="middle"><tspan x="305.75" y="185.2">Akun Google peserta dicek.</tspan><tspan x="305.75" y="201.5">Templat dibagikan lewat</tspan><tspan x="305.75" y="217.8">Google Drive. Kuis awal 10</tspan><tspan x="305.75" y="234.0">soal.</tspan></text>
+<rect x="219.75" y="262" width="172" height="34" rx="17.0" fill="#E2A9F1"/><text font-size="12" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="305.75" y="282.3">Templat siap di Drive</tspan></text>
+<circle cx="509.58333333333337" cy="60" r="34" fill="#15908F"/><g transform="translate(490.0,40.5) scale(1.629)"><circle cx="8" cy="7" r="3.5" fill="#fff"/><path d="M1 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5z" fill="#fff"/><circle cx="17" cy="8" r="3" fill="#fff" opacity="0.8"/><path d="M14 14.2c1-.5 2-.7 3-.7 3.4 0 6 2.2 6 5.5h-6.5c0-2-.9-3.6-2.5-4.8z" fill="#fff" opacity="0.8"/></g>
+<rect x="427.58333333333337" y="106" width="164" height="28" rx="14.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="509.58333333333337" y="123.3">2 hari</tspan></text>
+<text font-size="15.5" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="509.58333333333337" y="161.9">Kelas Basic</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="middle"><tspan x="509.58333333333337" y="185.2">Database kerja sama 1 OPD</tspan><tspan x="509.58333333333337" y="201.5">dan angka IKU</tspan></text>
+<rect x="423.58333333333337" y="262" width="172" height="34" rx="17.0" fill="#E2A9F1"/><text font-size="12" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="509.58333333333337" y="282.3">Database OPD</tspan></text>
+<circle cx="713.4166666666666" cy="60" r="34" fill="#0071CE"/><g transform="translate(693.9,40.5) scale(1.629)"><path d="M3 17a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 17l5-6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17" r="2.2" fill="#fff"/></g>
+<rect x="631.4166666666666" y="106" width="164" height="28" rx="14.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="713.4166666666666" y="123.3">3 hari</tspan></text>
+<text font-size="15.5" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="713.4166666666666" y="161.9">Kelas Intermediate</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="middle"><tspan x="713.4166666666666" y="185.2">Dashboard Looker Studio dan</tspan><tspan x="713.4166666666666" y="201.5">narasi evaluasi</tspan></text>
+<rect x="627.4166666666666" y="262" width="172" height="34" rx="17.0" fill="#E2A9F1"/><text font-size="12" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="713.4166666666666" y="282.3">Dashboard OPD</tspan></text>
+<circle cx="917.25" cy="60" r="34" fill="#0B4F8A"/><g transform="translate(897.7,40.5) scale(1.629)"><rect x="3" y="12" width="4" height="9" fill="#fff"/><rect x="10" y="7" width="4" height="14" fill="#fff"/><rect x="17" y="3" width="4" height="18" fill="#fff"/></g>
+<rect x="835.25" y="106" width="164" height="28" rx="14.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="917.25" y="123.3">3 hari</tspan></text>
+<text font-size="15.5" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="917.25" y="161.9">Kelas Advanced</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="middle"><tspan x="917.25" y="185.2">Analisis dampak, temuan,</tspan><tspan x="917.25" y="201.5">rekomendasi, laporan</tspan></text>
+<rect x="831.25" y="262" width="172" height="34" rx="17.0" fill="#E2A9F1"/><text font-size="12" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="917.25" y="282.3">Laporan evaluasi</tspan></text>
+<circle cx="1121.0833333333335" cy="60" r="34" fill="#0D5C5B"/><g transform="translate(1101.5,40.5) scale(1.629)"><path d="M2 4h12a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2H8l-4 3v-3H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#fff"/><path d="M18 9h3a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-1v3l-4-3h-5a2 2 0 0 1-2-2v-1h5a3 3 0 0 0 3-3z" fill="#fff" opacity="0.75"/></g>
+<rect x="1039.0833333333335" y="106" width="164" height="28" rx="14.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="1121.0833333333335" y="123.3">Setelah kelas</tspan></text>
+<text font-size="15.5" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="1121.0833333333335" y="161.9">Forum pasca pelatihan</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="middle"><tspan x="1121.0833333333335" y="185.2">Forum koordinasi, rekaman</tspan><tspan x="1121.0833333333335" y="201.5">kelas, dan video tutorial</tspan><tspan x="1121.0833333333335" y="217.8">templat di Google Drive.</tspan></text>
+<rect x="1035.0833333333335" y="262" width="172" height="34" rx="17.0" fill="#E2A9F1"/><text font-size="12" fill="#1D1D1F" text-anchor="middle" font-weight="bold"><tspan x="1121.0833333333335" y="282.3">Pendampingan berlanjut</tspan></text>
+<rect x="413.6666666666667" y="20" width="599.5" height="292" rx="16" fill="none" stroke="#999999" stroke-width="1.5" stroke-dasharray="6 5"/>
+<text font-size="12.5" fill="#555555" text-anchor="middle" font-style="italic"><tspan x="713.4166666666667" y="333.2">Tiap level bisa diambil terpisah. Peserta Intermediate dan Advanced membawa hasil level</tspan><tspan x="713.4166666666667" y="348.9">sebelumnya atau memakai data contoh.</tspan></text>
+<line x1="0" y1="411" x2="1223" y2="411" stroke="#D9D9D9" stroke-width="1.2"/>
+<text font-size="12" fill="#555555" text-anchor="start" font-weight="bold"><tspan x="0" y="431.8">CARA BELAJAR DI SETIAP SESI</tspan></text>
+<rect x="0.0" y="447" width="293.75" height="100" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="36.0" cy="497" r="22" fill="#15908F"/><g transform="translate(23.4,484.4) scale(1.054)"><path d="M4 4h16a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-9l-5 4v-4H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z" fill="#fff"/></g>
+<text font-size="14" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="70.0" y="473.6">Contoh nyata</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="70.0" y="493.8">Pemandu Pemkot Yogyakarta</tspan><tspan x="70.0" y="508.8">menunjukkan cara mereka bekerja</tspan></text>
+<rect x="309.75" y="447" width="293.75" height="100" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="345.75" cy="497" r="22" fill="#15908F"/><g transform="translate(333.1,484.4) scale(1.054)"><rect x="4" y="4" width="16" height="11" rx="1.5" fill="#fff"/><path d="M1.5 18h21l-2 2.5h-17z" fill="#fff"/></g>
+<text font-size="14" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="379.75" y="473.6">Praktik di laptop</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="379.75" y="493.8">Peserta langsung mengerjakan di</tspan><tspan x="379.75" y="508.8">templat, bukan hanya mendengar</tspan></text>
+<rect x="619.5" y="447" width="293.75" height="100" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="655.5" cy="497" r="22" fill="#15908F"/><g transform="translate(642.9,484.4) scale(1.054)"><rect x="3" y="4" width="18" height="16" rx="2" fill="#fff"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16" stroke="#000" stroke-opacity="0.3" stroke-width="1.5"/></g>
+<text font-size="14" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="689.5" y="473.6">Data sendiri</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="689.5" y="493.8">Peserta memakai data kerja sama</tspan><tspan x="689.5" y="508.8">OPD-nya sendiri, atau data contoh</tspan></text>
+<rect x="929.25" y="447" width="293.75" height="100" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="965.25" cy="497" r="22" fill="#15908F"/><g transform="translate(952.6,484.4) scale(1.054)"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z" fill="#fff"/></g>
+<text font-size="14" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="999.25" y="473.6">Bantuan AI</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="999.25" y="493.8">Asisten AI dipakai untuk rumus dan</tspan><tspan x="999.25" y="508.8">kalimat, lalu hasilnya dicek ulang</tspan></text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1223 550" width="1223" height="550" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<text font-size="13" fill="#0E8A8A" text-anchor="start" font-weight="bold"><tspan x="0" y="11.7">YANG SERING TERJADI DI PEMDA</tspan></text>
+<text font-size="13" fill="#0E8A8A" text-anchor="start" font-weight="bold"><tspan x="445" y="11.7">JENJANG PAK DAH</tspan></text>
+<text font-size="13" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="890" y="11.7">YANG BISA DIKERJAKAN PESERTA</tspan></text>
+<path d="M335,95 C390.0,95 390.0,95.0 445,95.0" fill="none" stroke="#D7ECEC" stroke-width="4"/>
+<path d="M335,225 C390.0,225 390.0,225.0 445,225.0" fill="none" stroke="#D7ECEC" stroke-width="4"/>
+<path d="M335,225 C390.0,225 390.0,355.0 445,355.0" fill="none" stroke="#D7ECEC" stroke-width="4"/>
+<path d="M335,355 C390.0,355 390.0,225.0 445,225.0" fill="none" stroke="#D7ECEC" stroke-width="4"/>
+<rect x="0" y="40" width="335" height="110" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="48" cy="95" r="30" fill="#15908F"/><g transform="translate(30.8,77.8) scale(1.438)"><path d="M6 2h9l5 5v15H6z" fill="#fff"/><path d="M9 11h8M9 14.5h8M9 18h5" stroke="#000" stroke-opacity="0.3" stroke-width="1.6"/></g>
+<text font-size="17" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="92" y="73.3">Kerja sama tidak</tspan><tspan x="92" y="94.5">terpetakan</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="start"><tspan x="92" y="113.2">Dokumen sudah ditandatangani, tetapi</tspan><tspan x="92" y="128.9">tidak ada daftar yang menunjukkan</tspan><tspan x="92" y="144.5">mana yang berjalan</tspan></text>
+<rect x="0" y="170" width="335" height="110" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="48" cy="225" r="30" fill="#15908F"/><g transform="translate(30.8,207.8) scale(1.438)"><rect x="5" y="4" width="14" height="18" rx="2" fill="#fff"/><rect x="9" y="2" width="6" height="4" rx="1" fill="#fff" stroke="#000" stroke-opacity="0.25"/><path d="M8.5 13l2.5 2.5 4.5-5" stroke="#000" stroke-opacity="0.35" stroke-width="2" fill="none"/></g>
+<text font-size="17" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="92" y="203.3">Laporan menumpuk</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="start"><tspan x="92" y="221.2">Laporan dibuat, tetapi tidak</tspan><tspan x="92" y="236.9">menunjukkan arah dan dampak kerja</tspan><tspan x="92" y="252.5">sama</tspan></text>
+<rect x="0" y="300" width="335" height="110" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="48" cy="355" r="30" fill="#15908F"/><g transform="translate(30.8,337.8) scale(1.438)"><path d="M3 17a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 17l5-6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17" r="2.2" fill="#fff"/></g>
+<text font-size="17" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="92" y="333.3">Angka sulit dibaca</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="start"><tspan x="92" y="351.2">Pimpinan dan TKKSD perlu gambaran</tspan><tspan x="92" y="366.9">cepat untuk mengambil keputusan</tspan></text>
+<rect x="445" y="40" width="335" height="110" rx="14" fill="#FFFFFF" stroke="#15908F" stroke-width="2.5"/>
+<rect x="445" y="40" width="335" height="8" rx="4" fill="#15908F"/>
+<circle cx="493" cy="98" r="30" fill="#15908F"/><g transform="translate(475.8,80.8) scale(1.438)"><rect x="3" y="4" width="18" height="16" rx="2" fill="#fff"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16" stroke="#000" stroke-opacity="0.3" stroke-width="1.5"/></g>
+<text font-size="17" fill="#15908F" text-anchor="start" font-weight="bold"><tspan x="537" y="85.3">Basic, 2 hari</tspan></text>
+<text font-size="13.5" fill="#1D1D1F" text-anchor="start"><tspan x="537" y="108.2">Mencatat kerja sama dengan rapi</tspan></text>
+<rect x="445" y="170" width="335" height="110" rx="14" fill="#FFFFFF" stroke="#0071CE" stroke-width="2.5"/>
+<rect x="445" y="170" width="335" height="8" rx="4" fill="#0071CE"/>
+<circle cx="493" cy="228" r="30" fill="#0071CE"/><g transform="translate(475.8,210.8) scale(1.438)"><path d="M3 17a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 17l5-6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17" r="2.2" fill="#fff"/></g>
+<text font-size="17" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="537" y="215.3">Intermediate, 3 hari</tspan></text>
+<text font-size="13.5" fill="#1D1D1F" text-anchor="start"><tspan x="537" y="238.2">Dari data ke dashboard dan</tspan><tspan x="537" y="255.0">laporan</tspan></text>
+<rect x="445" y="300" width="335" height="110" rx="14" fill="#FFFFFF" stroke="#0B4F8A" stroke-width="2.5"/>
+<rect x="445" y="300" width="335" height="8" rx="4" fill="#0B4F8A"/>
+<circle cx="493" cy="358" r="30" fill="#0B4F8A"/><g transform="translate(475.8,340.8) scale(1.438)"><rect x="3" y="12" width="4" height="9" fill="#fff"/><rect x="10" y="7" width="4" height="14" fill="#fff"/><rect x="17" y="3" width="4" height="18" fill="#fff"/></g>
+<text font-size="17" fill="#0B4F8A" text-anchor="start" font-weight="bold"><tspan x="537" y="345.3">Advanced, 3 hari</tspan></text>
+<text font-size="13.5" fill="#1D1D1F" text-anchor="start"><tspan x="537" y="368.1">Dari data ke dampak</tspan></text>
+<line x1="782" y1="95.0" x2="878.6" y2="95.0" stroke="#15908F" stroke-width="2.5"/><polygon points="884,95.0 875.9,98.9 875.9,91.1" fill="#15908F"/>
+<rect x="890" y="40" width="333" height="110" rx="12" fill="#DCEBFA"/>
+<circle cx="918" cy="95.0" r="16" fill="#0071CE"/><g transform="translate(908.8,85.8) scale(0.767)"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start"><tspan x="956" y="82.3">Mengisi dan memeriksa database kerja</tspan><tspan x="956" y="98.6">sama satu OPD di Google Sheet, lengkap</tspan><tspan x="956" y="114.8">dengan IKU-A dan IKU-B</tspan></text>
+<line x1="782" y1="225.0" x2="878.6" y2="225.0" stroke="#0071CE" stroke-width="2.5"/><polygon points="884,225.0 875.9,228.9 875.9,221.1" fill="#0071CE"/>
+<rect x="890" y="170" width="333" height="110" rx="12" fill="#DCEBFA"/>
+<circle cx="918" cy="225.0" r="16" fill="#0071CE"/><g transform="translate(908.8,215.8) scale(0.767)"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start"><tspan x="956" y="212.3">Membuat dashboard Looker Studio yang</tspan><tspan x="956" y="228.6">bisa difilter, lalu menulis narasi</tspan><tspan x="956" y="244.8">evaluasi dari angkanya</tspan></text>
+<line x1="782" y1="355.0" x2="878.6" y2="355.0" stroke="#0B4F8A" stroke-width="2.5"/><polygon points="884,355.0 875.9,358.9 875.9,351.1" fill="#0B4F8A"/>
+<rect x="890" y="300" width="333" height="110" rx="12" fill="#DCEBFA"/>
+<circle cx="918" cy="355.0" r="16" fill="#0071CE"/><g transform="translate(908.8,345.8) scale(0.767)"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start"><tspan x="956" y="342.3">Membaca tren, menulis temuan dan</tspan><tspan x="956" y="358.6">rekomendasi kebijakan, dan menyusun</tspan><tspan x="956" y="374.8">laporan evaluasi lengkap</tspan></text>
+<line x1="0" y1="448" x2="1223" y2="448" stroke="#D9D9D9" stroke-width="1.2"/>
+<text font-size="12" fill="#555555" text-anchor="start" font-weight="bold"><tspan x="0" y="468.8">KETENTUAN PROGRAM</tspan></text>
+<rect x="0.0" y="484" width="233.4" height="54" rx="27" fill="#D7ECEC"/>
+<circle cx="27.0" cy="511" r="19" fill="#0D5C5B"/><g transform="translate(16.1,500.1) scale(0.910)"><circle cx="8" cy="7" r="3.5" fill="#fff"/><path d="M1 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5z" fill="#fff"/><circle cx="17" cy="8" r="3" fill="#fff" opacity="0.8"/><path d="M14 14.2c1-.5 2-.7 3-.7 3.4 0 6 2.2 6 5.5h-6.5c0-2-.9-3.6-2.5-4.8z" fill="#fff" opacity="0.8"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="54.0" y="514.6">Anggota TKKSD dan OPD</tspan></text>
+<rect x="247.4" y="484" width="233.4" height="54" rx="27" fill="#D7ECEC"/>
+<circle cx="274.4" cy="511" r="19" fill="#0D5C5B"/><g transform="translate(263.5,500.1) scale(0.910)"><rect x="4" y="4" width="16" height="11" rx="1.5" fill="#fff"/><path d="M1.5 18h21l-2 2.5h-17z" fill="#fff"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="301.4" y="506.4">Daring, luring, atau</tspan><tspan x="301.4" y="522.7">hybrid</tspan></text>
+<rect x="494.8" y="484" width="233.4" height="54" rx="27" fill="#D7ECEC"/>
+<circle cx="521.8" cy="511" r="19" fill="#0D5C5B"/><g transform="translate(510.9,500.1) scale(0.910)"><rect x="3" y="5" width="18" height="16" rx="2" fill="#fff"/><rect x="3" y="5" width="18" height="5" fill="#000" opacity="0.2"/><rect x="7" y="2.5" width="2" height="5" rx="1" fill="#fff"/><rect x="15" y="2.5" width="2" height="5" rx="1" fill="#fff"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="548.8" y="506.4">2 sampai 3 hari per</tspan><tspan x="548.8" y="522.7">level</tspan></text>
+<rect x="742.2" y="484" width="233.4" height="54" rx="27" fill="#D7ECEC"/>
+<circle cx="769.2" cy="511" r="19" fill="#0D5C5B"/><g transform="translate(758.3,500.1) scale(0.910)"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3 6.1 20.6l1.3-6.6L2.5 9.4l6.6-.8z" fill="#fff"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="796.2" y="506.4">Studi kasus Pemkot</tspan><tspan x="796.2" y="522.7">Yogyakarta</tspan></text>
+<rect x="989.6" y="484" width="233.4" height="54" rx="27" fill="#D7ECEC"/>
+<circle cx="1016.6" cy="511" r="19" fill="#0D5C5B"/><g transform="translate(1005.7,500.1) scale(0.910)"><path d="M4 20l1-5L16 4l4 4L9 19z" fill="#fff"/><path d="M4 20l5-1-4-4z" fill="#000" opacity="0.25"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="1043.6" y="514.6">Materi bisa disesuaikan</tspan></text>
+</svg>

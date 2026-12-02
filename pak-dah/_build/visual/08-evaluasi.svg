@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1223 450" width="1223" height="450" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<text font-size="12.5" fill="#0E8A8A" text-anchor="start" font-weight="bold"><tspan x="0" y="11.2">KAPAN</tspan></text>
+<text font-size="12.5" fill="#0E8A8A" text-anchor="start" font-weight="bold"><tspan x="260" y="11.2">YANG KAMI LIHAT</tspan></text>
+<text font-size="12.5" fill="#0E8A8A" text-anchor="start" font-weight="bold"><tspan x="700" y="11.2">TANDA BERHASIL</tspan></text>
+<rect x="0" y="30" width="240" height="80" rx="12" fill="#D7ECEC"/>
+<text font-size="16" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="20" y="74.4">Akhir setiap hari</tspan></text>
+<rect x="254" y="30" width="430" height="80" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<text font-size="13.5" fill="#1D1D1F" text-anchor="start"><tspan x="274" y="65.3">Kepuasan dan kendala peserta lewat survei singkat di</tspan><tspan x="274" y="82.2">ponsel</tspan></text>
+<rect x="698" y="30" width="525" height="80" rx="12" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="724" cy="70.0" r="14" fill="#15908F"/><g transform="translate(716.0,62.0) scale(0.671)"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start"><tspan x="750" y="65.5">Rata-rata kepuasan minimal 4 dari 5. Kendala dibahas di awal hari</tspan><tspan x="750" y="81.7">berikutnya</tspan></text>
+<rect x="0" y="124" width="240" height="80" rx="12" fill="#15908F"/>
+<text font-size="16" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="20" y="168.4">Awal dan akhir level</tspan></text>
+<rect x="254" y="124" width="430" height="80" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<text font-size="13.5" fill="#1D1D1F" text-anchor="start"><tspan x="274" y="167.7">Kuis 10 soal yang sama sebelum dan sesudah kelas</tspan></text>
+<rect x="698" y="124" width="525" height="80" rx="12" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="724" cy="164.0" r="14" fill="#15908F"/><g transform="translate(716.0,155.9) scale(0.671)"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start"><tspan x="750" y="167.6">Nilai rata-rata akhir lebih tinggi dari nilai awal</tspan></text>
+<rect x="0" y="218" width="240" height="88" rx="12" fill="#0071CE"/>
+<text font-size="16" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="20" y="266.4">Di kelas</tspan></text>
+<rect x="254" y="218" width="430" height="88" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<text font-size="13.5" fill="#1D1D1F" text-anchor="start"><tspan x="274" y="257.3">Hasil kerja peserta: database, dashboard, narasi,</tspan><tspan x="274" y="274.1">laporan</tspan></text>
+<rect x="698" y="218" width="525" height="88" rx="12" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="724" cy="262.0" r="14" fill="#15908F"/><g transform="translate(716.0,253.9) scale(0.671)"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start"><tspan x="750" y="249.3">Basic: database tanpa kolom kuning. Intermediate: pertanyaan pimpinan</tspan><tspan x="750" y="265.6">terjawab dari dashboard dalam satu menit. Advanced: 3 rekomendasi</tspan><tspan x="750" y="281.8">lolos daftar cek</tspan></text>
+<rect x="0" y="320" width="240" height="80" rx="12" fill="#0B4F8A"/>
+<text font-size="16" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="20" y="364.4">2 minggu setelah kelas</tspan></text>
+<rect x="254" y="320" width="430" height="80" rx="12" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<text font-size="13.5" fill="#1D1D1F" text-anchor="start"><tspan x="274" y="363.7">Isi database atau dashboard OPD yang dibagikan di forum</tspan></text>
+<rect x="698" y="320" width="525" height="80" rx="12" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="724" cy="360.0" r="14" fill="#15908F"/><g transform="translate(716.0,351.9) scale(0.671)"><path d="M4 12.5l5 5L20 6.5" stroke="#fff" stroke-width="3.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text font-size="13" fill="#1D1D1F" text-anchor="start"><tspan x="750" y="363.6">Data OPD terisi sesuai rencana dua minggu</tspan></text>
+<text font-size="12.5" fill="#555555" text-anchor="start" font-style="italic"><tspan x="0" y="431.2">Perubahan cara kerja OPD dalam jangka panjang, misalnya laporan tahunan yang memakai dashboard, bisa dipantau lewat forum koordinasi. Hal ini tidak kami janjikan sebagai hasil pelatihan.</tspan></text>
+</svg>
