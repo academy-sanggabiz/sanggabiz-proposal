@@ -119,7 +119,7 @@ function alur(d) {
 // ---------- V2: siapa keluar apa ----------
 function siapaKeluar(d) {
   const W = 1100;
-  const cols = ["Fase 0  Validasi", "Fase 1  Workshop", "Fase 2  Coaching"];
+  const cols = d.cols || ["Fase 0  Validasi", "Fase 1  Workshop", "Fase 2  Coaching"];
   const rows = [
     { pihak: "Modernpreneur", warna: NAVY, sel: d.mp },
     { pihak: "Sanggabiz", warna: "#8A6500", sel: d.sb },
@@ -151,7 +151,7 @@ function siapaKeluar(d) {
     y += rh + 10;
   });
   const H = y + 34;
-  b += sumber(W, H, "Rincian per baris di Bab 3.3, 4.3, dan 5.2. Fase 1 dan 2 hanya keluar bila titik keputusan sebelumnya lolos");
+  b += sumber(W, H, d.sumber || "Rincian per baris di Bab 3.3, 4.3, dan 5.2. Fase 1 dan 2 hanya keluar bila titik keputusan sebelumnya lolos");
   return svg(W, H, b);
 }
 
@@ -182,7 +182,7 @@ function hasil(d) {
         : text(x + w + 6, y + dy + 9, t, { size: 12.5, bold: true, fill: INK });
     });
   });
-  b += sumber(W, H, "Perkiraan hitungan Sanggabiz dari anggaran dan harga opsi di proposal ini, 30 November 2026. Rincian di Bab 6.3");
+  b += sumber(W, H, d.sumber || "Perkiraan hitungan Sanggabiz dari anggaran dan harga opsi di proposal ini, 30 November 2026. Rincian di Bab 6.3");
   return svg(W, H, b);
 }
 
@@ -213,6 +213,97 @@ function titikImpas(d) {
   return svg(W, H, b);
 }
 
+// ---------- v5: alur dua baris (kelas online lalu offline) ----------
+function kartuFase(b, f, top, fh) {
+  b.push(rect(f.x, top, f.w, fh, BG, { stroke: LINE }));
+  b.push(`<rect x="${f.x}" y="${top}" width="${f.w}" height="60" rx="10" fill="${f.warna || NAVY}"/><rect x="${f.x}" y="${top + 46}" width="${f.w}" height="14" fill="${f.warna || NAVY}"/>`);
+  b.push(text(f.x + 14, top + 24, f.judul, { size: 13, bold: true, fill: GOLD }));
+  b.push(text(f.x + 14, top + 46, f.sub, { size: 16, bold: true, fill: WHITE }));
+  b.push(text(f.x + 14, top + 84, f.tgl, { size: 13, bold: true, fill: NAVY }));
+  b.push(text(f.x + 14, top + 106, f.isi, { size: 13, width: f.w - 26, lh: 17 }));
+  b.push(`<line x1="${f.x + 14}" y1="${top + fh - 46}" x2="${f.x + f.w - 14}" y2="${top + fh - 46}" stroke="${LINE}"/>`);
+  b.push(text(f.x + 14, top + fh - 24, f.uang, { size: 13, bold: true, width: f.w - 26, lh: 16 }));
+}
+function kartuGerbang(b, g, top) {
+  const gw = g.w || 170, gx = g.x;
+  b.push(rect(gx, top + 6, gw, 222, WHITE, { stroke: NAVY, sw: 2 }));
+  b.push(text(gx + gw / 2, top + 28, "Titik keputusan", { size: 11.5, bold: true, fill: MUTED, anchor: "middle" }));
+  b.push(text(gx + gw / 2, top + 47, g.tgl, { size: 13.5, bold: true, fill: NAVY, anchor: "middle" }));
+  b.push(text(gx + gw / 2, top + 65, g.ukur, { size: 11.5, fill: MUTED, anchor: "middle", width: gw - 14, lh: 14 }));
+  const rows = [[GO, GO_L, "Lanjut", g.r[0]], [MID, MID_L, "Ubah cara", g.r[1]], [STOP, STOP_L, "Berhenti", g.r[2]]];
+  rows.forEach(([c, cl, lab, val], i) => {
+    const y = top + 98 + i * 42;
+    b.push(rect(gx + 8, y, gw - 16, 36, cl, { r: 7 }));
+    b.push(`<circle cx="${gx + 21}" cy="${y + 18}" r="6" fill="${c}"/>`);
+    b.push(text(gx + 33, y + 15, lab, { size: 11.5, bold: true, fill: c }));
+    b.push(text(gx + 33, y + 30, val, { size: 12, fill: INK }));
+  });
+}
+function alurOnlineOffline(d) {
+  const W = 1100, fh = 236;
+  const b = [];
+  const pita = (y, label, warna) => { b.push(rect(20, y, 1060, 26, warna, { r: 6 })); b.push(text(32, y + 18, label, { size: 13.5, bold: true, fill: NAVY })); };
+  pita(12, "FASE 0  Uji pasar lewat kelas online, untuk seluruh Indonesia", NAVY_L);
+  const t1 = 50;
+  kartuFase(b, { x: 20, w: 280, ...d.k1 }, t1, fh);
+  b.push(arrow(300, t1 + 118, 316));
+  kartuGerbang(b, { x: 316, ...d.gA }, t1);
+  b.push(arrow(486, t1 + 118, 502));
+  kartuFase(b, { x: 502, w: 280, ...d.k2 }, t1, fh);
+  b.push(arrow(782, t1 + 118, 798));
+  kartuGerbang(b, { x: 798, ...d.gB }, t1);
+  b.push(text(984, t1 + 100, "Bila offline belum lolos, kelas online tetap bisa dijual ulang sebagai produk sendiri", { size: 12.5, fill: MUTED, width: 96, lh: 16 }));
+  const t2 = 352;
+  pita(t2 - 38, "FASE 1 DAN 2  Kelas tatap muka di Jakarta", GOLD_L);
+  // penghubung dari titik keputusan B ke workshop
+  b.push(`<path d="M 883 ${t1 + 228} L 883 ${t2 - 46} " stroke="${MUTED}" stroke-width="2.5" fill="none"/>`);
+  b.push(`<path d="M 883 ${t2 - 46} L 160 ${t2 - 46}" stroke="${MUTED}" stroke-width="2.5" fill="none" stroke-dasharray="0"/>`);
+  b.push(`<line x1="160" y1="${t2 - 46}" x2="160" y2="${t2 - 40}" stroke="${MUTED}" stroke-width="2.5"/>`);
+  b.push(`<polygon points="160,${t2 + 2} 154,${t2 - 10} 166,${t2 - 10}" fill="${MUTED}"/>`);
+  b.push(`<line x1="160" y1="${t2 - 12}" x2="160" y2="${t2 - 10}" stroke="${MUTED}" stroke-width="2.5"/>`);
+  kartuFase(b, { x: 20, w: 280, ...d.w }, t2, fh);
+  b.push(arrow(300, t2 + 118, 316));
+  kartuGerbang(b, { x: 316, ...d.gC }, t2);
+  b.push(arrow(486, t2 + 118, 502));
+  kartuFase(b, { x: 502, w: 280, ...d.c }, t2, fh);
+  // aturan uang
+  b.push(rect(798, t2, 282, fh, GOLD_L));
+  b.push(coin(822, t2 + 26, NAVY));
+  b.push(text(842, t2 + 31, "Aturan uang", { size: 14.5, bold: true, fill: NAVY }));
+  b.push(text(814, t2 + 60, d.aturan, { size: 12.5, width: 254, lh: 17 }));
+  const H = t2 + fh + 40;
+  b.push(sumber(W, H, d.sumber));
+  return svg(W, H, b.join("\n"));
+}
+
+// ---------- v5: titik impas untuk beberapa skala ----------
+function titikImpasN(scales, catatan) {
+  const W = 1100, rowH = 152, H = 40 + scales.length * rowH + 20;
+  let b = "";
+  scales.forEach((sk, si) => {
+    const y = 44 + si * rowH;
+    const x0 = 230, x1 = 1060, sc = (x1 - x0) / sk.max;
+    b += text(20, y + 6, sk.judul, { size: 15, bold: true, fill: NAVY, width: 200 });
+    b += rect(x0, y - 8, (x1 - x0), 16, "#EEF1F5", { r: 8 });
+    if (sk.cap) {
+      b += rect(x0, y - 8, sk.cap * sc, 16, NAVY_L, { r: 8 });
+      b += text(x0 + sk.cap * sc - 6, y - 16, sk.capLabel || `kapasitas ${sk.cap} ${sk.unit}`, { size: 12, fill: MUTED, anchor: "end" });
+    }
+    for (let t = 0; t <= sk.max; t += sk.step) if (!sk.marks.some((m) => m.n === t)) b += text(x0 + t * sc, y + 28, String(t), { size: 11.5, fill: MUTED, anchor: "middle" });
+    sk.marks.forEach((m, i) => {
+      const x = x0 + m.n * sc;
+      b += `<line x1="${x}" y1="${y - 14}" x2="${x}" y2="${y + 14}" stroke="${m.c}" stroke-width="3"/>`;
+      b += `<circle cx="${x}" cy="${y}" r="7" fill="${m.c}" stroke="${WHITE}" stroke-width="2"/>`;
+      const ly = y + 50 + (i % 2) * 34;
+      b += `<line x1="${x}" y1="${y + 36}" x2="${x}" y2="${ly - 12}" stroke="${m.c}" stroke-width="1" stroke-dasharray="3 3"/>`;
+      b += text(x, ly, `${m.n} ${sk.unit}`, { size: 13, bold: true, fill: m.c, anchor: "middle" });
+      b += text(x, ly + 15, m.lab, { size: 11.5, fill: INK, anchor: "middle" });
+    });
+  });
+  b += sumber(W, H, catatan);
+  return svg(W, H, b);
+}
+
 // ---------- render ----------
 async function renderAll(specs, outDir) {
   fs.mkdirSync(outDir, { recursive: true });
@@ -234,4 +325,4 @@ async function renderAll(specs, outDir) {
   return out;
 }
 
-module.exports = { keadaanLapangan, alur, siapaKeluar, hasil, titikImpas, renderAll };
+module.exports = { keadaanLapangan, alur, siapaKeluar, hasil, titikImpas, alurOnlineOffline, titikImpasN, renderAll };

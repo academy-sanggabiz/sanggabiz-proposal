@@ -224,6 +224,7 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 30 November 2026 | Paket meeting hotel Jakarta | Setengah hari Rp 250.000 - 400.000, sehari Rp 350.000 - 380.000 per orang [P] | Sofyan Hotel Tebet, Azka, Liberty Thamrin, Ambhara, Golden Boutique | Halaman paket publik, sebagian tidak bertanggal | Modernpreneur |
 | 30 November 2026 | Pendukung acara Jakarta | Usher Rp 300.000 - 700.000 per hari, MC mulai Rp 1.500.000, fotografer 4 jam Rp 750.000 - 2.400.000 [P] | Halaman vendor | Lihat `modernpreneur/02-RISET-HARGA-JAKARTA.md` | Modernpreneur |
 | 30 November 2026 | Platform tiket dan iklan | Loket 3,5 persen termasuk PPN. CPM Meta Indonesia sekitar Rp 27.393, CPC sekitar Rp 1.709 [P] | Loket, Adsumo | Lihat berkas riset yang sama | Modernpreneur |
+| 2 Desember 2026 | Lisensi Zoom Workplace Pro, 100 peserta | USD 15,99 per bulan tagihan bulanan, USD 13,32 tagihan tahunan [P]. Dipakai Rp 300.000 per bulan | zoom.com halaman Indonesia | Kelas online 2 jam | Modernpreneur |
 
 ## 9. Sumber
 

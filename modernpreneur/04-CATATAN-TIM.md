@@ -156,3 +156,39 @@ Yang perlu dicek:
 2. Jasa tim yang lebih ramping perlu disetujui tim pelaksana Sanggabiz: apakah 4 kru dan 0,25 orang-bulan admin cukup untuk 40 peserta.
 3. Pada skenario dasar, Mas Putra baru dibayar sekitar Rp 380.000 per jam, di bawah honor narasumber Rp 1.000.000. Ini ditulis terbuka di Bab 6.4.
 
+## 10. Versi 5 (2 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> Buatkan versi terbaru dengan skema berbeda, untuk awal mula saya ingin uji coba dengan kelas onlinenya terlebih dahulu, jadi fase 0 adalah uji coba market dengan jualan kelas online. Tahapannya bisa Kelas online 2 kali dulu baru nanti masuk ke kelas offline.
+
+Yang berubah dari v4:
+1. Fase 0 diganti uji pasar lewat dua kelas online berbayar lewat Zoom: kelas 1 Selasa 12 Januari 2027 (Rp 99.000 - 149.000), kelas 2 Selasa 26 dan Kamis 28 Januari 2027 (Rp 299.000 - 399.000). Kursi prioritas tatap muka dibuka di akhir kelas 2.
+2. Skema uang Fase 0: biaya vendor dikembalikan dulu ke Modernpreneur, sisa pendapatan dibagi 50:50. Jasa tim Sanggabiz Fase 0 tidak ditagih.
+3. Workshop pindah ke Sabtu 17 April 2027 (setelah Ramadan dan Idul Fitri). Coaching 22 Mei, 5 Juni, 19 Juni 2027. Bagi hasil 20 persen dihitung dari laba Fase 1 dan 2 saja.
+4. Empat titik keputusan: 15 Januari (pembeli kelas 1), 1 Februari (tanda jadi tatap muka), 3 April (H-14 workshop), 8 Mei (coaching).
+5. Visual alur baru dua baris dan titik impas tiga skala (`visual.js` fungsi `alurOnlineOffline` dan `titikImpasN`). Keluaran di `_build/visual-v5/`.
+6. Tabel harga menambah baris kelas online dan webinar: Satu Persen webinar mulai Rp 100.000 dan kelas online mulai Rp 125.000, workshop iklan lewat Zoom Rp 297.000.
+
+Hitungan v5:
+
+| Skenario | Online 1 / 2 | Workshop / coaching | Modernpreneur | Sanggabiz terhadap tarif penuh | Per jam Mas Putra |
+|---|---|---|---|---|---|
+| Berhenti setelah kelas 1 | 40 / 0 | 0 / 0 | 1.493.200 | -13.006.800 | sekitar 150.000 |
+| Kelas online saja | 120 / 50 | 0 / 0 | 13.799.225 | -11.950.775 | sekitar 690.000 |
+| Batas bawah offline | 120 / 50 | 25 / 0 | 6.575.475 | -8.333.275 | sekitar 170.000 |
+| Dasar | 120 / 50 | 30 / 7 | 33.619.225 | -168.275 | sekitar 540.000 |
+| Optimis | 200 / 80 | 40 / 10 | 68.013.400 | 16.571.400 | sekitar 1.100.000 |
+| Online konservatif (Bab 3.6) | 60 / 25 | 0 / 0 | 5.999.613 | -19.750.387 | |
+
+Biaya Fase 0: vendor Rp 3.600.000 (iklan 2 x Rp 1.500.000, Zoom 2 bulan x Rp 300.000), jasa tim Rp 25.750.000 tidak ditagih. Kelas online 1 menutup seluruh biaya vendor Fase 0 mulai 31 pembeli.
+
+Yang perlu diputuskan pimpinan Sanggabiz:
+1. Di v5 risiko pindah ke Sanggabiz. Modernpreneur tidak pernah rugi di skenario mana pun, sedangkan Sanggabiz baru impas di skenario dasar dan rugi sekitar Rp 12 - 20 juta terhadap tarif penuh bila hanya kelas online yang jalan. Pilihan: bagi hasil online dinaikkan untuk Sanggabiz (misalnya 60:40), atau sebagian jasa Fase 0 ditagih tetap.
+2. Persetujuan bagi hasil 50:50 atas kelas online dan 20 persen atas laba tatap muka.
+
+Yang perlu dicek:
+1. Apakah Modernpreneur sudah punya akun Zoom berbayar. Bila ya, baris lisensi dihapus.
+2. Harga Zoom USD 15,99 per bulan dibulatkan Rp 300.000 tanpa kurs dan PPN yang pasti.
+3. Pemeriksa gaya menandai kata "murah" di URL rujukan Jakpat. URL itu salinan sumber dan tidak diubah.
+
