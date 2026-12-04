@@ -206,3 +206,31 @@ Yang berubah dari v5 (angka tidak berubah):
 
 Isian baru: jumlah kontak jaringan dan alumni Sanggabiz (Bab 7.1). Angka 20 pembeli dari jaringan Sanggabiz adalah usulan awal dan perlu disesuaikan setelah jumlah kontak itu diketahui.
 
+## 12. Versi 7 (4 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> cek versi 6 ini, aku pengen pembuakaannya gitu, tapi 2 kelas onlien aku rasa terlalu berat, fase 0 ada 1 kelas online aja dan di jadikan benchmart dan cara untuk pengadaaan kelas offline
+
+Hasil pengecekan berkas v6 yang diunggah tim: hanya paragraf pembuka Ringkasan yang disunting. Kalimat "Yang baru ada dua: kelas tatap muka, dan menjalankannya bersama Sanggabiz" dihapus, "menarik audiens Sanggabiz" menjadi "menarik audiens Sanggabiz dan Modernpreneur", dan ditambah "(program bersama sanggabiz)". Suntingan ini dipakai di v7, dengan "dua kelas online" menjadi "satu kelas online" dan huruf awal Sanggabiz dikapitalkan.
+
+Yang berubah dari v6:
+1. Fase 0 hanya satu kelas online, Selasa 19 Januari 2027, 19.30 - 21.30 WIB, Rp 99.000 - 149.000.
+2. Kelas online punya dua tugas: angka patokan untuk merencanakan tatap muka (Bab 3.3, enam patokan dan kegunaannya) dan pintu pendaftaran tatap muka (kursi prioritas dibuka di akhir kelas, tenggat 31 Januari 2027).
+3. Titik keputusan menjadi tiga: 1 Februari (tanda jadi tatap muka, ukuran utama), 3 April (H-14 workshop), 8 Mei (coaching).
+4. Biaya Fase 0 turun: vendor Rp 1.800.000 (iklan Rp 1.500.000, Zoom 1 bulan), jasa tim Rp 17.900.000 tidak ditagih. Admin dan manajer proyek masing-masing 0,4 orang-bulan.
+5. Uang tanda jadi tidak masuk bagi hasil kelas online. Uang itu bagian harga workshop.
+6. Visual alur baru `alurSatuKelas` dengan kartu patokan. Keluaran di `_build/visual-v7/`.
+
+Hitungan v7:
+
+| Skenario | Pembeli online | Workshop / coaching | Modernpreneur | Sanggabiz terhadap tarif penuh | Per jam Mas Putra |
+|---|---|---|---|---|---|
+| Berhenti setelah kelas online | 40 | 0 / 0 | 1.493.200 | -16.406.800 | sekitar 110.000 |
+| Kelas online saja | 120 | 0 / 0 | 6.279.600 | -11.620.400 | sekitar 450.000 |
+| Batas bawah tatap muka | 120 | 25 / 0 | -944.150 | -8.002.900 | |
+| Dasar | 120 | 30 / 7 | 26.099.600 | 162.100 | sekitar 470.000 |
+| Optimis | 200 | 40 / 10 | 55.442.000 | 11.850.000 | sekitar 990.000 |
+
+Catatan: dengan satu kelas online, pada batas bawah tatap muka Modernpreneur rugi sekitar Rp 0,9 juta (di v6 masih untung Rp 6,6 juta, karena ada pendapatan kelas online kedua). Sanggabiz tetap menanggung sebagian besar risiko di Fase 0.
+

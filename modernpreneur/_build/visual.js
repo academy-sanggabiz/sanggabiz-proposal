@@ -304,6 +304,45 @@ function titikImpasN(scales, catatan) {
   return svg(W, H, b);
 }
 
+// ---------- v7: alur satu kelas online, patokan, lalu tatap muka ----------
+function alurSatuKelas(d) {
+  const W = 1100, fh = 236;
+  const b = [];
+  const pita = (y, label, warna) => { b.push(rect(20, y, 1060, 26, warna, { r: 6 })); b.push(text(32, y + 18, label, { size: 13.5, bold: true, fill: NAVY })); };
+  pita(12, d.pita1, NAVY_L);
+  const t1 = 50;
+  kartuFase(b, { x: 20, w: 280, ...d.k1 }, t1, fh);
+  b.push(arrow(300, t1 + 118, 316));
+  // kartu patokan
+  const px = 316, pw = 300;
+  b.push(rect(px, t1, pw, fh, GOLD_L));
+  b.push(text(px + 14, t1 + 26, d.patokanJudul, { size: 15, bold: true, fill: NAVY }));
+  d.patokan.forEach((t, i) => {
+    const y = t1 + 56 + i * 29;
+    b.push(`<circle cx="${px + 20}" cy="${y - 4}" r="4" fill="${NAVY}"/>`);
+    b.push(text(px + 32, y, t, { size: 12.5 }));
+  });
+  b.push(arrow(616, t1 + 118, 632));
+  kartuGerbang(b, { x: 632, ...d.gB }, t1);
+  b.push(text(818, t1 + 90, d.catatanKanan, { size: 12.5, fill: MUTED, width: 250, lh: 17 }));
+  const t2 = 352;
+  pita(t2 - 38, d.pita2, GOLD_L);
+  b.push(`<path d="M 717 ${t1 + 228} L 717 ${t2 - 6} L 160 ${t2 - 6}" stroke="${MUTED}" stroke-width="2.5" fill="none"/>`);
+  b.push(`<polygon points="160,${t2 + 4} 153,${t2 - 7} 167,${t2 - 7}" fill="${MUTED}"/>`);
+  kartuFase(b, { x: 20, w: 280, ...d.w }, t2, fh);
+  b.push(arrow(300, t2 + 118, 316));
+  kartuGerbang(b, { x: 316, ...d.gC }, t2);
+  b.push(arrow(486, t2 + 118, 502));
+  kartuFase(b, { x: 502, w: 280, ...d.c }, t2, fh);
+  b.push(rect(798, t2, 282, fh, GOLD_L));
+  b.push(coin(822, t2 + 26, NAVY));
+  b.push(text(842, t2 + 31, "Aturan uang", { size: 14.5, bold: true, fill: NAVY }));
+  b.push(text(814, t2 + 60, d.aturan, { size: 12.5, width: 254, lh: 17 }));
+  const H = t2 + fh + 40;
+  b.push(sumber(W, H, d.sumber));
+  return svg(W, H, b.join("\n"));
+}
+
 // ---------- render ----------
 async function renderAll(specs, outDir) {
   fs.mkdirSync(outDir, { recursive: true });
@@ -325,4 +364,4 @@ async function renderAll(specs, outDir) {
   return out;
 }
 
-module.exports = { keadaanLapangan, alur, siapaKeluar, hasil, titikImpas, alurOnlineOffline, titikImpasN, renderAll };
+module.exports = { keadaanLapangan, alur, siapaKeluar, hasil, titikImpas, alurOnlineOffline, titikImpasN, alurSatuKelas, renderAll };
