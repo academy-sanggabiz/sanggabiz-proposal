@@ -192,3 +192,17 @@ Yang perlu dicek:
 2. Harga Zoom USD 15,99 per bulan dibulatkan Rp 300.000 tanpa kurs dan PPN yang pasti.
 3. Pemeriksa gaya menandai kata "murah" di URL rujukan Jakpat. URL itu salinan sumber dan tidak diubah.
 
+## 11. Versi 6 (4 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> ada revisi dikit terkait  cara menyampaikan bahwa ini program yang kita coba pertama kali, sudur pandangnya adalah ini program sebelumnya sana sudah jalan tapi untuk melaksanakan dengan sanggabiz perlu rasanya kita adakan test dulu apakah sesuai dengan audiance sanggabiz dan cocok dengan audiance modernprenues, makanya sudut pandangnya bukan pelatihan online sebagia judul, tapi tekesan "perjlanan pelatihan offline moderenprenuer" semacam itu, jadi dibawah baru di jelaskan harus ada pelatihan online dengan detail seperti di proposal versi terbaru
+
+Yang berubah dari v5 (angka tidak berubah):
+1. Judul menjadi "Perjalanan Pelatihan Offline Modernpreneur di Jakarta". Kartu sampul: tujuan, langkah awal, titik keputusan.
+2. Kelas online disebut uji kecocokan, bukan uji pasar. Alasannya ditulis di ringkasan, Bab 1.2, dan Bab 3: program online Modernpreneur sudah berjalan, yang diuji adalah kerja sama dengan Sanggabiz dan kecocokan dengan audiens kedua pihak.
+3. Audiens Sanggabiz ikut diuji: undangan ke jaringan, alumni, dan klien korporat Sanggabiz dengan tautan pendaftaran terpisah. Ukuran pendukung baru di Bab 2.2: pembeli dari jaringan Sanggabiz, 20 atau lebih. Ukuran ini tidak menghentikan program.
+4. Pita visual alur: "Langkah awal (Fase 0)" dan "Tujuan (Fase 1 dan 2)".
+
+Isian baru: jumlah kontak jaringan dan alumni Sanggabiz (Bab 7.1). Angka 20 pembeli dari jaringan Sanggabiz adalah usulan awal dan perlu disesuaikan setelah jumlah kontak itu diketahui.
+

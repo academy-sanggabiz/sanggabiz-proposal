@@ -243,7 +243,7 @@ function alurOnlineOffline(d) {
   const W = 1100, fh = 236;
   const b = [];
   const pita = (y, label, warna) => { b.push(rect(20, y, 1060, 26, warna, { r: 6 })); b.push(text(32, y + 18, label, { size: 13.5, bold: true, fill: NAVY })); };
-  pita(12, "FASE 0  Uji pasar lewat kelas online, untuk seluruh Indonesia", NAVY_L);
+  pita(12, d.pita1 || "FASE 0  Uji pasar lewat kelas online, untuk seluruh Indonesia", NAVY_L);
   const t1 = 50;
   kartuFase(b, { x: 20, w: 280, ...d.k1 }, t1, fh);
   b.push(arrow(300, t1 + 118, 316));
@@ -254,7 +254,7 @@ function alurOnlineOffline(d) {
   kartuGerbang(b, { x: 798, ...d.gB }, t1);
   b.push(text(984, t1 + 100, "Bila offline belum lolos, kelas online tetap bisa dijual ulang sebagai produk sendiri", { size: 12.5, fill: MUTED, width: 96, lh: 16 }));
   const t2 = 352;
-  pita(t2 - 38, "FASE 1 DAN 2  Kelas tatap muka di Jakarta", GOLD_L);
+  pita(t2 - 38, d.pita2 || "FASE 1 DAN 2  Kelas tatap muka di Jakarta", GOLD_L);
   // penghubung dari titik keputusan B ke workshop
   b.push(`<path d="M 883 ${t1 + 228} L 883 ${t2 - 46} " stroke="${MUTED}" stroke-width="2.5" fill="none"/>`);
   b.push(`<path d="M 883 ${t2 - 46} L 160 ${t2 - 46}" stroke="${MUTED}" stroke-width="2.5" fill="none" stroke-dasharray="0"/>`);
