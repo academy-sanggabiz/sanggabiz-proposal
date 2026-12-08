@@ -281,3 +281,17 @@ Isi: dokumen konsep 8 halaman, dibuat oleh `_build/build_konsep.js`, keluaran vi
 
 Proposal lengkap dengan angka tetap v8. Konsep v9 dipakai untuk diskusi awal dengan Mas Putra.
 
+## 15. Versi 10, konsep tanpa hal berbayar di isi utama (8 Desember 2026)
+
+Masukan tim atas tabel Peran Masing-Masing di konsep v9 (kutipan, tidak diubah):
+
+> takeout hal2 berbau pemayaran seperti iklan, hal yan gberbayar di obrolin lebih lanjut aja kalau setuju ide besar ini . kurang lebih begitu, dan hal ini di tulis juga di note atau bagian khusus terkait iklan atau hal pembayaran lain seperti zoom dl
+
+Yang berubah dari konsep v9:
+1. Iklan, Zoom, tempat, konsumsi, perlengkapan, bagi hasil, talangan, dan "tidak keluar uang di depan" dikeluarkan dari isi utama, tabel peran, prinsip kerja sama, dan visual alur.
+2. Bab baru "6. Hal yang Berkaitan dengan Biaya" berisi tujuh hal yang dibahas setelah ide besar disepakati: promosi berbayar, platform kelas online, platform pendaftaran dan pembayaran, tempat dan konsumsi tatap muka, jasa tim Sanggabiz, pembagian hasil, dan tanda jadi peserta.
+3. Prinsip kerja sama kini tanpa unsur biaya: melangkah setahap demi setahap, keputusan dari angka nyata, pembagian peran, data peserta milik Modernpreneur, laporan terbuka di setiap titik keputusan, dan pencatatan supaya bisa diulang.
+4. Tanda jadi peserta tetap disebut di bagian titik keputusan karena menjadi ukuran utama peminat tatap muka. Besarnya dibahas di Bab 6.
+
+Dokumen dibuat oleh `_build/build_konsep.js`. Arsip konsep v9: `_build/build_konsep_v9.js`. Visual v10 di `_build/visual-konsep-v10/`.
+

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 628" width="1100" height="628" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<rect width="1100" height="628" fill="#FFFFFF"/>
+<rect x="20" y="12" width="1060" height="26" rx="6" fill="#DCE6F2"/>
+<text x="32" y="30" font-size="13.5" fill="#0B396D" font-weight="700" text-anchor="start">LANGKAH AWAL  Satu kelas online bersama: patokan dan pintu pendaftaran kelas tatap muka</text>
+<rect x="20" y="50" width="280" height="236" rx="10" fill="#F5F8FC" stroke="#C9D2DE" stroke-width="1.5"/>
+<rect x="20" y="50" width="280" height="60" rx="10" fill="#0B396D"/><rect x="20" y="96" width="280" height="14" fill="#0B396D"/>
+<text x="34" y="74" font-size="13" fill="#FFC00C" font-weight="700" text-anchor="start">Langkah 1</text>
+<text x="34" y="96" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="start">Kelas online bersama</text>
+<text x="34" y="134" font-size="13" fill="#0B396D" font-weight="700" text-anchor="start">Januari 2027, satu malam</text>
+<text x="34" y="156" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">Dijalankan bersama Sanggabiz. Di</text>
+<text x="34" y="173" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">akhir kelas, peserta diajak</text>
+<text x="34" y="190" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">mendaftar kelas tatap muka di</text>
+<text x="34" y="207" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">Jakarta</text>
+<line x1="34" y1="240" x2="286" y2="240" stroke="#C9D2DE"/>
+<text x="34" y="262" font-size="13" fill="#1D1D1F" font-weight="700" text-anchor="start">Mas Putra mengajar, Sanggabiz</text>
+<text x="34" y="278" font-size="13" fill="#1D1D1F" font-weight="700" text-anchor="start">menyiapkan dan menjalankan</text>
+<line x1="300" y1="168" x2="307" y2="168" stroke="#5C5F66" stroke-width="2.5"/><polygon points="316,168 305,162 305,174" fill="#5C5F66"/>
+<rect x="316" y="50" width="300" height="236" rx="10" fill="#FFF4CC"/>
+<text x="330" y="76" font-size="15" fill="#0B396D" font-weight="700" text-anchor="start">Yang kita pelajari dari kelas online</text>
+<circle cx="336" cy="102" r="4" fill="#0B396D"/>
+<text x="348" y="106" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Jumlah peserta dan asal kotanya</text>
+<circle cx="336" cy="131" r="4" fill="#0B396D"/>
+<text x="348" y="135" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Peserta yang datang lewat jaringan Sanggabiz</text>
+<circle cx="336" cy="160" r="4" fill="#0B396D"/>
+<text x="348" y="164" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Harga yang dirasa pas oleh peserta</text>
+<circle cx="336" cy="189" r="4" fill="#0B396D"/>
+<text x="348" y="193" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Cara promosi yang paling berhasil</text>
+<circle cx="336" cy="218" r="4" fill="#0B396D"/>
+<text x="348" y="222" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Kehadiran dan kepuasan peserta</text>
+<circle cx="336" cy="247" r="4" fill="#0B396D"/>
+<text x="348" y="251" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Peminat kelas tatap muka di Jakarta</text>
+<line x1="616" y1="168" x2="623" y2="168" stroke="#5C5F66" stroke-width="2.5"/><polygon points="632,168 621,162 621,174" fill="#5C5F66"/>
+<rect x="632" y="56" width="170" height="222" rx="10" fill="#FFFFFF" stroke="#0B396D" stroke-width="2"/>
+<text x="717" y="78" font-size="11.5" fill="#5C5F66" font-weight="700" text-anchor="middle">Titik keputusan</text>
+<text x="717" y="97" font-size="13.5" fill="#0B396D" font-weight="700" text-anchor="middle">Awal Februari</text>
+<text x="717" y="115" font-size="11.5" fill="#5C5F66" font-weight="400" text-anchor="middle">Peminat kelas tatap muka</text>
+<text x="717" y="129" font-size="11.5" fill="#5C5F66" font-weight="400" text-anchor="middle">di Jakarta</text>
+<rect x="640" y="148" width="154" height="36" rx="7" fill="#E3F2EA"/>
+<circle cx="653" cy="166" r="6" fill="#1F7A4D"/>
+<text x="665" y="163" font-size="11.5" fill="#1F7A4D" font-weight="700" text-anchor="start">Lanjut</text>
+<text x="665" y="178" font-size="12" fill="#1D1D1F" font-weight="400" text-anchor="start">mencapai batas</text>
+<rect x="640" y="190" width="154" height="36" rx="7" fill="#FDF1DC"/>
+<circle cx="653" cy="208" r="6" fill="#B7791F"/>
+<text x="665" y="205" font-size="11.5" fill="#B7791F" font-weight="700" text-anchor="start">Ubah cara</text>
+<text x="665" y="220" font-size="12" fill="#1D1D1F" font-weight="400" text-anchor="start">mendekati batas</text>
+<rect x="640" y="232" width="154" height="36" rx="7" fill="#FCE8E6"/>
+<circle cx="653" cy="250" r="6" fill="#B42318"/>
+<text x="665" y="247" font-size="11.5" fill="#B42318" font-weight="700" text-anchor="start">Berhenti dulu</text>
+<text x="665" y="262" font-size="12" fill="#1D1D1F" font-weight="400" text-anchor="start">jauh di bawah batas</text>
+<text x="818" y="140" font-size="12.5" fill="#5C5F66" font-weight="400" text-anchor="start">Bila belum waktunya ke tatap muka,</text>
+<text x="818" y="157" font-size="12.5" fill="#5C5F66" font-weight="400" text-anchor="start">kelas online bisa diulang dengan tema</text>
+<text x="818" y="174" font-size="12.5" fill="#5C5F66" font-weight="400" text-anchor="start">atau cara lain, lalu kita lihat lagi</text>
+<text x="818" y="191" font-size="12.5" fill="#5C5F66" font-weight="400" text-anchor="start">bersama</text>
+<rect x="20" y="314" width="1060" height="26" rx="6" fill="#FFF4CC"/>
+<text x="32" y="332" font-size="13.5" fill="#0B396D" font-weight="700" text-anchor="start">TUJUAN  Pelatihan tatap muka Modernpreneur di Jakarta</text>
+<path d="M 717 278 L 717 346 L 160 346" stroke="#5C5F66" stroke-width="2.5" fill="none"/>
+<polygon points="160,356 153,345 167,345" fill="#5C5F66"/>
+<rect x="20" y="352" width="280" height="236" rx="10" fill="#F5F8FC" stroke="#C9D2DE" stroke-width="1.5"/>
+<rect x="20" y="352" width="280" height="60" rx="10" fill="#0B396D"/><rect x="20" y="398" width="280" height="14" fill="#0B396D"/>
+<text x="34" y="376" font-size="13" fill="#FFC00C" font-weight="700" text-anchor="start">Langkah 2</text>
+<text x="34" y="398" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="start">Workshop tatap muka</text>
+<text x="34" y="436" font-size="13" fill="#0B396D" font-weight="700" text-anchor="start">Setelah Idul Fitri, April 2027</text>
+<text x="34" y="458" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">Kelas sehari di Jakarta. Peserta</text>
+<text x="34" y="475" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">pulang membawa penawaran jasa yang</text>
+<text x="34" y="492" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">sudah diuji</text>
+<line x1="34" y1="542" x2="286" y2="542" stroke="#C9D2DE"/>
+<text x="34" y="564" font-size="13" fill="#1D1D1F" font-weight="700" text-anchor="start">Ukuran kelas mengikuti angka dari</text>
+<text x="34" y="580" font-size="13" fill="#1D1D1F" font-weight="700" text-anchor="start">langkah 1</text>
+<line x1="300" y1="470" x2="307" y2="470" stroke="#5C5F66" stroke-width="2.5"/><polygon points="316,470 305,464 305,476" fill="#5C5F66"/>
+<rect x="316" y="358" width="170" height="222" rx="10" fill="#FFFFFF" stroke="#0B396D" stroke-width="2"/>
+<text x="401" y="380" font-size="11.5" fill="#5C5F66" font-weight="700" text-anchor="middle">Titik keputusan</text>
+<text x="401" y="399" font-size="13.5" fill="#0B396D" font-weight="700" text-anchor="middle">Sebelum coaching</text>
+<text x="401" y="417" font-size="11.5" fill="#5C5F66" font-weight="400" text-anchor="middle">Peminat program coaching</text>
+<rect x="324" y="450" width="154" height="36" rx="7" fill="#E3F2EA"/>
+<circle cx="337" cy="468" r="6" fill="#1F7A4D"/>
+<text x="349" y="465" font-size="11.5" fill="#1F7A4D" font-weight="700" text-anchor="start">Lanjut</text>
+<text x="349" y="480" font-size="12" fill="#1D1D1F" font-weight="400" text-anchor="start">mencapai batas</text>
+<rect x="324" y="492" width="154" height="36" rx="7" fill="#FDF1DC"/>
+<circle cx="337" cy="510" r="6" fill="#B7791F"/>
+<text x="349" y="507" font-size="11.5" fill="#B7791F" font-weight="700" text-anchor="start">Ubah cara</text>
+<text x="349" y="522" font-size="12" fill="#1D1D1F" font-weight="400" text-anchor="start">mendekati batas</text>
+<rect x="324" y="534" width="154" height="36" rx="7" fill="#FCE8E6"/>
+<circle cx="337" cy="552" r="6" fill="#B42318"/>
+<text x="349" y="549" font-size="11.5" fill="#B42318" font-weight="700" text-anchor="start">Berhenti dulu</text>
+<text x="349" y="564" font-size="12" fill="#1D1D1F" font-weight="400" text-anchor="start">jauh di bawah batas</text>
+<line x1="486" y1="470" x2="493" y2="470" stroke="#5C5F66" stroke-width="2.5"/><polygon points="502,470 491,464 491,476" fill="#5C5F66"/>
+<rect x="502" y="352" width="280" height="236" rx="10" fill="#F5F8FC" stroke="#C9D2DE" stroke-width="1.5"/>
+<rect x="502" y="352" width="280" height="60" rx="10" fill="#0B396D"/><rect x="502" y="398" width="280" height="14" fill="#0B396D"/>
+<text x="516" y="376" font-size="13" fill="#FFC00C" font-weight="700" text-anchor="start">Langkah 3</text>
+<text x="516" y="398" font-size="16" fill="#FFFFFF" font-weight="700" text-anchor="start">Coaching kelompok</text>
+<text x="516" y="436" font-size="13" fill="#0B396D" font-weight="700" text-anchor="start">Mei - Juni 2027</text>
+<text x="516" y="458" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">Kelompok terbatas, beberapa</text>
+<text x="516" y="475" font-size="13" fill="#1D1D1F" font-weight="400" text-anchor="start">pertemuan dan pendampingan grup</text>
+<line x1="516" y1="542" x2="768" y2="542" stroke="#C9D2DE"/>
+<text x="516" y="564" font-size="13" fill="#1D1D1F" font-weight="700" text-anchor="start">Lanjutan bagi peserta yang ingin</text>
+<text x="516" y="580" font-size="13" fill="#1D1D1F" font-weight="700" text-anchor="start">didampingi</text>
+<rect x="798" y="352" width="282" height="236" rx="10" fill="#FFF4CC"/>
+<text x="814" y="383" font-size="14.5" fill="#0B396D" font-weight="700" text-anchor="start">Prinsip kerja sama</text>
+<text x="814" y="412" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Setiap langkah diputuskan bersama dari</text>
+<text x="814" y="429" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">angka nyata. Data peserta tetap milik</text>
+<text x="814" y="446" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">Modernpreneur. Hal yang berkaitan</text>
+<text x="814" y="463" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">dengan biaya kita bahas setelah ide</text>
+<text x="814" y="480" font-size="12.5" fill="#1D1D1F" font-weight="400" text-anchor="start">besar ini disepakati.</text>
+<text x="20" y="614" font-size="11.5" fill="#5C5F66" font-weight="400" text-anchor="start">Batas di setiap titik keputusan kita sepakati bersama sebelum kelas online dibuka</text>
+</svg>

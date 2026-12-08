@@ -1,4 +1,4 @@
-// Membuat dokumen konsep v9 Modernpreneur: ringkas, tanpa angka uang, ide sama dengan v7. Proposal lengkap dengan angka: build_proposal.js (v8)
+// Membuat dokumen konsep v10 Modernpreneur: ringkas, tanpa angka uang, hal berbayar dikumpulkan di satu bab untuk dibahas setelah ide besar disepakati. Arsip konsep v9: build_konsep_v9.js. Proposal lengkap dengan angka: build_proposal.js (v8)
 // Semua angka anggaran dan proyeksi dihitung di berkas ini. Ringkasan hitungan dicetak ke layar untuk catatan tim.
 const fs = require("fs");
 const path = require("path");
@@ -137,7 +137,7 @@ const cover = [
           new Paragraph({ spacing: { after: 2000 }, border: { bottom: { style: BorderStyle.SINGLE, size: 24, color: GOLD, space: 14 } }, children: [new TextRun({ text: "Membawa program Modernpreneur ke kelas tatap muka di Jakarta, melangkah bersama Sanggabiz setahap demi setahap", font: FONT, size: 24, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Disiapkan untuk Mas Putra, Founder Modernpreneur", font: FONT, size: 22, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Diajukan oleh Sanggabiz", font: FONT, bold: true, size: 22, color: "FFFFFF" })] }),
-          new Paragraph({ children: [new TextRun({ text: "Versi 9 (konsep), 8 Desember 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
+          new Paragraph({ children: [new TextRun({ text: "Versi 10 (konsep), 8 Desember 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
         ],
       })],
     })],
@@ -189,7 +189,7 @@ const visSpecs = {
     gC: { tgl: "Sebelum coaching", ukur: "Peminat program coaching", label: ["Lanjut", "Ubah cara", "Berhenti dulu"], r: ["mencapai batas", "mendekati batas", "jauh di bawah batas"] },
     c: { judul: "Langkah 3", sub: "Coaching kelompok", tgl: "Mei - Juni 2027", isi: "Kelompok terbatas, beberapa pertemuan dan pendampingan grup", uang: "Lanjutan bagi peserta yang ingin didampingi" },
     aturanJudul: "Prinsip kerja sama",
-    aturan: "Mas Putra tidak perlu keluar uang di depan. Risiko awal kita tanggung bersama. Setiap langkah diputuskan bersama dari angka nyata. Data peserta tetap milik Modernpreneur.",
+    aturan: "Setiap langkah diputuskan bersama dari angka nyata. Data peserta tetap milik Modernpreneur. Hal yang berkaitan dengan biaya kita bahas setelah ide besar ini disepakati.",
     sumber: "Batas di setiap titik keputusan kita sepakati bersama sebelum kelas online dibuka",
   }),
 };
@@ -207,7 +207,7 @@ function buatIsi(vis) {
     h1("Pembuka", false),
     // Paragraf pembuka mengikuti suntingan tim pada v6, disesuaikan ke satu kelas online dan tanpa angka
     p("Konsep ini adalah perjalanan membawa program Modernpreneur ke pelatihan tatap muka di Jakarta. Program online Modernpreneur sudah berjalan lebih dari enam tahun. Karena itu perjalanan kami usulkan diawali uji kecocokan lewat satu kelas online, sebelum tempat disewa. Uji ini menjawab tiga hal: apakah cara kerja bersama Sanggabiz cocok untuk audiens Modernpreneur, apakah programnya menarik audiens Sanggabiz dan Modernpreneur, dan berapa peminat di Jabodetabek yang siap ikut kelas tatap muka."),
-    p("Dokumen ini sengaja ringkas dan belum memuat angka biaya. Kami ingin menyepakati arah dan cara melangkahnya lebih dulu. Rincian angka kami susun bersama setelah diskusi dan setelah data Modernpreneur kami pelajari."),
+    p("Dokumen ini sengaja ringkas dan belum membahas biaya. Kami ingin menyepakati ide besar dan cara melangkahnya lebih dulu. Hal-hal yang berkaitan dengan biaya kami kumpulkan di Bab 6 untuk dibahas bersama setelah itu."),
     visImg(vis, "k0-audiens"),
     caption("Sumber: data Instagram @masputra.ip, 27 November 2026, dan catatan rapat 27 November 2026"),
 
@@ -216,7 +216,7 @@ function buatIsi(vis) {
     p("Perjalanan terdiri dari tiga langkah. Di antara langkah ada titik keputusan, tempat kita berhenti sejenak, melihat angka, lalu memutuskan bersama: melangkah lanjut, mengubah cara, atau berhenti dulu."),
     visImg(vis, "k1-alur"),
     table([1900, 3900, 3838], ["Langkah", "Yang terjadi", "Tujuannya"], [
-      ["1. Kelas online bersama", "Satu kelas online lewat Zoom, satu malam. Mas Putra mengajar, Sanggabiz menyiapkan promosi, pendaftaran, dan jalannya kelas. Di akhir kelas peserta diajak mendaftar kelas tatap muka", "Belajar dari angka nyata dan membuka pendaftaran kelas tatap muka"],
+      ["1. Kelas online bersama", "Satu kelas online, satu malam. Mas Putra mengajar, Sanggabiz menyiapkan pendaftaran dan jalannya kelas. Di akhir kelas peserta diajak mendaftar kelas tatap muka", "Belajar dari angka nyata dan membuka pendaftaran kelas tatap muka"],
       ["2. Workshop tatap muka", "Kelas sehari di Jakarta setelah Idul Fitri. Peserta mempraktikkan penawaran jasanya langsung di depan orang lain", "Menghadirkan pengalaman tatap muka Modernpreneur untuk pertama kali"],
       ["3. Coaching kelompok", "Beberapa pertemuan untuk kelompok terbatas, ditambah pendampingan grup", "Mendampingi peserta sampai mendapat klien atau pembeli pertama"],
     ], { firstBold: true }),
@@ -248,7 +248,7 @@ function buatIsi(vis) {
     p("Titik keputusan membuat setiap langkah aman untuk kedua pihak. Kita tidak menyewa tempat atau membuka kelas berikutnya sebelum angkanya menunjukkan bahwa langkah itu layak. Batas untuk setiap titik kita sepakati bersama sebelum kelas online dibuka, dan kami susun dari titik impas setiap kelas."),
     table([2000, 2600, 1680, 1680, 1678], ["Kapan", "Yang dilihat", "Melangkah lanjut", "Mengubah cara", "Berhenti dulu"], [
       ["Awal Februari 2027, setelah kelas online", "Peminat kelas tatap muka di Jakarta yang sudah membayar tanda jadi", "Mencapai batas yang disepakati", "Mendekati batas: kelas dibuat lebih ringkas atau digeser", "Jauh di bawah batas: kelas online diulang dengan cara lain"],
-      ["Dua minggu sebelum workshop", "Kursi workshop yang sudah lunas", "Mencapai batas", "Ruang dan konsumsi disesuaikan", "Workshop ditunda, tanda jadi bisa diminta kembali"],
+      ["Dua minggu sebelum workshop", "Kursi workshop yang sudah lunas", "Mencapai batas", "Ukuran kelas disesuaikan", "Workshop ditunda, tanda jadi bisa diminta kembali"],
       ["Sebelum coaching", "Peminat program coaching", "Mencapai batas", "Format dibuat lebih hemat", "Coaching ditunda"],
     ], { firstBold: true, size: 15 }),
     p("Selain angka utama di atas, kita juga melihat kepuasan peserta dan peserta yang datang lewat jaringan Sanggabiz. Keduanya membantu memilih cara, tetapi tidak menghentikan perjalanan.", { before: 80 }),
@@ -257,8 +257,8 @@ function buatIsi(vis) {
     h1("4. Peran Masing-Masing"),
     table([2100, 3769, 3769], ["Langkah", "Modernpreneur", "Sanggabiz"], [
       ["Persiapan", "Berbagi data audiens dan pelanggan, menyetujui tema dan halaman pendaftaran", "Mempelajari data, menyusun survei minat, merancang kelas dan halaman pendaftaran"],
-      ["Kelas online", "Mas Putra mengajar dan menyapa audiens lewat Instagram. Mengundang pelanggan lama", "Promosi, iklan, layanan pendaftaran, jalannya kelas, undangan ke jaringan Sanggabiz, rekap angka patokan"],
-      ["Workshop tatap muka", "Mas Putra mengajar", "Tempat, konsumsi, perlengkapan, tim di hari acara, dokumentasi, survei peserta"],
+      ["Kelas online", "Mas Putra mengajar dan menyapa audiens lewat Instagram. Mengundang pelanggan lama", "Mengajak jaringan dan alumni Sanggabiz, mengurus pendaftaran dan jalannya kelas, mencatat angka patokan"],
+      ["Workshop tatap muka", "Mas Putra mengajar", "Menyiapkan dan menjalankan acara, mendampingi peserta di hari acara, survei peserta"],
       ["Coaching", "Mas Putra mendampingi peserta", "Pengaturan pertemuan, pengelolaan grup pendampingan, laporan"],
       ["Setiap titik keputusan", "Memutuskan bersama", "Menyiapkan laporan angka dan usulan langkah"],
     ], { firstBold: true }),
@@ -266,22 +266,37 @@ function buatIsi(vis) {
     // ---------- Prinsip ----------
     h1("5. Prinsip Kerja Sama"),
     ...numList([
-      "Mas Putra tidak perlu keluar uang di depan untuk langkah awal. Yang Mas Putra berikan adalah waktu, materi, dan akses ke audiens.",
-      "Risiko awal kita tanggung bersama. Sanggabiz menanggung waktu tim dan biaya uji promosi di langkah awal.",
-      "Hasil kelas online dibagi secara adil setelah biaya promosi tertutup. Besaran pembagiannya kita sepakati bersama.",
-      "Uang peserta masuk ke rekening Modernpreneur. Data peserta dan data iklan tetap milik Modernpreneur.",
-      "Langkah tatap muka baru berjalan setelah titik keputusan terpenuhi, dengan rincian biaya yang terbuka per baris.",
-      "Setiap langkah diputuskan bersama dari angka nyata, dan dicatat supaya bisa diulang di kota atau tema lain.",
+      "Melangkah setahap demi setahap. Langkah berikutnya baru berjalan setelah titik keputusan terpenuhi.",
+      "Setiap langkah diputuskan bersama dari angka nyata, bukan dari perkiraan.",
+      "Mas Putra memegang materi dan panggung. Sanggabiz memegang persiapan, pendaftaran, dan jalannya kelas.",
+      "Data peserta tetap milik Modernpreneur.",
+      "Di setiap titik keputusan Sanggabiz menyiapkan laporan angka yang terbuka untuk dibahas bersama.",
+      "Semua yang dipelajari dicatat, supaya perjalanan ini bisa diulang di kota atau tema lain.",
     ]),
 
+    // ---------- Biaya ----------
+    h1("6. Hal yang Berkaitan dengan Biaya"),
+    p("Semua hal yang berkaitan dengan biaya sengaja belum kami tulis di konsep ini, supaya diskusi pertama bisa fokus pada ide besar. Bila Mas Putra setuju dengan arah perjalanan ini, hal-hal di bawah kita bahas bersama, lalu kami tuangkan dalam rincian yang terbuka per baris."),
+    table([3200, 6438], ["Hal", "Yang akan kita bahas"], [
+      ["Promosi berbayar, misalnya iklan media sosial", "Perlu atau tidak, seberapa besar, siapa yang menalangi, dan bagaimana pengembaliannya"],
+      ["Platform kelas online, misalnya Zoom", "Memakai akun yang sudah ada atau perlu berlangganan"],
+      ["Platform pendaftaran dan pembayaran peserta", "Platform yang dipakai dan potongan biayanya"],
+      ["Tempat, konsumsi, dan perlengkapan kelas tatap muka", "Pilihan tempat dan cara menyesuaikannya dengan jumlah peserta"],
+      ["Jasa tim Sanggabiz", "Bentuk dan besarnya di setiap langkah"],
+      ["Pembagian hasil", "Untuk kelas online, workshop, dan coaching"],
+      ["Tanda jadi peserta", "Besarnya dan cara pengembaliannya bila kelas batal"],
+    ], { firstBold: true }),
+    p("Kami sudah menyiapkan hitungan awalnya dan siap membawanya saat diskusi.", { before: 80 }),
+
     // ---------- Langkah berikutnya ----------
-    h1("6. Langkah Berikutnya"),
+    h1("7. Langkah Berikutnya"),
     table([600, 5800, 3238], ["No", "Langkah", "Waktu"], [
       ["1", "Diskusi konsep ini bersama Mas Putra", "Pekan kedua Desember 2026"],
       ["2", "Berbagi data audiens dan pelanggan, dengan perjanjian kerahasiaan", "Setelah diskusi"],
-      ["3", "Menyepakati tema kelas online, batas di setiap titik keputusan, dan pembagian hasil", "Pertengahan Desember 2026"],
-      ["4", "Kami susun rincian angka dan jadwal lengkap", "Setelah kesepakatan"],
-      ["5", "Kelas online bersama", "Januari 2027"],
+      ["3", "Menyepakati tema kelas online dan batas di setiap titik keputusan", "Pertengahan Desember 2026"],
+      ["4", "Membahas hal yang berkaitan dengan biaya (Bab 6)", "Pertengahan Desember 2026"],
+      ["5", "Kami susun rincian dan jadwal lengkap", "Setelah kesepakatan"],
+      ["6", "Kelas online bersama", "Januari 2027"],
     ], { align: [AlignmentType.CENTER] }),
     spacer(160),
     p("Kontak Sanggabiz: [ISI TIM: nama penanggung jawab, jabatan, nomor WhatsApp]. WhatsApp kantor 0877-7413-4288, partnership@sanggabiz.com, www.sanggabiz.com."),
@@ -294,7 +309,7 @@ const footer = new Footer({
     border: { top: { style: BorderStyle.SINGLE, size: 6, color: LINE, space: 6 } },
     tabStops: [{ type: TabStopType.RIGHT, position: W }],
     children: [
-      new TextRun({ text: "Sanggabiz  |  Perjalanan Pelatihan Offline Modernpreneur, konsep versi 9", size: 14, color: MUTED }),
+      new TextRun({ text: "Sanggabiz  |  Perjalanan Pelatihan Offline Modernpreneur, konsep versi 10", size: 14, color: MUTED }),
       new TextRun({ text: "\t", size: 14 }),
       new TextRun({ children: ["Halaman ", PageNumber.CURRENT], size: 14, color: MUTED }),
     ],
@@ -303,7 +318,7 @@ const footer = new Footer({
 const page = { size: { width: 11906, height: 16838 }, margin: { top: 1134, bottom: 1134, left: 1134, right: 1134 } };
 const numRef = (ref) => ({ reference: ref, levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 340 } } } }] });
 async function main() {
-  const vis = await V.renderAll(visSpecs, path.join(__dirname, "visual-konsep-v9"));
+  const vis = await V.renderAll(visSpecs, path.join(__dirname, "visual-konsep-v10"));
   const isi = buatIsi(vis);
   const doc = new Document({
     creator: "Sanggabiz", title: "Konsep Perjalanan Pelatihan Offline Modernpreneur",
@@ -327,7 +342,7 @@ async function main() {
     ],
   });
   const outDir = path.join(__dirname, "..", "proposal");
-  const out = path.join(outDir, "v9 Konsep Perjalanan Pelatihan Offline Modernpreneur.docx");
+  const out = path.join(outDir, "v10 Konsep Perjalanan Pelatihan Offline Modernpreneur.docx");
   fs.writeFileSync(out, await Packer.toBuffer(doc));
   console.log("ditulis:", out);
 }
