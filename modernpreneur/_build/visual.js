@@ -230,7 +230,8 @@ function kartuGerbang(b, g, top) {
   b.push(text(gx + gw / 2, top + 28, "Titik keputusan", { size: 11.5, bold: true, fill: MUTED, anchor: "middle" }));
   b.push(text(gx + gw / 2, top + 47, g.tgl, { size: 13.5, bold: true, fill: NAVY, anchor: "middle" }));
   b.push(text(gx + gw / 2, top + 65, g.ukur, { size: 11.5, fill: MUTED, anchor: "middle", width: gw - 14, lh: 14 }));
-  const rows = [[GO, GO_L, "Lanjut", g.r[0]], [MID, MID_L, "Ubah cara", g.r[1]], [STOP, STOP_L, "Berhenti", g.r[2]]];
+  const lab = g.label || ["Lanjut", "Ubah cara", "Berhenti"];
+  const rows = [[GO, GO_L, lab[0], g.r[0]], [MID, MID_L, lab[1], g.r[1]], [STOP, STOP_L, lab[2], g.r[2]]];
   rows.forEach(([c, cl, lab, val], i) => {
     const y = top + 98 + i * 42;
     b.push(rect(gx + 8, y, gw - 16, 36, cl, { r: 7 }));
@@ -335,8 +336,8 @@ function alurSatuKelas(d) {
   b.push(arrow(486, t2 + 118, 502));
   kartuFase(b, { x: 502, w: 280, ...d.c }, t2, fh);
   b.push(rect(798, t2, 282, fh, GOLD_L));
-  b.push(coin(822, t2 + 26, NAVY));
-  b.push(text(842, t2 + 31, "Aturan uang", { size: 14.5, bold: true, fill: NAVY }));
+  if (!d.aturanJudul) b.push(coin(822, t2 + 26, NAVY));
+  b.push(text(d.aturanJudul ? 814 : 842, t2 + 31, d.aturanJudul || "Aturan uang", { size: 14.5, bold: true, fill: NAVY }));
   b.push(text(814, t2 + 60, d.aturan, { size: 12.5, width: 254, lh: 17 }));
   const H = t2 + fh + 40;
   b.push(sumber(W, H, d.sumber));

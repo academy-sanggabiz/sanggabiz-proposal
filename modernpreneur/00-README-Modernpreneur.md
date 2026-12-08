@@ -10,7 +10,7 @@ Proposal kerja sama Sanggabiz dengan Modernpreneur (Mas Putra, founder) untuk me
 | `02-RISET-HARGA-JAKARTA.md` | Harga tempat, SBM, platform tiket, iklan Meta, UMP DKI, pendukung acara di Jakarta |
 | `03-RISET-PASAR-OFFLINE.md` | Harga tiket acara pembanding, pola pemain lain dari online ke offline, patokan konversi, fakta pasar Jakarta |
 | `04-CATATAN-TIM.md` | Keputusan yang perlu dikonfirmasi, isian, cek klaim, hitungan internal, tempat cadangan |
-| `proposal/` | Proposal docx. v8 (aktif): seperti v7, Mas Putra tidak keluar uang di depan. v1 sampai v7: arsip |
+| `proposal/` | v9 konsep tanpa angka uang untuk diskusi awal (`build_konsep.js`). v8 proposal lengkap dengan angka. v1 sampai v7: arsip |
 | `preview/` | PDF pratinjau proposal |
 | `sumber/` | MoM dan laporan data followers asli |
 | `_build/` | Skrip grafik (`build_charts.py`), proposal v8 (`build_proposal.js`), visual ringkasan (`visual.js`, keluaran per versi di `visual/`, `visual-v4/` sampai `visual-v8/`), arsip `build_proposal_v1.js` sampai `build_proposal_v7.js` |

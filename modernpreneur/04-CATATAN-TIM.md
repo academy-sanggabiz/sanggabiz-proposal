@@ -264,3 +264,20 @@ Rugi kecil Modernpreneur di batas bawah berasal dari workshop dengan 25 peserta,
 
 Keputusan pimpinan Sanggabiz: Sanggabiz kini menanggung waktu tim Rp 17,9 juta dan risiko uang tunai paling banyak Rp 500.000 di Fase 0.
 
+## 14. Versi 9, konsep tanpa angka uang (8 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> lanjutkan dong untuk v2 tapi gak ada perhiutngan dulu nominal uang, dan buat lebih general lagi intinya aja dulu di awal kita melakuakn kelas online dulu ada break point tadi dll, buat lebih halus ya, ide awalnya tetep sama kayak v7
+
+Tafsiran Claude: "v2" dibaca sebagai versi berikutnya dalam bentuk konsep. Dokumen diberi nomor v9 supaya urut dengan versi sebelumnya. Koreksi bila maksudnya lain.
+
+Isi: dokumen konsep 8 halaman, dibuat oleh `_build/build_konsep.js`, keluaran visual di `_build/visual-konsep-v9/`.
+1. Tanpa angka uang dan tanpa harga. Batas di titik keputusan ditulis "batas yang disepakati bersama", disusun dari titik impas setelah data dipelajari.
+2. Ide sama dengan v7: satu kelas online di awal sebagai patokan dan pintu pendaftaran, titik keputusan (lanjut, ubah cara, berhenti dulu), workshop tatap muka, coaching.
+3. Jadwal ditulis per bulan: kelas online Januari 2027, keputusan awal Februari, workshop April 2027 setelah Idul Fitri, coaching Mei - Juni 2027.
+4. Prinsip kerja sama mengikuti v8: Mas Putra tidak keluar uang di depan, risiko awal ditanggung bersama, hasil kelas online dibagi setelah biaya promosi tertutup dengan besaran yang disepakati, uang dan data peserta milik Modernpreneur.
+5. Paragraf pembuka memakai suntingan tim pada v6, disesuaikan ke satu kelas online dan tanpa angka.
+
+Proposal lengkap dengan angka tetap v8. Konsep v9 dipakai untuk diskusi awal dengan Mas Putra.
+
