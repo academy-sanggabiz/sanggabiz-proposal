@@ -24,3 +24,5 @@ NODE_PATH=$(npm root -g) node build_proposal.js
 ```
 
 Standar umum yang lahir dari proyek ini: `../STANDAR-PENETRASI-OFFLINE.md`.
+
+Cara menyusun proposal kerja sama yang lahir dari proyek ini dibakukan di `../STANDAR-PROPOSAL-KERJA-SAMA-KELAS.md`.
