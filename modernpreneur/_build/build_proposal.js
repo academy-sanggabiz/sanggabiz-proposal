@@ -1,4 +1,4 @@
-// Membuat proposal docx Modernpreneur versi 7 (Fase 0 satu kelas online sebagai patokan dan pintu pengadaan kelas tatap muka). Arsip: build_proposal_v1.js sampai build_proposal_v6.js
+// Membuat proposal docx Modernpreneur versi 8 (Mas Putra tidak keluar uang di depan: uji iklan ditalangi Sanggabiz, sisa iklan dari uang tiket, Zoom memakai akun yang sudah ada). Arsip: build_proposal_v1.js sampai build_proposal_v7.js
 // Semua angka anggaran dan proyeksi dihitung di berkas ini. Ringkasan hitungan dicetak ke layar untuk catatan tim.
 const fs = require("fs");
 const path = require("path");
@@ -120,7 +120,8 @@ const img = (file, w, h) => new Paragraph({ alignment: AlignmentType.CENTER, spa
 const FEE = 0.10;
 const PLATFORM = 0.035; // Loket, tarif standar termasuk PPN
 const BAGI_HASIL = 0.20; // bagian Sanggabiz dari laba Fase 1 dan 2 bila positif (usulan)
-const BAGI_ONLINE = 0.50; // bagian Sanggabiz dari sisa pendapatan kelas online setelah biaya vendor (usulan)
+const BAGI_ONLINE = 0.50; // bagian Sanggabiz dari sisa pendapatan kelas online setelah biaya iklan (usulan)
+const IKLAN_UJI = 500000, IKLAN_LANJUT = 1000000; // v8: uji ditalangi Sanggabiz, lanjutan dari uang tiket
 
 // Baris: [tahap, uraian, volume, satuan, harga satuan, jenis, fungsi volume per peserta atau kode kelas]
 // jenis "L" = uang keluar ke vendor, "J" = jasa tim Sanggabiz. Kode kelas Fase 0: P persiapan, 1 kelas 1, 2 kelas 2, B bersama
@@ -130,8 +131,8 @@ const FASE0 = [
   ["Persiapan", "Halaman penjualan kelas online dan formulir pendaftaran dengan tautan terpisah per jaringan", 1, "paket", 1000000, "J"],
   ["Kelas online", "Rancangan kelas dan lembar kerja digital", 1, "paket", 1500000, "J"],
   ["Kelas online", "Desain konten promosi: 5 desain, 2 video pendek dari bahan Mas Putra", 1, "paket", 1000000, "J"],
-  ["Kelas online", "Dana iklan Meta, sasaran seluruh Indonesia dengan penekanan Jabodetabek", 1, "paket", 1500000, "L"],
-  ["Kelas online", "Lisensi Zoom Workplace Pro, 100 peserta (USD 15,99 per bulan)", 1, "bulan", 300000, "L"],
+  ["Kelas online", "Dana iklan Meta tahap uji, 5 - 7 hari. Ditalangi Sanggabiz", 1, "paket", IKLAN_UJI, "L"],
+  ["Kelas online", "Dana iklan Meta tahap lanjutan, hanya bila hasil uji memenuhi batas. Dibayar dari uang tiket yang sudah masuk", 1, "paket", IKLAN_LANJUT, "L"],
   ["Kelas online", "Moderator dan operator Zoom", 1, "sesi", 750000, "J"],
   ["Kelas online", "Rekaman dan penyuntingan untuk tayangan ulang", 1, "sesi", 500000, "J"],
   ["Pengadaan kelas tatap muka", "Halaman kursi prioritas dan pencatatan tanda jadi", 1, "paket", 500000, "J"],
@@ -205,8 +206,9 @@ const HONOR_STANDAR = 1000000;
 function skenario(nama, nK1, nW, nC) {
   const pOnline = rev("K1", nK1);
   const sisaOnline = pOnline - F0L;
-  const sbOnline = sisaOnline > 0 ? sisaOnline * BAGI_ONLINE : 0;
-  const mpOnline = sisaOnline - sbOnline;
+  // v8: bila uang tiket tidak menutup biaya iklan, selisihnya ditanggung Sanggabiz. Modernpreneur tidak pernah menombok di Fase 0
+  const sbOnline = sisaOnline > 0 ? sisaOnline * BAGI_ONLINE : sisaOnline;
+  const mpOnline = sisaOnline > 0 ? sisaOnline - sbOnline : 0;
   const h1 = nW ? rev("W", nW) - T1(nW) : 0;
   const h2 = nC ? rev("C", nC) - T2(nC) : 0;
   const labaOffline = h1 + h2;
@@ -252,7 +254,7 @@ const cover = [
           new Paragraph({ spacing: { after: 2000 }, border: { bottom: { style: BorderStyle.SINGLE, size: 24, color: GOLD, space: 14 } }, children: [new TextRun({ text: "Program Modernpreneur dibawa ke kelas tatap muka bersama Sanggabiz. Perjalanan diawali satu kelas online sebagai patokan dan pintu pendaftaran kelas tatap muka, lalu workshop dan coaching di Jakarta", font: FONT, size: 24, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Disiapkan untuk Mas Putra, Founder Modernpreneur", font: FONT, size: 22, color: "DCE6F2" })] }),
           new Paragraph({ spacing: { after: 40 }, children: [new TextRun({ text: "Diajukan oleh Sanggabiz", font: FONT, bold: true, size: 22, color: "FFFFFF" })] }),
-          new Paragraph({ children: [new TextRun({ text: "Versi 7, 4 Desember 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
+          new Paragraph({ children: [new TextRun({ text: "Versi 8, 8 Desember 2026", font: FONT, size: 22, color: "DCE6F2" })] }),
         ],
       })],
     })],
@@ -281,7 +283,7 @@ const tanya = (judul, inti) => [h3(judul), p(inti, { after: 60, run: { bold: tru
 
 // ---------- visual ----------
 const V = require("./visual");
-const aturanUang = `Uang tiket masuk ke rekening Modernpreneur. Kelas online: sisa setelah biaya vendor dibagi 50:50, jasa tim tidak ditagih. Tatap muka: jasa tim dan fee ditagih setelah lolos titik keputusan, ${Math.round(BAGI_HASIL * 100)} persen laba untuk Sanggabiz. Tanda jadi dikembalikan bila kelas batal.`;
+const aturanUang = `Uang tiket masuk ke rekening Modernpreneur. Kelas online: Mas Putra tidak keluar uang di depan. Sisa setelah biaya iklan dibagi 50:50, jasa tim tidak ditagih. Tatap muka: jasa tim dan fee ditagih setelah lolos titik keputusan, ${Math.round(BAGI_HASIL * 100)} persen laba untuk Sanggabiz. Tanda jadi dikembalikan bila kelas batal.`;
 const PATOKAN = [
   "Jumlah pembeli dan asal kotanya",
   "Pembeli dari jaringan Sanggabiz",
@@ -300,7 +302,7 @@ const visSpecs = {
   "v1-alur": V.alurSatuKelas({
     pita1: "LANGKAH AWAL (FASE 0)  Satu kelas online bersama Sanggabiz: patokan dan pintu pendaftaran tatap muka",
     pita2: "TUJUAN (FASE 1 DAN 2)  Pelatihan tatap muka Modernpreneur di Jakarta",
-    k1: { judul: "Fase 0", sub: "Kelas online", tgl: "Selasa 19 Januari 2027, 2 jam", isi: `Lewat Zoom. ${fmt(HARGA.K1.awal)} - ${fmt(HARGA.K1.normal)}. Di akhir kelas dibuka kursi prioritas tatap muka Jakarta`, uang: `Biaya vendor ${jt(F0L)}, dari tiket. Sisa dibagi 50:50` },
+    k1: { judul: "Fase 0", sub: "Kelas online", tgl: "Selasa 19 Januari 2027, 2 jam", isi: `Lewat Zoom. ${fmt(HARGA.K1.awal)} - ${fmt(HARGA.K1.normal)}. Di akhir kelas dibuka kursi prioritas tatap muka Jakarta`, uang: "Mas Putra tidak keluar uang di depan. Sisa dibagi 50:50" },
     patokanJudul: "Dijadikan patokan tatap muka",
     patokan: PATOKAN,
     gB: { tgl: "1 Februari", ukur: "Tanda jadi kursi tatap muka, Jabodetabek", r: [`${GATE.W_lanjut} atau lebih`, `${GATE.W_ubah} - ${GATE.W_lanjut - 1}`, `di bawah ${GATE.W_ubah}`] },
@@ -315,19 +317,19 @@ const visSpecs = {
     cols: ["Fase 0  Kelas online", "Fase 1  Workshop", "Fase 2  Coaching"],
     sumber: "Rincian per baris di Bab 3.5, 4.3, dan 5.2. Fase 1 dan 2 hanya keluar bila titik keputusan sebelumnya lolos",
     mp: [
-      { orang: `Mas Putra sekitar ${JAM.F0} jam: materi, mengajar 1 malam, konten`, uang: `Menalangi ${jt(F0L)} biaya vendor, kembali dari tiket` },
+      { orang: `Mas Putra sekitar ${JAM.F0} jam: materi, mengajar 1 malam, konten`, uang: "Rp 0 di depan. Uang tiket masuk ke rekeningnya" },
       { orang: `Mas Putra sekitar ${JAM.F1} jam: 1 hari acara dan persiapan`, uang: `${jt(T1(30))} bila 30 peserta, dari uang tiket` },
       { orang: `Mas Putra sekitar ${JAM.F2} jam: 3 pertemuan dan grup`, uang: `${jt(T2(7))} bila 7 peserta, dari uang coaching` },
     ],
     sb: [
-      { orang: "Sekitar 1,1 orang-bulan dari 6 peran", uang: `Jasa tim ${jt(F0J)} tidak ditagih, diganti 50 persen sisa pendapatan` },
+      { orang: "Sekitar 1,1 orang-bulan dari 6 peran", uang: `Menalangi uji iklan ${fmt(IKLAN_UJI)}. Jasa tim ${jt(F0J)} tidak ditagih` },
       { orang: "Sekitar 1 orang-bulan, MC, 4 kru hari acara", uang: `Menerima ${jt(T1(30))}, lalu membayar vendor ${jt(L1(30))}` },
       { orang: "Sekitar 0,8 orang-bulan, 1 kru tiap pertemuan", uang: `Menerima ${jt(T2(7))}, lalu membayar vendor ${jt(L2(7))}` },
     ],
   }),
   "v3-hasil-tiap-pihak": V.hasil({
     fmt: (v) => jt(v).replace("minus ", "-"),
-    sumber: "Perkiraan hitungan Sanggabiz dari anggaran dan harga opsi di proposal ini, 4 Desember 2026. Rincian di Bab 6.3",
+    sumber: "Perkiraan hitungan Sanggabiz dari anggaran dan harga opsi di proposal ini, 8 Desember 2026. Rincian di Bab 6.3",
     rows: [
       { label: "Berhenti setelah kelas online", ket: `${S_K1.nK1} pembeli, tanda jadi di bawah batas`, mp: S_K1.mp, sb: S_K1.sb },
       { label: "Kelas online saja", ket: `${S_ON.nK1} pembeli, tatap muka belum lolos`, mp: S_ON.mp, sb: S_ON.sb },
@@ -338,7 +340,7 @@ const visSpecs = {
   }),
   "v4-titik-impas": V.titikImpasN([
     { judul: "Kelas online", max: 250, step: 50, unit: "orang", marks: [
-      { n: BE.K1_vendor, lab: "menutup biaya vendor", c: "#B7791F" },
+      { n: BE.K1_vendor, lab: "menutup biaya iklan", c: "#B7791F" },
       { n: GATE.K1_lanjut, lab: "patokan lanjut", c: "#1F7A4D" },
       { n: 120, lab: "skenario dasar", c: NAVY_HEX },
     ] },
@@ -374,15 +376,15 @@ function buatRingkasan(vis) {
     visImg(vis, "v0-keadaan-lapangan"),
     ...tanya("Kita melakukan apa", "Tujuannya workshop dan coaching tatap muka di Jakarta. Langkah awalnya satu kelas online. Hasilnya dijadikan patokan, dan kursi tatap muka dijual di akhir kelas itu. Setiap langkah baru jalan bila angka di titik keputusan sebelumnya terpenuhi."),
     visImg(vis, "v1-alur"),
-    ...tanya("Keluar berapa, oleh siapa", `Di Fase 0 Modernpreneur hanya menalangi ${jt(F0L)} biaya vendor yang kembali dari tiket. Sanggabiz menanggung waktu timnya dan dibayar dari bagi hasil kelas online.`),
+    ...tanya("Keluar berapa, oleh siapa", `Di Fase 0 Mas Putra tidak keluar uang di depan. Yang Mas Putra berikan adalah waktu, materi, dan akses ke audiens. Sanggabiz menalangi uji iklan ${fmt(IKLAN_UJI)}, sisa iklan dibayar dari uang tiket yang sudah masuk, dan Zoom memakai akun yang sudah ada.`),
     visImg(vis, "v2-siapa-keluar-apa"),
     ...tanya("Dapat berapa", `Kelas online saja menghasilkan ${jt(S_ON.mp)} bagi Modernpreneur pada skenario dasar. Bila tatap muka juga jalan, hasilnya ${jt(S.mp)}, setara ${rbJam(S.perJam)} per jam waktu Mas Putra.`),
     visImg(vis, "v3-hasil-tiap-pihak"),
-    ...tanya("Titik impas", `Kelas online menutup biaya vendornya mulai ${BE.K1_vendor} pembeli. Workshop impas penuh mulai ${BE.W_penuh} peserta, coaching mulai ${BE.C_penuh} peserta.`),
+    ...tanya("Titik impas", `Kelas online menutup biaya iklannya mulai ${BE.K1_vendor} pembeli. Workshop impas penuh mulai ${BE.W_penuh} peserta, coaching mulai ${BE.C_penuh} peserta.`),
     visImg(vis, "v4-titik-impas"),
     h3("Keputusan yang kami minta"),
     ...numList([
-      "Persetujuan perjalanan tiga fase, dengan Fase 0 satu kelas online dan bagi hasil 50:50 atas sisa pendapatannya.",
+      "Persetujuan perjalanan tiga fase, dengan Fase 0 satu kelas online tanpa uang di depan dari Mas Putra dan bagi hasil 50:50 atas sisa pendapatannya.",
       "Data pelanggan dan audiens sesuai daftar di Bab 3.8, dengan perjanjian kerahasiaan.",
       "Persetujuan angka keputusan di Bab 2.2 sebelum penjualan kelas online dibuka.",
     ]),
@@ -432,7 +434,7 @@ const bab2 = [
   h1("2. Cara Kerja: Perjalanan Menuju Kelas Tatap Muka"),
   h2("2.1 Alur"),
   table([1700, 3000, 2600, 2338], ["Langkah", "Yang terjadi", "Uang yang keluar", "Titik keputusan"], [
-    ["Fase 0, kelas online\n7 Des - 19 Jan", "Persiapan data dan survei, penjualan, kelas online 2 jam lewat Zoom. Kursi prioritas tatap muka dibuka di akhir kelas", `Biaya vendor ${fmt(F0L)}, dari uang tiket. Jasa tim tidak ditagih`, TGL.rapat],
+    ["Fase 0, kelas online\n7 Des - 19 Jan", "Persiapan data dan survei, penjualan, kelas online 2 jam lewat Zoom. Kursi prioritas tatap muka dibuka di akhir kelas", `Mas Putra Rp 0 di depan. Iklan ${fmt(F0L)}: uji ${fmt(IKLAN_UJI)} ditalangi Sanggabiz, sisanya dari uang tiket. Jasa tim tidak ditagih`, TGL.rapat],
     ["Fase 1, workshop\nFeb - 17 Apr", "Penjualan sisa kursi selama Ramadan dan Syawal, workshop sehari Sabtu 17 April 2027", `${fmt(T1(30))} bila 30 peserta, dibayar dari uang tiket`, "Cek penjualan Sabtu 3 April 2027 (H-14)"],
     ["Fase 2, coaching\nApr - Jun", "Penjualan coaching di workshop, 3 pertemuan dan pendampingan grup 6 minggu", `${fmt(T2(7))} bila 7 peserta, dibayar dari uang coaching`, "Sabtu 8 Mei 2027"],
   ], { firstBold: true }),
@@ -469,7 +471,7 @@ function anggaran(rows, judul, o = {}) {
   }
   const D = rows.reduce((a, r) => a + r[2] * r[4], 0);
   if (o.fase0) {
-    out.push({ total: "Biaya vendor, dibayar dari uang tiket", value: rp(sum(rows, "L")) });
+    out.push({ total: `Dana iklan: ${rp(IKLAN_UJI)} ditalangi Sanggabiz, ${rp(IKLAN_LANJUT)} dari uang tiket`, value: rp(sum(rows, "L")) });
     out.push({ total: "Jasa tim Sanggabiz, tidak ditagih (diganti bagi hasil)", value: rp(sum(rows, "J")) });
   } else {
     out.push({ total: "Jumlah", value: rp(D) });
@@ -531,24 +533,25 @@ const bab3 = [
   siapaKeluar(
     `Mas Putra sekitar ${JAM.F0} jam: menyiapkan materi, mengajar satu malam, siaran langsung, rapat. Tim Modernpreneur sekitar 4 jam: ekspor data dan kirim pesan ke pelanggan`,
     "Sekitar 1,1 orang-bulan dari 6 peran: manajer proyek, analis data, desainer, admin penjualan, pengelola iklan, moderator dan operator",
-    `Menalangi biaya vendor ${fmt(F0L)}: iklan dan lisensi Zoom. Uang ini kembali dari tiket. Biaya platform 3,5 persen dipotong dari tiket`,
-    `Rp 0 tunai. Jasa tim senilai ${fmt(F0J)} tidak ditagih. Sebagai gantinya, Sanggabiz mendapat 50 persen sisa pendapatan kelas online setelah biaya vendor`),
+    `Rp 0 di depan. Uang tiket masuk ke rekening Modernpreneur. Biaya platform 3,5 persen dipotong dari tiket. Iklan dijalankan dari akun iklan Meta milik Modernpreneur, sehingga data audiens tetap miliknya`,
+    `Menalangi uji iklan ${fmt(IKLAN_UJI)}, kembali dari uang tiket. Jasa tim senilai ${fmt(F0J)} tidak ditagih. Sebagai gantinya, Sanggabiz mendapat 50 persen sisa pendapatan kelas online setelah biaya iklan`),
   h2("3.6 Aturan uang Fase 0"),
   ...numList([
     "Uang tiket kelas online masuk ke rekening Modernpreneur.",
-    `Dari uang tiket, biaya vendor ${fmt(F0L)} dikembalikan lebih dulu kepada Modernpreneur.`,
-    "Sisanya dibagi 50 persen Modernpreneur dan 50 persen Sanggabiz, dibayar paling lambat 7 hari setelah kelas online.",
-    `Bila pendapatan tidak menutup biaya vendor, Modernpreneur menanggung selisihnya dan Sanggabiz tidak mendapat bagian. Biaya vendor tertutup mulai sekitar ${BE.K1_vendor} pembeli.`,
+    "Mas Putra tidak keluar uang di depan. Kelas memakai akun Zoom berbayar yang sudah dimiliki Sanggabiz atau Modernpreneur.",
+    `Iklan dijalankan dua tahap. Tahap uji ${fmt(IKLAN_UJI)} selama 5 - 7 hari ditalangi Sanggabiz. Tahap lanjutan ${fmt(IKLAN_LANJUT)} hanya dijalankan bila biaya iklan per pembeli di tahap uji paling banyak sepertiga harga pendaftar awal, dan dibayar dari uang tiket yang sudah masuk.`,
+    "Dari uang tiket, talangan uji iklan dikembalikan dulu kepada Sanggabiz. Sisanya setelah seluruh biaya iklan dibagi 50 persen Modernpreneur dan 50 persen Sanggabiz, paling lambat 7 hari setelah kelas online.",
+    `Bila uang tiket tidak menutup biaya iklan, selisihnya ditanggung Sanggabiz. Biaya iklan tertutup mulai sekitar ${BE.K1_vendor} pembeli.`,
     "Uang tanda jadi kursi tatap muka tidak dibagi. Uang itu menjadi bagian harga workshop dan dikembalikan bila workshop batal.",
   ]),
   p("Rincian biaya Fase 0:", { before: 100, after: 60 }),
   anggaran(FASE0, "Fase 0", { fase0: true }),
-  p("Lisensi Zoom: harga resmi Zoom Workplace Pro USD 15,99 per bulan untuk 100 peserta [22], dibulatkan ke Rp 300.000 per bulan. Bila yang hadir langsung lebih dari 100, naik ke paket 300 peserta. [ISI TIM: cek apakah Modernpreneur sudah punya akun Zoom berbayar]", { before: 60, run: { size: 16, color: MUTED } }),
+  p("Zoom: kelas memakai akun berbayar yang sudah ada dengan kapasitas minimal 100 peserta, sehingga tidak ada biaya lisensi baru. Bila harus membeli, harga resmi Zoom Workplace Pro USD 15,99 per bulan untuk 100 peserta [22]. [ISI TIM: akun Zoom yang dipakai, milik Sanggabiz atau Modernpreneur]. Batas sepertiga harga pendaftar awal untuk iklan tahap lanjutan adalah usulan awal kami.", { before: 60, run: { size: 16, color: MUTED } }),
   h2("3.7 Hasil Fase 0 menurut jumlah pembeli"),
   table([2600, 1760, 1760, 1760, 1758], ["", "40 pembeli", "Konservatif", "Dasar", "Optimis"], [
     ["Pembeli kelas online", `${S_K1.nK1}`, `${ONK.nK1}`, `${S_ON.nK1}`, `${SO.nK1}`],
     ["Pendapatan bersih", jt(S_K1.pOnline), jt(ONK.pOnline), jt(S_ON.pOnline), jt(SO.pOnline)],
-    ["Sisa setelah biaya vendor", jt(S_K1.sisaOnline), jt(ONK.sisaOnline), jt(S_ON.sisaOnline), jt(SO.sisaOnline)],
+    ["Sisa setelah biaya iklan", jt(S_K1.sisaOnline), jt(ONK.sisaOnline), jt(S_ON.sisaOnline), jt(SO.sisaOnline)],
     ["Bagian Modernpreneur", jt(S_K1.mpOnline), jt(ONK.mpOnline), jt(S_ON.mpOnline), jt(SO.mpOnline)],
     ["Bagian Sanggabiz", jt(S_K1.sbOnline), jt(ONK.sbOnline), jt(S_ON.sbOnline), jt(SO.sbOnline)],
     ["Sanggabiz dibanding tarif jasa penuh", jt(S_K1.sbOnline - F0J), jt(ONK.sbOnline - F0J), jt(S_ON.sbOnline - F0J), jt(SO.sbOnline - F0J)],
@@ -627,7 +630,7 @@ const bab6 = [
   h2("6.1 Aturan uang"),
   ...numList([
     "Semua uang tiket, tanda jadi, dan pembayaran coaching masuk ke rekening atau akun penjualan milik Modernpreneur.",
-    "Fase 0 kelas online: biaya vendor dikembalikan dulu, sisanya dibagi 50:50. Jasa tim Sanggabiz tidak ditagih. Uang tanda jadi tatap muka tidak dibagi dan menjadi bagian harga workshop.",
+    "Fase 0 kelas online: Mas Putra tidak keluar uang di depan. Talangan uji iklan Sanggabiz dikembalikan dulu dari uang tiket, sisanya setelah biaya iklan dibagi 50:50. Jasa tim Sanggabiz tidak ditagih. Uang tanda jadi tatap muka tidak dibagi dan menjadi bagian harga workshop.",
     "Fase 1 dan 2 tatap muka: Modernpreneur membayar anggaran setelah fase itu lolos titik keputusan. Termin 50 persen saat fase dimulai, 50 persen setelah acara.",
     `Bila Fase 1 dan 2 menghasilkan laba setelah semua biaya, ${Math.round(BAGI_HASIL * 100)} persen laba itu menjadi bagian Sanggabiz.`,
   ]),
@@ -671,7 +674,7 @@ const bab7 = [
     ["Pembeli kelas sebelumnya", "Penawaran kelas berikutnya di akhir setiap kelas, dengan harga khusus dan tenggat", "Mas Putra menawarkan, Sanggabiz mengurus pendaftaran"],
     ["Kolaborasi kreator", "Satu konten bersama per fase, karena kolaborasi terbukti menjangkau orang baru", "Modernpreneur memilih kreator"],
     ["Komunitas dan masjid kantor", "Undangan dan potongan kelompok untuk kelas tatap muka di Jakarta", "Sanggabiz"],
-    ["Iklan Meta", "Menjangkau ulang orang yang pernah berinteraksi dengan akun Mas Putra", "Sanggabiz"],
+    ["Iklan Meta", "Dua tahap: uji 5 - 7 hari, lalu lanjutan bila hasil uji memenuhi batas. Menjangkau ulang orang yang pernah berinteraksi dengan akun Mas Putra, dari akun iklan Modernpreneur", "Sanggabiz mengelola, akun milik Modernpreneur"],
   ], { firstBold: true }),
   p(`Biaya iklan Meta di Indonesia sekitar Rp 27 ribu per 1.000 tayangan dan Rp 1.700 per klik [15]. Dana ${fmt(1500000)} untuk kelas online setara sekitar 55 ribu tayangan atau 880 klik. Hampir separuh pendaftaran acara biasanya terjadi di minggu terakhir [16], sehingga tenggat harga pendaftar awal dibuat jelas. Peserta webinar yang hadir langsung biasanya 40 - 60 persen dari pendaftar [23], sehingga tayangan ulang disediakan.`, { before: 80 }),
   h2("7.2 Opsi tema"),
@@ -732,7 +735,7 @@ const bab8 = [
   gantt(),
   h2("8.3 Risiko"),
   table([3000, 6638], ["Risiko", "Cara menangani"], [
-    ["Kelas online sepi", "Kerugian terbatas pada biaya vendor dan waktu tim. Tatap muka tidak dipesan sebelum rapat 1 Februari"],
+    ["Kelas online sepi", "Iklan tahap lanjutan tidak dijalankan bila hasil uji di bawah batas. Kerugian terbatas pada talangan uji iklan dan waktu tim Sanggabiz. Tatap muka tidak dipesan sebelum rapat 1 Februari"],
     ["Pembeli online banyak, tetapi sedikit yang di Jakarta", "Tatap muka ditunda. Kelas online diteruskan sebagai produk sendiri, kota tatap muka dipilih dari data pembeli"],
     ["Jarak sekitar tiga bulan antara tanda jadi dan workshop", "Pembeli kursi prioritas masuk grup WhatsApp dengan materi singkat selama Ramadan. Tanda jadi bisa diminta kembali bila workshop digeser"],
     ["Hotel meminta uang muka atau minimum peserta", "Pilih tempat yang memberi tahan tanggal tanpa uang muka. Tempat cadangan sudah disiapkan"],
@@ -798,7 +801,7 @@ const footer = new Footer({
     border: { top: { style: BorderStyle.SINGLE, size: 6, color: LINE, space: 6 } },
     tabStops: [{ type: TabStopType.RIGHT, position: W }],
     children: [
-      new TextRun({ text: "Sanggabiz  |  Perjalanan Pelatihan Offline Modernpreneur, versi 7", size: 14, color: MUTED }),
+      new TextRun({ text: "Sanggabiz  |  Perjalanan Pelatihan Offline Modernpreneur, versi 8", size: 14, color: MUTED }),
       new TextRun({ text: "\t", size: 14 }),
       new TextRun({ children: ["Halaman ", PageNumber.CURRENT], size: 14, color: MUTED }),
     ],
@@ -808,7 +811,7 @@ const page = { size: { width: 11906, height: 16838 }, margin: { top: 1134, botto
 const isiSetelahRingkasan = [...bab1, ...bab2, ...bab3, ...bab4, ...bab5, ...bab6, ...bab7, ...bab8, ...bab9, ...lampiran];
 const numRef = (ref) => ({ reference: ref, levels: [{ level: 0, format: LevelFormat.DECIMAL, text: "%1.", alignment: AlignmentType.LEFT, style: { paragraph: { indent: { left: 500, hanging: 340 } } } }] });
 async function main() {
-  const vis = await V.renderAll(visSpecs, path.join(__dirname, "visual-v7"));
+  const vis = await V.renderAll(visSpecs, path.join(__dirname, "visual-v8"));
   const isi = [...buatRingkasan(vis), ...isiSetelahRingkasan];
   const doc = new Document({
     creator: "Sanggabiz", title: "Perjalanan Pelatihan Offline Modernpreneur di Jakarta",
@@ -833,7 +836,7 @@ async function main() {
   });
   const outDir = path.join(__dirname, "..", "proposal");
   fs.mkdirSync(outDir, { recursive: true });
-  const out = path.join(outDir, "v7 Proposal Perjalanan Pelatihan Offline Modernpreneur - Jakarta.docx");
+  const out = path.join(outDir, "v8 Proposal Perjalanan Pelatihan Offline Modernpreneur - Jakarta.docx");
   fs.writeFileSync(out, await Packer.toBuffer(doc));
   console.log("ditulis:", out);
 }

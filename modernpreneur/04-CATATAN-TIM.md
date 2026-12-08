@@ -234,3 +234,33 @@ Hitungan v7:
 
 Catatan: dengan satu kelas online, pada batas bawah tatap muka Modernpreneur rugi sekitar Rp 0,9 juta (di v6 masih untung Rp 6,6 juta, karena ada pendapatan kelas online kedua). Sanggabiz tetap menanggung sebagian besar risiko di Fase 0.
 
+## 13. Versi 8 (8 Desember 2026)
+
+Masukan tim (kutipan, tidak diubah):
+
+> kita mulai dari reisi dulu,s etelah aku pikir kok suruh bayar 1,5 juta agak gmana gitu,
+
+Hasil diskusi: nominalnya kecil bagi Mas Putra, tetapi meminta mitra membayar di depan pada langkah pertama kerja sama memberi kesan Sanggabiz menjual jasa dan mitra yang menanggung modal.
+
+Yang berubah dari v7:
+1. Mas Putra tidak keluar uang di depan di Fase 0.
+2. Zoom memakai akun berbayar yang sudah dimiliki Sanggabiz atau Modernpreneur. Baris lisensi Rp 300.000 dihapus. [ISI TIM: akun Zoom yang dipakai]
+3. Iklan dua tahap: uji Rp 500.000 selama 5 - 7 hari ditalangi Sanggabiz, lanjutan Rp 1.000.000 hanya bila biaya iklan per pembeli paling banyak sepertiga harga pendaftar awal, dibayar dari uang tiket yang sudah masuk. Batas sepertiga adalah usulan awal.
+4. Iklan dijalankan dari akun iklan Meta milik Modernpreneur dan dikelola tim Sanggabiz, supaya data audiens tetap milik Modernpreneur.
+5. Dari uang tiket, talangan Sanggabiz dikembalikan dulu, lalu sisa setelah biaya iklan dibagi 50:50. Bila uang tiket tidak menutup biaya iklan, selisihnya ditanggung Sanggabiz.
+6. Istilah "biaya vendor" di Fase 0 diganti "biaya iklan". Di Fase 1 dan 2 istilah "biaya vendor" tetap dipakai.
+
+Hitungan v8 (biaya iklan Fase 0 Rp 1.500.000, tertutup mulai 13 pembeli, jasa tim Fase 0 Rp 17.900.000 tidak ditagih):
+
+| Skenario | Modernpreneur | Sanggabiz terhadap tarif penuh |
+|---|---|---|
+| Berhenti setelah kelas online, 40 pembeli | 1.643.200 | -16.256.800 |
+| Kelas online saja, 120 pembeli | 6.429.600 | -11.470.400 |
+| Batas bawah tatap muka | -794.150 | -7.852.900 |
+| Dasar | 26.249.600 | 312.100 |
+| Optimis | 55.592.000 | 12.000.000 |
+
+Rugi kecil Modernpreneur di batas bawah berasal dari workshop dengan 25 peserta, bukan dari Fase 0.
+
+Keputusan pimpinan Sanggabiz: Sanggabiz kini menanggung waktu tim Rp 17,9 juta dan risiko uang tunai paling banyak Rp 500.000 di Fase 0.
+
