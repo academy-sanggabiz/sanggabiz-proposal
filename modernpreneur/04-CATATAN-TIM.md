@@ -295,3 +295,17 @@ Yang berubah dari konsep v9:
 
 Dokumen dibuat oleh `_build/build_konsep.js`. Arsip konsep v9: `_build/build_konsep_v9.js`. Visual v10 di `_build/visual-konsep-v10/`.
 
+## 16. Versi 11, konsep dikerjakan dan diputuskan bersama (8 Desember 2026)
+
+Masukan tim (kutipan, tidak diubah):
+
+> Data peserta tetap milik besama, karena ada user sanggabiz juga alam peserta itu, dan sanggabiz juga ikut menggunakna jejarignnya juga. jadiprinsipnya ini di kejrkana berasama di putuskan besama. hal2 lain di bahas setelah ide besar ini di setuui, jadi gak papa kalau ada masukan atau hal lain
+
+Yang berubah dari konsep v10:
+1. Data peserta menjadi milik bersama, karena peserta datang dari jaringan Modernpreneur dan Sanggabiz. Cara memakai dan menjaganya disepakati bersama. Sebelumnya tertulis milik Modernpreneur.
+2. Prinsip pertama: dikerjakan bersama, diputuskan bersama. Kedua pihak mengajak jaringan masing-masing.
+3. Kalimat penutup prinsip: konsep ini titik awal, hal lain dibahas setelah ide besar disepakati, masukan dan usulan Mas Putra sangat diharapkan.
+4. Bab 6 diganti judul menjadi "Hal yang Dibahas Setelah Ide Besar Disepakati", ditambah baris pengelolaan data peserta bersama, dan kalimat bahwa daftar bisa bertambah sesuai masukan Mas Putra.
+
+Catatan untuk proposal v8: v8 masih menulis data audiens dan iklan milik Modernpreneur. Bila v8 dipakai lagi, sesuaikan dengan prinsip data milik bersama.
+
