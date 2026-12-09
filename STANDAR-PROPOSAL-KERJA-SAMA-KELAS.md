@@ -102,6 +102,7 @@ Salin ke folder proyek baru, jangan mengubah aslinya (`CLAUDE.md` butir 4):
 3. `modernpreneur/_build/visual.js`: visual SVG dengan PNG cadangan. Fungsi yang dipakai: `keadaanLapangan`, `alurSatuKelas`, `siapaKeluar`, `hasil`, `titikImpasN`.
 4. `modernpreneur/_build/build_charts.py`: grafik usia dan wilayah audiens.
 5. `modernpreneur/04-CATATAN-TIM.md`: contoh catatan tim per versi, berisi kutipan masukan, perubahan, dan hitungan.
+6. `templat-kerja-sama-kelas/`: deck PowerPoint umum untuk konsep (tahap 1), 12 slide dengan isian `[ISI TIM: ...]` dan catatan pembicara. Untuk mitra baru, salin deck ini ke folder proyek mitra lalu isi.
 
 ## 9. Yang perlu disepakati pimpinan Sanggabiz sebelum dipakai berulang
 
