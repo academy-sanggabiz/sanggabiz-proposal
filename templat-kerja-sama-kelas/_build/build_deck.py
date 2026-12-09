@@ -2,7 +2,7 @@
 
 Pola berasal dari proyek Modernpreneur, konsep v11, dan dibakukan di STANDAR-PROPOSAL-KERJA-SAMA-KELAS.md.
 Semua bentuk dibuat sebagai objek PowerPoint asli supaya tim bisa mengubah teksnya langsung.
-Tempat isian ditulis [ISI TIM: ...] dengan stabilo kuning.
+Versi 2: tanpa tempat isian. Semua kalimat umum, tanpa nama perusahaan, tanggal, atau penanggung jawab. Arsip versi 1: build_deck_v1.py.
 
 Jalankan: python3 build_deck.py
 """
@@ -19,7 +19,7 @@ from pptx.oxml.ns import qn
 from pptx.util import Inches, Pt
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE.parent / "v1 Templat Konsep Kerja Sama Pembukaan Kelas - Sanggabiz.pptx"
+OUT = HERE.parent / "v2 Templat Konsep Kerja Sama Pembukaan Kelas - Sanggabiz.pptx"
 
 NAVY = RGBColor(0x0B, 0x39, 0x6D)
 NAVY_L = RGBColor(0xDC, 0xE6, 0xF2)
@@ -157,22 +157,21 @@ latar.line.fill.background()
 s.shapes.add_picture(str(HERE / "assets" / "logo_white.png"), Inches(0.8), Inches(0.7), height=Inches(0.45))
 teks(s, 0.8, 2.0, 11.5, 0.5, [("KONSEP KERJA SAMA", {"size": 16, "bold": True, "color": GOLD})])
 teks(s, 0.8, 2.55, 11.5, 1.6, [("Perjalanan Membuka Kelas Bersama", {"size": 44, "bold": True, "color": WHITE})])
-teks(s, 0.8, 3.65, 11.0, 1.0, [("[ISI TIM: nama program atau mitra] bersama Sanggabiz, melangkah setahap demi setahap", {"size": 20, "color": NAVY_L})])
+teks(s, 0.8, 3.65, 11.0, 1.0, [("Konsep kerja sama Sanggabiz dan mitra, melangkah setahap demi setahap", {"size": 20, "color": NAVY_L})])
 garis = s.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(0.8), Inches(4.75), Inches(5.5), Inches(0.06))
 garis.fill.solid()
 garis.fill.fore_color.rgb = GOLD
 garis.line.fill.background()
 teks(s, 0.8, 5.1, 11.0, 1.4, [
-    ("Disiapkan untuk [ISI TIM: nama dan jabatan pimpinan mitra]", {"size": 16, "color": NAVY_L}),
     ("Diajukan oleh Sanggabiz", {"size": 16, "bold": True, "color": WHITE}),
-    ("[ISI TIM: tanggal]", {"size": 16, "color": NAVY_L}),
+    ("Bahan diskusi awal", {"size": 16, "color": NAVY_L}),
 ])
 catatan(s, "Pembuka. Sampaikan bahwa ini konsep untuk diskusi pertama. Isinya ide besar dan cara melangkah, belum membahas biaya.")
 
 # ---------- 2. Kenapa ----------
 s = halaman("Kenapa kita mulai dari langkah awal", "Yang sudah berjalan kita hargai. Yang baru kita uji bersama lebih dulu")
 kartu = [
-    ("Yang sudah berjalan", NAVY_L, NAVY, ["[ISI TIM: program mitra yang sudah berjalan, misalnya kelas online sejak 6 tahun]", "Program ini sudah terbukti diminati audiensnya."]),
+    ("Yang sudah berjalan", NAVY_L, NAVY, ["Program mitra yang sudah berjalan, misalnya kelas online atau produk digital.", "Program ini sudah terbukti diminati audiensnya."]),
     ("Yang baru", GOLD_L, NAVY, ["Format kelas yang baru, misalnya kelas tatap muka.", "Menjalankannya bersama Sanggabiz, dengan jaringan kedua pihak."]),
     ("Karena itu", BG, NAVY, ["Kita uji kecocokannya dulu dengan satu langkah awal, sebelum tempat disewa atau kelas besar dibuka."]),
 ]
@@ -183,9 +182,9 @@ for i, (judul, fill, warna, isi) in enumerate(kartu):
         panah(s, x + 3.86, 3.05, 0.22, 0.3)
 teks(s, 0.6, 4.75, 12, 0.4, [("Tiga hal yang ingin kita jawab bersama", {"size": 16, "bold": True, "color": NAVY})])
 tanya = [
-    "Apakah cara kerja bersama Sanggabiz cocok untuk audiens [ISI TIM: mitra]?",
+    "Apakah cara kerja bersama Sanggabiz cocok untuk audiens mitra?",
     "Apakah programnya menarik audiens kedua pihak?",
-    "Berapa peminat yang siap ikut kelas berikutnya di [ISI TIM: kota]?",
+    "Berapa peminat yang siap ikut kelas berikutnya di kota sasaran?",
 ]
 for i, t in enumerate(tanya):
     x = 0.6 + i * 4.1
@@ -196,11 +195,11 @@ catatan(s, "Tekankan bahwa kita tidak meragukan program mitra. Yang diuji adalah
 # ---------- 3. Gambaran perjalanan ----------
 s = halaman("Gambaran perjalanan", "Tiga langkah. Di antara langkah ada titik keputusan yang kita putuskan bersama")
 langkah = [
-    ("Langkah 1", "Langkah awal", "[ISI TIM: bentuk, misalnya satu kelas online satu malam]", NAVY),
+    ("Langkah 1", "Langkah awal", "Satu kelas terbatas, misalnya kelas online satu malam. Menjadi patokan dan pintu pendaftaran", NAVY),
     ("Titik keputusan", "Lanjut, ubah cara, atau berhenti dulu", "", None),
-    ("Langkah 2", "Kelas utama", "[ISI TIM: bentuk, misalnya workshop tatap muka sehari di kota sasaran]", NAVY),
+    ("Langkah 2", "Kelas utama", "Kelas yang menjadi tujuan, misalnya workshop tatap muka sehari di kota sasaran", NAVY),
     ("Titik keputusan", "Lanjut, ubah cara, atau berhenti dulu", "", None),
-    ("Langkah 3", "Program lanjutan", "[ISI TIM: bentuk, misalnya coaching kelompok dan pendampingan]", NAVY),
+    ("Langkah 3", "Program lanjutan", "Pendampingan bagi peserta yang ingin melangkah lebih jauh, misalnya coaching kelompok", NAVY),
 ]
 x = 0.6
 for label, judul, isi, warna in langkah:
@@ -238,7 +237,7 @@ kotak(s, 6.75, 1.95, 5.95, 3.3, GOLD_L, [
     ("Di akhir kelas, peserta diajak mengamankan kursi kelas utama lebih awal.", {"size": 15, "jarak": 8}),
     ("Jumlah peminat yang sudah memastikan kursinya menjadi ukuran utama di titik keputusan.", {"size": 15}),
 ])
-info = [("Bentuk", "[ISI TIM: misalnya kelas online, satu malam]"), ("Waktu", "[ISI TIM: bulan dan tahun]"), ("Pengajar", "[ISI TIM: nama pengajar dari mitra]"), ("Tema", "[ISI TIM: tema, dipilih dari survei minat]")]
+info = [("Bentuk", "Kelas singkat, misalnya kelas online satu malam"), ("Waktu", "Disepakati bersama"), ("Pengajar", "Dari pihak mitra"), ("Tema", "Dipilih bersama dari survei minat")]
 for i, (k, v) in enumerate(info):
     x = 0.6 + i * 3.05
     kotak(s, x, 5.5, 2.9, 1.15, BG, [(k, {"size": 12, "bold": True, "color": MUTED, "jarak": 2}), (v, {"size": 13})], line=LINE)
@@ -277,7 +276,7 @@ catatan(s, "Di konsep, batas ditulis tanpa angka. Angka batas dihitung dari titi
 # ---------- 7. Peran ----------
 s = halaman("Peran masing-masing", "Dikerjakan bersama, dengan pembagian yang jelas")
 baris_peran = [
-    ("Langkah", "[ISI TIM: nama mitra]", "Sanggabiz"),
+    ("Langkah", "Mitra", "Sanggabiz"),
     ("Persiapan", "Berbagi data audiens dan pelanggan, menyetujui tema dan halaman pendaftaran", "Mempelajari data, menyusun survei minat, merancang kelas dan halaman pendaftaran"),
     ("Langkah awal", "Mengajar, menyapa audiens, mengundang pelanggan lama", "Mengajak jaringan dan alumni Sanggabiz, mengurus pendaftaran dan jalannya kelas, mencatat angka patokan"),
     ("Kelas utama", "Mengajar", "Menyiapkan dan menjalankan acara, mendampingi peserta, survei peserta"),
@@ -335,17 +334,17 @@ for i, (a, b) in enumerate(hal):
     col, row = i % 2, i // 2
     x, y = 0.6 + col * 6.1, 1.9 + row * 1.12
     kotak(s, x, y, 5.95, 0.98, WHITE, [(a, {"size": 15, "bold": True, "color": NAVY, "jarak": 2}), (b, {"size": 13, "color": MUTED})], line=LINE, anchor=MSO_ANCHOR.MIDDLE)
-teks(s, 0.6, 6.45, 12.1, 0.45, [("Daftar ini bisa bertambah sesuai masukan [ISI TIM: mitra]. Hitungan awalnya sudah kami siapkan dan siap dibawa saat diskusi.", {"size": 13, "color": MUTED})])
+teks(s, 0.6, 6.45, 12.1, 0.45, [("Daftar ini bisa bertambah sesuai masukan mitra. Semuanya kita bahas sambil berjalan dalam diskusi.", {"size": 13, "color": MUTED})])
 catatan(s, "Bila mitra bertanya soal biaya, sampaikan bahwa hitungan awal sudah ada dan akan dibahas setelah ide besarnya disepakati. Bawa proposal lengkap sebagai cadangan.")
 
 # ---------- 10. Langkah berikutnya ----------
 s = halaman("Langkah berikutnya", "Dari diskusi konsep sampai langkah awal berjalan")
 urut = [
-    ("Diskusi konsep", "[ISI TIM: waktu]"),
-    ("Berbagi data dengan perjanjian kerahasiaan", "[ISI TIM: waktu]"),
-    ("Menyepakati tema dan batas titik keputusan", "[ISI TIM: waktu]"),
-    ("Membahas biaya dan teknis", "[ISI TIM: waktu]"),
-    ("Langkah awal berjalan", "[ISI TIM: waktu]"),
+    ("Diskusi konsep", "Menyamakan arah dan ide besar"),
+    ("Berbagi data", "Dengan perjanjian kerahasiaan"),
+    ("Menyepakati tema dan batas", "Untuk setiap titik keputusan"),
+    ("Membahas biaya dan teknis", "Sambil berjalan dalam diskusi"),
+    ("Langkah awal berjalan", "Pada waktu yang disepakati bersama"),
 ]
 for i, (a, b) in enumerate(urut):
     x = 0.6 + i * 2.46
@@ -359,7 +358,7 @@ for i, (a, b) in enumerate(urut):
     tulis(tf, [(str(i + 1), {"size": 22, "bold": True, "color": WHITE if i < 4 else NAVY, "align": PP_ALIGN.CENTER})])
     teks(s, x + 0.1, 3.5, 2.25, 1.4, [(a, {"size": 14, "bold": True, "color": NAVY, "jarak": 6}), (b, {"size": 13})])
 kotak(s, 0.6, 5.35, 12.1, 1.25, BG, [("Setelah langkah awal, kita bertemu lagi di titik keputusan pertama untuk melihat angkanya bersama.", {"size": 15})], line=LINE, anchor=MSO_ANCHOR.MIDDLE)
-catatan(s, "Isi waktu sesuai kesepakatan di rapat. Usahakan langkah awal berjalan 4 sampai 6 minggu setelah diskusi konsep.")
+catatan(s, "Waktu setiap langkah disepakati sambil berdiskusi. Sebagai patokan, langkah awal bisa berjalan 4 sampai 6 minggu setelah diskusi konsep.")
 
 # ---------- 11. Kontak ----------
 s = prs.slides.add_slide(BLANK)
@@ -371,7 +370,6 @@ s.shapes.add_picture(str(HERE / "assets" / "logo_white.png"), Inches(0.8), Inche
 teks(s, 0.8, 2.3, 11.5, 1.0, [("Mari kita diskusikan bersama", {"size": 40, "bold": True, "color": WHITE})])
 teks(s, 0.8, 3.4, 11.5, 0.8, [("Kami menantikan masukan dan usulan untuk perjalanan ini.", {"size": 20, "color": NAVY_L})])
 teks(s, 0.8, 4.6, 11.5, 1.8, [
-    ("[ISI TIM: nama penanggung jawab, jabatan, nomor WhatsApp]", {"size": 16, "color": WHITE, "jarak": 8}),
     ("WhatsApp 0877-7413-4288  |  partnership@sanggabiz.com  |  www.sanggabiz.com", {"size": 16, "color": NAVY_L}),
 ])
 catatan(s, "Penutup. Ajak mitra menyampaikan masukan, lalu sepakati waktu langkah berikutnya.")
@@ -379,8 +377,8 @@ catatan(s, "Penutup. Ajak mitra menyampaikan masukan, lalu sepakati waktu langka
 # ---------- 12. Petunjuk untuk tim (slide tersembunyi) ----------
 s = halaman("Untuk tim: cara memakai templat ini", "Slide ini disembunyikan dan tidak tampil saat presentasi")
 petunjuk = [
-    "Cari semua tulisan berstabilo kuning [ISI TIM: ...] dan ganti dengan data mitra.",
-    "Isi bentuk langkah 1 sampai 3 sesuai program mitra. Contoh: kelas online, workshop tatap muka, coaching.",
+    "Deck ini sengaja umum dan bisa langsung dipakai. Bila perlu, sesuaikan contoh bentuk langkah dengan program mitra.",
+    "Hal yang belum ditulis, seperti nama mitra, waktu, dan biaya, dibahas sambil berjalan dalam diskusi.",
     "Jangan menulis angka biaya di deck ini. Biaya dibahas setelah ide besar disepakati, memakai proposal lengkap.",
     "Sebelum diskusi, siapkan hitungan awal (titik impas, skenario hasil tiap pihak) sebagai cadangan.",
     "Ikuti STANDAR-PROPOSAL-KERJA-SAMA-KELAS.md di repo sanggabiz-proposal. Contoh nyata: folder modernpreneur/, konsep v11 dan proposal v8.",

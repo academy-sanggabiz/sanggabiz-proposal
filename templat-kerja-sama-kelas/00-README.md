@@ -6,9 +6,10 @@ Deck PowerPoint umum untuk mengajak mitra (kreator, pakar, komunitas, lembaga) m
 
 | Berkas | Isi |
 |---|---|
-| `v1 Templat Konsep Kerja Sama Pembukaan Kelas - Sanggabiz.pptx` | Templat 12 slide, 16:9, bisa diedit langsung |
-| `v1 Templat Konsep Kerja Sama Pembukaan Kelas - Sanggabiz.pdf` | Pratinjau |
-| `_build/build_deck.py` | Skrip pembuat templat. Jalankan `python3 build_deck.py` |
+| `v2 Templat Konsep Kerja Sama Pembukaan Kelas - Sanggabiz.pptx` | Templat aktif, 12 slide, 16:9. Isinya umum tanpa tempat isian, bisa langsung dipakai |
+| `v2 Templat Konsep Kerja Sama Pembukaan Kelas - Sanggabiz.pdf` | Pratinjau v2 |
+| `v1 Templat ... .pptx` dan `.pdf` | Arsip versi 1, masih dengan isian `[ISI TIM: ...]` |
+| `_build/build_deck.py` | Skrip pembuat templat v2. Jalankan `python3 build_deck.py`. Arsip v1: `build_deck_v1.py` |
 
 ## Isi slide
 
@@ -27,8 +28,8 @@ Deck PowerPoint umum untuk mengajak mitra (kreator, pakar, komunitas, lembaga) m
 
 ## Cara memakai
 
-1. Salin berkas pptx ke folder proyek mitra, lalu beri nama sesuai mitra. Jangan menimpa templat ini.
-2. Ganti semua tulisan berstabilo kuning `[ISI TIM: ...]`.
+1. Deck v2 sengaja umum: tanpa nama mitra, tanggal, atau penanggung jawab. Deck bisa langsung dipakai untuk mitra mana pun.
+2. Hal yang spesifik, seperti nama mitra, bentuk kelas, waktu, dan biaya, dibahas sambil berjalan dalam diskusi. Bila tim ingin menyesuaikan deck untuk satu mitra, salin dulu ke folder proyek mitra itu. Jangan menimpa templat ini.
 3. Setiap slide punya catatan pembicara berisi poin yang perlu disampaikan.
 4. Deck ini tidak memuat angka biaya. Hitungan awal disiapkan terpisah sebagai proposal lengkap dan dibawa sebagai cadangan saat diskusi.
 5. Semua bentuk adalah objek PowerPoint asli, jadi teks, warna, dan urutan bisa diubah tanpa skrip. Skrip dipakai bila templat umumnya ingin diperbarui.
