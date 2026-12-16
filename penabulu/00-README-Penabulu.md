@@ -2,15 +2,22 @@
 
 Panggilan: Konsultan Penguatan Kapasitas dan Dukungan Teknis Komunikasi Program TFCCA. Batas kirim 18 Desember 2026, pukul 17.00 WIB. Ringkasan lengkap TOR dan temuan ada di `../pengetahuan/PENABULU-TFCCA.md`. Salinan TOR ada di `sumber/`.
 
+## Isi folder
+| Berkas | Isi |
+|---|---|
+| `proposal/v1 Proposal Konsultan Komunikasi TFCCA - Sanggabiz untuk Penabulu.docx` dan `.pdf` | Proposal teknis dan anggaran, gaya C, maju sebagai tim, 3 batch |
+| `aset/Lembar Story of Change (contoh).pdf` | Satu contoh alat kerja, A4 landscape |
+| `03-CATATAN-TIM.md` | Keputusan, daftar isian, hitungan anggaran, daftar cek klaim, pertanyaan ke Penabulu, draf email |
+| `preview/` | Gambar per halaman untuk pemeriksaan cepat |
+| `_build/` | Skrip pembuat proposal dan aset |
+
 ## Status
-Belum ada draf proposal. Menunggu keputusan tim (lihat daftar di bawah), lalu gaya silabus dipilih (`../FORMAT-STANDAR-PROPOSAL.md`, bagian "Gaya silabus yang sudah ada").
+v1 selesai 16 Desember 2026. Masih ada bagian `[ISI TIM: ...]`: nama dan CV tim, portofolio anggota, status PKP, kontak. Lihat `03-CATATAN-TIM.md` bagian 2.
 
-## Keputusan yang dibutuhkan
-1. Maju sebagai tim Sanggabiz atau individu.
-2. Gaya silabus: A (Excel gaya Plan), B (slide), atau C (bab di proposal Word).
-3. Pelatihan strategi komunikasi: 3 batch atau 2 batch (TOR tidak konsisten).
-4. Tarif harian konsultan dan status PKP untuk hitungan pajak.
-5. Portofolio dan CV yang dilampirkan.
-
-## Isi proposal yang diminta TOR
-CV, proposal berisi rincian materi dan metode pelatihan, anggaran dengan perhitungan pajak, portofolio pekerjaan serupa. Semua dikirim dalam satu email dengan subjek yang ditentukan TOR.
+## Cara membangun ulang
+```
+cd penabulu/_build
+NODE_PATH=$(npm root -g) node render_aset.js
+NODE_PATH=$(npm root -g) node build_proposal.js
+cd ../proposal && soffice --headless --convert-to pdf "v1 Proposal Konsultan Komunikasi TFCCA - Sanggabiz untuk Penabulu.docx"
+```

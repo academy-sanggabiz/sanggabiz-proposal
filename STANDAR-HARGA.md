@@ -225,6 +225,7 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 30 November 2026 | Pendukung acara Jakarta | Usher Rp 300.000 - 700.000 per hari, MC mulai Rp 1.500.000, fotografer 4 jam Rp 750.000 - 2.400.000 [P] | Halaman vendor | Lihat `modernpreneur/02-RISET-HARGA-JAKARTA.md` | Modernpreneur |
 | 30 November 2026 | Platform tiket dan iklan | Loket 3,5 persen termasuk PPN. CPM Meta Indonesia sekitar Rp 27.393, CPC sekitar Rp 1.709 [P] | Loket, Adsumo | Lihat berkas riset yang sama | Modernpreneur |
 | 2 Desember 2026 | Lisensi Zoom Workplace Pro, 100 peserta | USD 15,99 per bulan tagihan bulanan, USD 13,32 tagihan tahunan [P]. Dipakai Rp 300.000 per bulan | zoom.com halaman Indonesia | Kelas online 2 jam | Modernpreneur |
+| 16 Desember 2026 | Tarif harian konsultan komunikasi | Ketua tim 2.000.000, tenaga ahli 1.500.000, koordinator 600.000 per hari [E]. Pembanding: billing rate INKINDO 2025 tenaga ahli S1 5 tahun sekitar Rp 30.500.000 per bulan menurut blog, tabel asli belum dibaca [P] | Estimasi Sanggabiz, lihat `penabulu/03-CATATAN-TIM.md` bagian 3 | Pelatihan daring dan dukungan teknis untuk lembaga nirlaba | Penabulu TFCCA |
 
 ## 9. Sumber
 

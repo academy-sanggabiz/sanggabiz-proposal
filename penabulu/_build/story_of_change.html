@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Lembar Story of Change</title>
+<style>
+  @font-face { font-family: "Mont"; src: url("../../tanoto/fonts/Montserrat-Regular.ttf"); font-weight: 400; }
+  @font-face { font-family: "Mont"; src: url("../../tanoto/fonts/Montserrat-Medium.ttf"); font-weight: 500; }
+  @font-face { font-family: "Mont"; src: url("../../tanoto/fonts/Montserrat-SemiBold.ttf"); font-weight: 600; }
+  @font-face { font-family: "Mont"; src: url("../../tanoto/fonts/Montserrat-Bold.ttf"); font-weight: 700; }
+  @font-face { font-family: "Mont"; src: url("../../tanoto/fonts/Montserrat-ExtraBold.ttf"); font-weight: 800; }
+
+  :root {
+    --navy: #0B396D; --navy-2: #0F4A8A; --gold: #FFC00C; --gold-soft: #FFF6D6;
+    --sea: #0E7C86; --sea-soft: #E3F3F4;
+    --ink: #1D1D1F; --muted: #5C5F66; --light: #EEF3F9; --line: #D5DEEA;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #E9EDF2; font-family: "Mont", sans-serif; color: var(--ink); padding: 10mm; }
+
+  .sheet {
+    width: 297mm; height: 210mm; background: #fff; overflow: hidden; position: relative;
+    display: flex; flex-direction: column;
+    box-shadow: 0 0.6mm 2.4mm rgba(11,57,109,.18);
+  }
+
+  /* kepala */
+  .head { background: var(--navy); color: #fff; padding: 7mm 10mm 6mm; position: relative; display: flex; justify-content: space-between; align-items: flex-end; }
+  .head::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1.6mm; background: var(--gold); }
+  .eyebrow { font-size: 7pt; font-weight: 700; letter-spacing: .16em; color: var(--gold); text-transform: uppercase; }
+  .title { font-size: 22pt; font-weight: 800; line-height: 1.05; margin-top: 1.5mm; }
+  .sub { font-size: 9pt; font-weight: 500; color: #CFDCEC; margin-top: 1.8mm; }
+  .tag { font-size: 7pt; font-weight: 700; letter-spacing: .08em; color: var(--navy); background: var(--gold); border-radius: 10mm; padding: 1.2mm 3.4mm; white-space: nowrap; }
+  .head .right { text-align: right; }
+  .head .who { font-size: 8pt; color: #CFDCEC; margin-top: 2mm; }
+  .head .who b { color: #fff; }
+
+  /* lima langkah */
+  .flow { display: flex; gap: 0; padding: 7mm 10mm 0; flex: 1; }
+  .step { flex: 1; position: relative; padding-right: 4.2mm; }
+  .step:last-child { padding-right: 0; }
+  .step .box { height: 100%; border: .3mm solid var(--line); border-radius: 3mm; overflow: hidden; display: flex; flex-direction: column; background: #fff; }
+  .step .top { background: var(--light); min-height: 25mm; padding: 2.6mm 3.2mm 2.2mm; border-bottom: .3mm solid var(--line); }
+  .step .num { width: 6.4mm; height: 6.4mm; border-radius: 50%; background: var(--navy); color: #fff; font-weight: 800; font-size: 9pt; display: flex; align-items: center; justify-content: center; float: left; margin-right: 2mm; }
+  .step.hl .num { background: var(--sea); }
+  .step .name { font-weight: 800; font-size: 11pt; color: var(--navy); line-height: 1.15; padding-top: .6mm; }
+  .step .q { clear: both; font-size: 8pt; color: var(--muted); font-weight: 500; line-height: 1.35; padding-top: 1.6mm; }
+  .step .ans { padding: 4mm 3.6mm; font-size: 10pt; line-height: 1.5; flex: 1; }
+  .step .ans .hand { color: var(--navy-2); font-weight: 600; }
+  /* penghubung segitiga antarlangkah */
+  .step:not(:last-child)::after {
+    content: ""; position: absolute; right: .4mm; top: 9mm; width: 0; height: 0;
+    border-top: 2.6mm solid transparent; border-bottom: 2.6mm solid transparent; border-left: 3mm solid var(--gold);
+  }
+
+  /* bagian bawah */
+  .bottom { display: flex; gap: 5mm; padding: 6mm 10mm 6mm; }
+  .msg { flex: 1.55; display: flex; flex-direction: column; gap: 3mm; }
+  .key { background: var(--gold-soft); border-left: 1.6mm solid var(--gold); border-radius: 1.5mm; padding: 3mm 4mm; }
+  .label { font-size: 6.8pt; font-weight: 700; letter-spacing: .12em; color: var(--muted); text-transform: uppercase; }
+  .key .text { font-size: 13.5pt; font-weight: 800; color: var(--navy); margin-top: 1mm; line-height: 1.25; }
+  .pair { display: flex; gap: 3mm; }
+  .pair > div { flex: 1; border: .3mm solid var(--line); border-radius: 1.5mm; padding: 2.4mm 3.2mm; }
+  .pair .text { font-size: 9pt; margin-top: .8mm; line-height: 1.4; font-weight: 500; }
+  .check { flex: 1; background: var(--sea-soft); border-radius: 2mm; padding: 3mm 4mm; }
+  .check .label { color: var(--sea); }
+  .check ul { list-style: none; margin-top: 1.6mm; }
+  .check li { font-size: 9pt; line-height: 1.35; padding: .9mm 0 .9mm 5.6mm; position: relative; font-weight: 500; }
+  .check li::before { content: ""; position: absolute; left: 0; top: 1.2mm; width: 3.2mm; height: 3.2mm; border: .35mm solid var(--sea); border-radius: .6mm; background: #fff; }
+
+  .foot { padding: 3mm 10mm; display: flex; justify-content: space-between; align-items: center; border-top: .3mm solid var(--line); font-size: 7pt; color: var(--muted); }
+  .foot b { color: var(--navy); }
+</style>
+</head>
+<body>
+<div class="sheet" id="lembar">
+  <div class="head">
+    <div>
+      <div class="eyebrow">Alat kerja peserta &middot; Program TFCCA</div>
+      <div class="title">Lembar Story of Change</div>
+      <div class="sub">Satu halaman untuk satu cerita perubahan, dari kondisi awal sampai buktinya</div>
+    </div>
+    <div class="right">
+      <span class="tag">CONTOH ISIAN &middot; DATA REKAAN</span>
+      <div class="who">Organisasi: <b>Kelompok Pesisir Lestari</b> (rekaan)<br>Bentang laut: <b>Sunda Kecil</b></div>
+    </div>
+  </div>
+
+  <div class="flow">
+    <div class="step"><div class="box">
+      <div class="top"><div class="num">1</div><div class="name">Kondisi awal</div><div class="q">Seperti apa keadaan sebelum kegiatan dimulai? Siapa yang merasakannya?</div></div>
+      <div class="ans">Pantai di depan desa terus terkikis. Perahu nelayan sering rusak saat angin barat. Sebagian besar mangrove sudah ditebang untuk kayu bakar.</div>
+    </div></div>
+    <div class="step"><div class="box">
+      <div class="top"><div class="num">2</div><div class="name">Yang dilakukan</div><div class="q">Kegiatan apa yang dijalankan, oleh siapa, dengan dukungan apa?</div></div>
+      <div class="ans">Kelompok perempuan pesisir membuat persemaian dan menanam mangrove bersama nelayan dan pemerintah desa, dengan dukungan hibah TFCCA.</div>
+    </div></div>
+    <div class="step"><div class="box">
+      <div class="top"><div class="num">3</div><div class="name">Prosesnya</div><div class="q">Apa tantangannya dan apa yang dipelajari di jalan?</div></div>
+      <div class="ans">Bibit pertama banyak mati karena ditanam saat ombak besar. Kelompok lalu memindah jadwal tanam ke musim teduh dan membuat pagar bambu penahan ombak.</div>
+    </div></div>
+    <div class="step hl"><div class="box">
+      <div class="top"><div class="num">4</div><div class="name">Hasil dan perubahan</div><div class="q">Apa yang berbeda sekarang? Perubahan apa pada orang, alam, dan aturan?</div></div>
+      <div class="ans">Mangrove tumbuh di pantai yang dulu terkikis. Desa membuat aturan larangan menebang. Anggota kelompok mulai menjual sirup buah mangrove.</div>
+    </div></div>
+    <div class="step hl"><div class="box">
+      <div class="top"><div class="num">5</div><div class="name">Bukti pendukung</div><div class="q">Apa yang bisa ditunjukkan kepada pembaca agar ceritanya dipercaya?</div></div>
+      <div class="ans">Foto sebelum dan sesudah dari titik yang sama. Catatan jumlah bibit yang hidup. Kutipan ketua kelompok, dengan izin. Salinan peraturan desa.</div>
+    </div></div>
+  </div>
+
+  <div class="bottom">
+    <div class="msg">
+      <div class="key">
+        <div class="label">Pesan kunci, satu kalimat</div>
+        <div class="text">Mangrove yang dijaga warga melindungi rumah di pesisir dan menambah penghasilan keluarga.</div>
+      </div>
+      <div class="pair">
+        <div><div class="label">Untuk siapa</div><div class="text">Pemerintah kabupaten dan dinas kelautan, lalu warga desa tetangga</div></div>
+        <div><div class="label">Lewat apa</div><div class="text">Artikel di situs lembaga, foto berseri di media sosial, dan siaran pers ke media lokal</div></div>
+      </div>
+    </div>
+    <div class="check">
+      <div class="label">Cek sebelum terbit</div>
+      <ul>
+        <li>Orang di foto dan kutipan sudah memberi izin</li>
+        <li>Nama dan lokasi disamarkan bila berisiko bagi warga</li>
+        <li>Setiap angka punya sumber yang bisa ditunjukkan</li>
+        <li>Masyarakat ditampilkan sebagai pelaku, bukan sekadar penerima</li>
+        <li>Cerita sejalan dengan pesan kunci program</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="foot">
+    <div>Dipakai di: <b>pelatihan strategi komunikasi sesi 6</b>, <b>pelatihan produksi konten sesi 3</b>, dan <b>telaah mutu bersama Administrator</b></div>
+    <div><b>Sanggabiz</b> &middot; www.sanggabiz.com</div>
+  </div>
+</div>
+</body>
+</html>
