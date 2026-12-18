@@ -204,12 +204,12 @@ const silabusTable = (rows) => table([1550, 2000, 3138, 1500, 1450], ["Sesi", "Y
 
 // ================= ANGGARAN =================
 const TARIF = { ketua: 2000000, ahli: 1500000, koord: 600000 };
-const NAMA = { ketua: "Ketua tim, ahli strategi komunikasi", cerita: "Fasilitator cerita dan penulisan", visual: "Spesialis foto, video, dan visual", mutu: "Penelaah mutu dan penyunting", koord: "Koordinator pelatihan" };
+const NAMA = { ketua: "Ketua tim dan manajer program", cerita: "Ahli komunikasi dan narasi", visual: "Spesialis foto, video, dan visual", mutu: "Penelaah mutu dan penyunting", koord: "Koordinator pelatihan" };
 const tarifOf = (r) => (r === "ketua" ? TARIF.ketua : r === "koord" ? TARIF.koord : TARIF.ahli);
 const TAHAP = [
   ["1. Koordinasi awal dan rencana kerja", [["ketua", 2], ["koord", 1]]],
   ["2. Penyusunan materi pelatihan strategi komunikasi", [["ketua", 5], ["cerita", 3], ["visual", 1], ["koord", 2]]],
-  ["3. Pelaksanaan pelatihan strategi komunikasi, 3 batch", [["ketua", 9], ["cerita", 3], ["koord", 9]]],
+  ["3. Pelaksanaan pelatihan strategi komunikasi, 3 batch", [["ketua", 9], ["cerita", 9], ["koord", 9]]],
   ["4. Telaah draf strategi peserta dan laporan pelatihan", [["ketua", 5], ["cerita", 2], ["koord", 2]]],
   ["5. Penyusunan materi pelatihan produksi konten", [["ketua", 1], ["cerita", 3], ["visual", 4], ["koord", 1]]],
   ["6. Pelaksanaan pelatihan produksi konten, 2 batch", [["ketua", 2], ["cerita", 6], ["visual", 6], ["koord", 6]]],
@@ -240,7 +240,7 @@ const FEE = Math.round(D * 0.10), SUB = D + FEE, PPN = Math.round(SUB * 0.11), T
 strong.push(rowsAnggaran.length); rowsAnggaran.push(["Jumlah biaya langsung", "", "", "", rp(D)]);
 rowsAnggaran.push(["Fee 10 persen", "", "", "", rp(FEE)]);
 strong.push(rowsAnggaran.length); rowsAnggaran.push(["Jumlah sebelum pajak", "", "", "", rp(SUB)]);
-rowsAnggaran.push(["PPN 11 persen [ISI TIM: hapus baris ini bila Sanggabiz bukan PKP]", "", "", "", rp(PPN)]);
+rowsAnggaran.push(["PPN 11 persen", "", "", "", rp(PPN)]);
 strong.push(rowsAnggaran.length); rowsAnggaran.push(["Total", "", "", "", rp(TOTAL)]);
 console.log("biaya langsung", rp(D), "fee", rp(FEE), "ppn", rp(PPN), "total", rp(TOTAL));
 
@@ -349,7 +349,7 @@ const bab3 = [
   h1("3. Pelatihan Strategi Komunikasi Program"),
   p("Pelatihan ini membantu setiap lembaga menyusun strategi komunikasi yang terarah dan bisa dijalankan dengan sumber daya yang ada. Pelatihan berlangsung daring, tiga hari per batch, dengan 10 sesi."),
   table([2600, 7038], null, [
-    ["Peserta", "Pimpinan, manajer, koordinator, atau staf yang mengurus program, komunikasi, publikasi, dan dokumentasi. Sekitar 18 lembaga per batch bila 55 lembaga dibagi rata [ISI TIM: konfirmasi pembagian dengan Penabulu]"],
+    ["Peserta", "Pimpinan, manajer, koordinator, atau staf yang mengurus program, komunikasi, publikasi, dan dokumentasi. Sekitar 18 lembaga per batch bila 55 lembaga dibagi rata. Pembagian akhir disepakati dengan Penabulu saat koordinasi awal"],
     ["Batch", "Batch 1 Sunda Kecil, batch 2 Laut Banda, batch 3 Kepala Burung Papua"],
     ["Waktu", "Januari sampai Februari 2027, tanggal disepakati saat koordinasi awal"],
     ["Hasil akhir", "Draf strategi komunikasi per lembaga, ditelaah tertulis oleh tim kami"],
@@ -370,7 +370,7 @@ const bab4 = [
   p("Pelatihan ini melatih lembaga membuat produk komunikasi yang mendokumentasikan dan menyebarkan praktik baik kegiatan konservasi. Pelatihan berlangsung daring dalam dua batch menurut zona waktu, dengan 10 sesi per batch."),
   table([2600, 7038], null, [
     ["Peserta", "Staf lembaga yang memproduksi konten, sebaiknya orang yang sama dengan peserta pelatihan strategi atau rekan yang ditunjuk"],
-    ["Batch", "Batch WITA dan batch WIT [ISI TIM: pembagian lembaga per batch disepakati dengan Penabulu]"],
+    ["Batch", "Batch WITA dan batch WIT. Pembagian lembaga per batch disepakati dengan Penabulu saat koordinasi awal"],
     ["Waktu", "April sampai Mei 2027"],
     ["Hasil akhir", "Satu produk komunikasi siap terbit per lembaga, dengan catatan perbaikan tertulis"],
   ]),
@@ -393,7 +393,7 @@ const bab5 = [
   table([600, 2600, 6438], ["", "Langkah", "Yang dilakukan"], [
     ["1", "Rencana kerja", "Di awal triwulan, kami menyepakati dengan Penabulu dan Administrator prioritas pekerjaan, target keluaran, dan rencana pemakaian 10 hari kerja"],
     ["2", "Panduan dan daftar cek mutu", "Di triwulan pertama, kami menyusun atau menyempurnakan panduan dan daftar cek mutu bersama Administrator, berangkat dari standar yang sudah dimiliki program. Daftar cek ini sama dengan yang dipakai di pelatihan"],
-    ["3", "Telaah produk", "Produk dari penerima hibah masuk lewat mekanisme Administrator. Kami menelaah akurasi informasi, kekuatan narasi, bukti pendukung, kesesuaian pesan, etika, dan struktur penyajian. Usulan kami: produk standar dikembalikan dengan catatan paling lama tiga hari kerja [ISI TIM: sepakati dengan Administrator]"],
+    ["3", "Telaah produk", "Produk dari penerima hibah masuk lewat mekanisme Administrator. Kami menelaah akurasi informasi, kekuatan narasi, bukti pendukung, kesesuaian pesan, etika, dan struktur penyajian. Usulan kami: produk standar dikembalikan dengan catatan paling lama tiga hari kerja, lalu ditetapkan bersama Administrator di rencana kerja triwulan"],
     ["4", "Narasi dan materi program", "Bersama Administrator, kami membantu menyusun narasi, pesan kunci, dan materi komunikasi yang menampilkan capaian dan pembelajaran dari tiga bentang laut"],
     ["5", "Saran diseminasi", "Kami memberi masukan soal format, audiens, dan kanal untuk menyebarkan capaian program"],
     ["6", "Laporan dan timesheet", "Di akhir triwulan, kami menyerahkan matriks hasil telaah, laporan pekerjaan dengan temuan dan rekomendasi, serta timesheet yang dikonfirmasi"],
@@ -451,13 +451,13 @@ const bab7 = [
   h2("7.2 Tim konsultan"),
   p("Pekerjaan ini kami jalankan sebagai tim, dengan satu ketua tim sebagai penanggung jawab kontrak dan penghubung utama dengan Penabulu dan Administrator. Pembagian peran memastikan setiap bagian pekerjaan dipegang orang yang menguasainya."),
   table([2400, 1900, 3838, 1500], ["Peran", "Nama", "Tugas utama", "Hari kerja"], [
-    [NAMA.ketua, "[ISI TIM: nama]", "Penanggung jawab kontrak, memandu pelatihan strategi, mitra utama Administrator dalam narasi program dan quality control", `${HARI.ketua} hari`],
-    [NAMA.cerita, "[ISI TIM: nama]", "Memandu sesi narasi, Story of Change, penulisan, dan siaran pers, menelaah tulisan peserta", `${HARI.cerita} hari`],
-    [NAMA.visual, "[ISI TIM: nama]", "Memandu sesi foto, video, konten visual, dan konten digital, menelaah produk visual", `${HARI.visual} hari`],
-    [NAMA.mutu, "[ISI TIM: nama]", "Menelaah dan menyunting produk komunikasi penerima hibah, mengisi matriks telaah", `${HARI.mutu} hari`],
-    [NAMA.koord, "[ISI TIM: nama]", "Mengatur jadwal batch, ruang daring, rekaman, grup batch, pre-test dan post-test, serta laporan", `${HARI.koord} hari`],
+    [NAMA.ketua, "Muhammad Muchson Attoyib", "Penanggung jawab kontrak dan penghubung utama dengan Penabulu dan Administrator. Memimpin desain pelatihan, memandu sesi tujuan komunikasi serta monitoring dan evaluasi, mengelola pre-test, post-test, laporan, dan rencana kerja quality control", `${HARI.ketua} hari`],
+    [NAMA.cerita, "Praktisi komunikasi dari jaringan pakar Sanggabiz", "Memandu sesi audiens, pesan kunci, narasi, Story of Change, kanal, penulisan, dan hubungan media, menelaah draf strategi dan tulisan peserta", `${HARI.cerita} hari`],
+    [NAMA.visual, "Praktisi foto, video, dan desain dari jaringan pakar Sanggabiz", "Memandu sesi foto, video, konten visual, dan konten digital, menelaah produk visual", `${HARI.visual} hari`],
+    [NAMA.mutu, "Penyunting dari jaringan pakar Sanggabiz", "Menelaah dan menyunting produk komunikasi penerima hibah, mengisi matriks telaah", `${HARI.mutu} hari`],
+    [NAMA.koord, "Lu'lu' Al Adhliyani", "Mengatur jadwal batch, ruang daring, rekaman, grup batch, pre-test dan post-test, serta bahan laporan", `${HARI.koord} hari`],
   ], { size: 16 }),
-  note("CV setiap anggota tim dilampirkan terpisah. Ketua tim memenuhi syarat pengalaman minimal lima tahun di bidang komunikasi [ISI TIM: lama pengalaman ketua tim]. Pengalaman di isu konservasi dan pesisir dibawa oleh [ISI TIM: nama anggota dan pengalamannya]."),
+  note("Ahmad Nauval Firaki, Vice President Business Development Sanggabiz, menjadi penanggung jawab kerja sama di tingkat lembaga. Perannya tidak dibebankan ke anggaran. Praktisi komunikasi, visual, dan penyunting kami pilih dari jaringan lebih dari 500 pakar dan trainer Sanggabiz dengan syarat pengalaman minimal lima tahun di bidangnya. Nama dan CV mereka kami sampaikan kepada Penabulu sebelum kontrak ditandatangani. Profil anggota tim inti dilampirkan terpisah."),
   h2("7.3 Komitmen nilai"),
   p("Kami sejalan dengan nilai dan kode etik Yayasan Penabulu. Dalam penugasan ini kami berkomitmen:"),
   bullet("mencegah pelecehan seksual, eksploitasi, penyalahgunaan, dan pelanggaran keuangan, serta bersedia menjalani pemeriksaan latar belakang,"),
@@ -477,11 +477,11 @@ const bab8 = [
   spacer(),
   table([3000, 6638], null, [
     ["Nilai penawaran", `Rp ${rp(TOTAL)}, sudah termasuk fee 10 persen dan PPN 11 persen`],
-    ["Pajak penghasilan", "Harga sudah memperhitungkan PPh Pasal 23 sebesar 2 persen yang dipotong Penabulu saat pembayaran [ISI TIM: konfirmasi dengan bagian keuangan]"],
+    ["Pajak penghasilan", "Harga sudah memperhitungkan PPh Pasal 23 sebesar 2 persen yang dipotong Penabulu saat pembayaran"],
     ["Hari kerja", `Pelatihan dan persiapannya ${TAHAP.slice(0, 7).reduce((a, [, isi]) => a + isi.reduce((b, [, h]) => b + h, 0), 0)} hari orang. Dukungan teknis dan quality control 20 hari kerja, dihitung terpisah sesuai TOR`],
     ["Sudah termasuk", "Materi dan bahan ajar, lembar kerja dan templat, pre-test dan post-test, rekaman sesi, telaah tertulis, laporan pelatihan, laporan triwulanan, dan timesheet"],
     ["Disediakan Penabulu", "Undangan resmi dan daftar kontak peserta, dokumen dan standar komunikasi program dari Administrator, bantuan kuota internet bagi peserta bila tersedia"],
-    ["Usulan termin pembayaran", "30 persen setelah rencana kerja disetujui, 40 persen setelah laporan pelatihan strategi komunikasi, 30 persen setelah laporan akhir [ISI TIM: sesuaikan dengan ketentuan Penabulu]"],
+    ["Usulan termin pembayaran", "30 persen setelah rencana kerja disetujui, 40 persen setelah laporan pelatihan strategi komunikasi, 30 persen setelah laporan akhir. Dapat disesuaikan dengan ketentuan Penabulu"],
     ["Bila dua batch", "Bila pelatihan strategi komunikasi cukup dua batch, biaya pelaksanaan satu batch dikurangi dari tahap 3"],
   ]),
 ];
@@ -496,11 +496,12 @@ const bab9 = [
     ["Pelatihan pemasaran digital, OJK Yogyakarta", "Simulasi strategi komunikasi digital dan daftar cek konten yang patuh aturan, mirip dengan telaah mutu produk komunikasi"],
     ["Pelatihan komunikasi media sosial, Indosat Ooredoo Hutchison, Juli 2024", "Merancang tanggapan dan konten yang menarik di media sosial, 30 peserta"],
     ["Pelatihan akuntansi untuk yayasan, 2023", "Pengalaman melatih organisasi nirlaba"],
-    ["Portofolio komunikasi anggota tim", "[ISI TIM: karya komunikasi, liputan, atau pendampingan organisasi masyarakat sipil dan konservasi, dengan tautan]"],
+    ["Pengalaman ketua tim", "Muhammad Muchson Attoyib mengelola proyek pendidikan bersama Tanoto Foundation, Kampus Merdeka, Prakerja, UN Women, UNHCR, dan Bappenas (Alterra Academy, 2022 sampai 2024), memimpin AI Talent Factory Komdigi untuk 150 peserta (2025 sampai 2026), dan menelaah mutu konten kurikulum di Digital Skola"],
+    ["Pengalaman koordinator pelatihan", "Lu'lu' Al Adhliyani mengoordinasikan acara 3.000 lebih peserta di PIAT UGM, memfasilitasi 251 mahasiswa dari 61 universitas di program MBKM, dan mengelola program pelatihan bersama Skill Academy dan Dompet Dhuafa"],
   ]),
   note("Sumber: Company Profile dan Training Portfolio Sanggabiz 2026. Portofolio lengkap dan CV dilampirkan terpisah."),
   h2("Kontak"),
-  p("[ISI TIM: nama ketua tim, jabatan, nomor WhatsApp, surel]"),
+  p("Muhammad Muchson Attoyib, Ketua Tim Konsultan Sanggabiz"),
   p("partnership@sanggabiz.com  |  WhatsApp 0877-7413-4288  |  www.sanggabiz.com", { run: { color: MUTED } }),
 ];
 
@@ -539,5 +540,5 @@ const doc = new Document({
 
 const outDir = path.join(__dirname, "..", "proposal");
 fs.mkdirSync(outDir, { recursive: true });
-const out = path.join(outDir, "v1 Proposal Konsultan Komunikasi TFCCA - Sanggabiz untuk Penabulu.docx");
+const out = path.join(outDir, "v2 Proposal Konsultan Komunikasi TFCCA - Sanggabiz untuk Penabulu.docx");
 Packer.toBuffer(doc).then((buf) => { fs.writeFileSync(out, buf); console.log("ditulis:", out); });

@@ -1,5 +1,13 @@
 # Catatan tim: proposal konsultan komunikasi TFCCA untuk Penabulu
 
+## Perubahan v2, 18 Desember 2026
+Atas permintaan pengguna, v2 dibuat siap kirim tanpa bagian `[ISI TIM: ...]`. Skrip v1 disimpan sebagai `_build/build_proposal_v1.js`, berkas v1 tetap di `proposal/`.
+1. Tim memakai orang yang datanya ada di repo: Muhammad Muchson Attoyib sebagai ketua tim dan manajer program, Lu'lu' Al Adhliyani sebagai koordinator pelatihan (data dari `tanoto/assets/8-cv-project-manager/` dan `10-cv-koordinator-lapangan-lulu/`), Ahmad Nauval Firaki (VP Business Development) sebagai penanggung jawab kerja sama, tidak dibebankan ke anggaran.
+2. Ahli komunikasi dan narasi, praktisi visual, dan penyunting ditulis sebagai praktisi dari jaringan pakar Sanggabiz, nama dan CV disampaikan sebelum kontrak. Belum ada orang di repo dengan pengalaman komunikasi lima tahun yang bisa dibuktikan. Ini titik lemah terhadap syarat TOR nomor 2.
+3. Karena ketua tim bukan ahli komunikasi, ahli komunikasi ikut memandu seluruh tiga hari pelatihan strategi (tahap 3 naik dari 3 menjadi 9 hari). Total menjadi Rp 201.220.800.
+4. PPN 11 persen dipertahankan tanpa catatan. Status PKP tetap perlu dicek sebelum kontrak.
+5. Lampiran baru: `proposal/Profil Tim dan Portofolio - Sanggabiz.pdf` (skrip `_build/profil_tim.html` dan `_build/render_profil.js`). Company profile asli 50 MB, terlalu besar untuk email.
+
 Dokumen kerja internal, tidak dikirim ke Penabulu. Dibuat 16 Desember 2026. Proposal: `proposal/v1 Proposal Konsultan Komunikasi TFCCA - Sanggabiz untuk Penabulu.docx` dan PDF-nya. Skrip: `_build/build_proposal.js`. Contoh aset: `aset/Lembar Story of Change (contoh).pdf`, dibuat dengan `_build/render_aset.js`.
 
 ## 1. Keputusan yang dipakai di v1

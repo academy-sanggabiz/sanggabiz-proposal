@@ -5,7 +5,8 @@ Panggilan: Konsultan Penguatan Kapasitas dan Dukungan Teknis Komunikasi Program 
 ## Isi folder
 | Berkas | Isi |
 |---|---|
-| `proposal/v1 Proposal Konsultan Komunikasi TFCCA - Sanggabiz untuk Penabulu.docx` dan `.pdf` | Proposal teknis dan anggaran, gaya C, maju sebagai tim, 3 batch |
+| `proposal/v2 Proposal ... .docx` dan `.pdf` | Versi siap kirim, 18 Desember 2026, tanpa bagian isian. v1 disimpan sebagai arsip |
+| `proposal/Profil Tim dan Portofolio - Sanggabiz.pdf` | Lampiran CV tim inti dan portofolio |
 | `aset/Lembar Story of Change (contoh).pdf` | Satu contoh alat kerja, A4 landscape |
 | `03-CATATAN-TIM.md` | Keputusan, daftar isian, hitungan anggaran, daftar cek klaim, pertanyaan ke Penabulu, draf email |
 | `preview/` | Gambar per halaman untuk pemeriksaan cepat |
