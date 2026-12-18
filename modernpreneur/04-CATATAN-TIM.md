@@ -309,3 +309,26 @@ Yang berubah dari konsep v10:
 
 Catatan untuk proposal v8: v8 masih menulis data audiens dan iklan milik Modernpreneur. Bila v8 dipakai lagi, sesuaikan dengan prinsip data milik bersama.
 
+
+## 17. Rencana teknis kelas online Januari dan Ramadan (18 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> Setelah proposal yang ditawarkan ke Modernpreneur kami sepakat untuk merancang kelas online lalu baru akan ke kelas offline. Kelas online ini akan menjadi jembatan masuk kelas offline.
+>
+> Ide untuk kelas online yang akan dieksekusi dari Modernpreneur sebagai berikut.
+>
+> Berperanlah sebagai Project Manager menyusun proposal secara teknis pelaksanaanya ide ini. Bantu saya memilih 2 topik yang okey yang bisa kita jalankan di Januari dan dijalankan saat puasa. Hal ini sejalan dengan program B2C ingin mengadakan kelas IDE CUAN TAMBAHAN DI RAMADAN.
+>
+> Atau better dijalankan satu program aja lalu ke offline? atau 2 program online baru ke offline?
+
+Sumber yang dilampirkan: PDF "Modernpreneur by Mas Putra", dua halaman. Halaman 1 berisi tiga pilihan webinar 90 menit: 01 Expertise to Profitable Authority, 02 Diamond Offer, 03 Belief Content System. Halaman 2 berisi modul M.O.D.E.R.N (Map, Offer, Domain, Ecosystem, Release, Nurture). Disimpan di `sumber/Tiga Pilihan Webinar Modernpreneur by Mas Putra.pdf`.
+
+Hasil: `05-RENCANA-TEKNIS-KELAS-ONLINE.md`. Rekomendasi Claude (perlu persetujuan tim):
+1. Dua kelas online, kelas kedua dibuka hanya bila kelas pertama lolos titik keputusan 29 Januari 2027. Ini berbeda dari v7 (satu kelas). Alasannya: Ramadan dan libur Lebaran berada di antara kelas Januari dan workshop April, dan ada program B2C Ramadan Sanggabiz.
+2. Selasa 26 Januari 2027: topik 01. Sabtu 20 Februari 2027 (pekan kedua Ramadan): topik 02 sebagai sesi "Ide Cuan Tambahan di Ramadan". Topik 03 untuk workshop offline Sabtu 17 April 2027.
+3. Usulan batas keputusan bersifat internal dan perlu dikalibrasi dengan riwayat webinar Mas Putra.
+
+Tanggal kelas 1 bergeser dari Selasa 19 Januari (v7 dan v8) ke Selasa 26 Januari, supaya persiapan setelah kesepakatan akhir Desember punya tiga minggu promosi dan kelas jatuh setelah tanggal gajian.
+
+Yang perlu dicek: kapasitas akun Zoom (Pro 100 peserta), tanggal Ramadan dan Idul Fitri setelah sidang isbat, kalender Ramadan Mas Putra, bentuk program B2C Ramadan.
