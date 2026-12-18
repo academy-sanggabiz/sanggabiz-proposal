@@ -1,0 +1,23 @@
+# Artefak PIED 2026: desain, cetak, dan distribusi kolase berpigura
+
+> Aturan: `../ATURAN-PENULISAN.md`, `../ATURAN-PROPOSAL.md`, `../FORMAT-STANDAR-PROPOSAL.md`, `../STANDAR-HARGA.md`, `../ARAHAN-PRIYO.md`. Cek dengan `python3 ../tools/cek-gaya.py pied-pertamina`.
+
+Dibuat 18 Desember 2026. Klien: Pertamina Foundation. Lanjutan dari dua kegiatan Pertamina Inclusive Educators Development (PIED) yang diselenggarakan Sanggabiz: Kota Balikpapan, 13 November 2026, dan Kabupaten Tuban, 26 November 2026.
+
+Pekerjaan: satu kolase foto kegiatan 60 x 40 cm dalam pigura list aluminium silver berkaca dengan gantungan, untuk setiap sekolah yang anak didiknya menerima Beasiswa Sobat Istimewa. 18 sekolah di Balikpapan (nama menyusul) dan 21 sekolah di Tuban.
+
+Status: **draf v1, belum dikirim.** Isian tim ada di `02-CATATAN-TIM.md` bagian 3. Harga cetak dan pigura belum punya penawaran vendor.
+
+Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Balikpapan). Jangan mencampur aset dan angka.
+
+## Isi folder
+| Berkas | Fungsi |
+|---|---|
+| `01-RISET-HARGA.md` | Harga cetak, pigura, kemasan, dan sewa mobil di Balikpapan dan Tuban, dengan sumber dan pertanyaan untuk vendor |
+| `02-CATATAN-TIM.md` | **Mulai dari sini.** Permintaan asli, keputusan, isian tim, hitungan anggaran, daftar cek klaim |
+| `proposal/` | Proposal docx A4 portrait. Pakai berkas berawalan versi terbaru |
+| `_build/build_kolase.py` | Membuat contoh desain kolase per kota dan gambar tiruannya di dalam pigura |
+| `_build/build_alur.py` | Gambar alur empat tahap |
+| `_build/build_proposal.js` | Membuat proposal docx |
+| `_build/assets/` | Logo Sanggabiz dan foto kegiatan yang diambil dari laporan PDF (resolusi rendah) |
+| `_build/out/` | Hasil gambar: `kolase-*.jpg`, `pigura-*.jpg`, `alur-kerja.png` |

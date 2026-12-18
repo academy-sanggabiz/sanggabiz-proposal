@@ -1,0 +1,86 @@
+# Catatan tim: proposal artefak PIED 2026
+
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal: `proposal/v1 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`.
+
+## 1. Permintaan (kutipan, tidak diubah)
+
+> Buatkan aku proposal untuk kebutuhan desain, cetak, dan distribusi artefak Pertamina Inclusive Educators Development. Sebelumnya Academy sudah menyelesaikan 2 event PIED di Balikpapan dan Tuban. Dokumentasi masing-masing event akan dibuat dalam bentuk desain kolase, dicetak, dan dipigura, lalu didistribusikan kepada sekolah-sekolah yang anak didiknya mendapatkan kesempatan beasiswa dari pertamina foundation. kami mau buat proposal untuk yang paling baru ini, masih lanjutan, dan aku butuh ada komponen untuk biaya desain, cetak, distribusi, dan fee management. sekalian kamu carikan harga untuk biaya cetak dan pasang pigura di Balikpapan dan Tuban. rinciannya adalah pigura ukuran 60x40 cm, dengan list silver dan kaca, di belakangnya nanti ada gantungannya. kemudian untuk jumlah sekolahnya yang balikpapan 18 sekolah, yang tuban 21 sekolah sesuai dengan yang ada di laporan, yang balikpapan nama nama sekolahnya nyusul.
+
+Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 November 2026, 18 halaman) dan Kabupaten Tuban (26 November 2026, 15 halaman), keduanya ditandatangani Lu'lu' Al Adhliyani dan Muhammad Muchson. Berkas PDF tidak disimpan di repo karena memuat nomor WhatsApp dan email guru.
+
+## 2. Keputusan yang diambil Claude (koreksi bila keliru)
+
+1. **Satu desain per kota, nama sekolah dicetak di tiap kolase.** Ini alasan daftar sekolah Balikpapan diperlukan sebelum cetak. Bila Pertamina Foundation tidak menginginkan nama sekolah, hapus baris 2 anggaran (39 berkas x Rp 25.000).
+2. **"Pasang pigura" dibaca sebagai memasang cetakan ke dalam pigura**, sudah termasuk di harga pigura. Pemasangan di dinding sekolah ditawarkan sebagai bantuan petugas bila sekolah siap, dengan paku beton dan kait Rp 10.000 per set.
+3. **Cetak dan pigura di kota masing-masing**, bukan di Yogyakarta, supaya pigura berkaca tidak dikirim antarpulau.
+4. **Distribusi diantar langsung dengan mobil sewaan dan petugas lokal**, bukan jasa kurir. Pigura 60 x 40 berkaca rawan pecah di kurir, dan Pertamina Foundation butuh foto serah terima.
+5. **Susunan anggaran mengikuti tagihan PIED sebelumnya**: subtotal, Fee Manajemen (10%), total, tanpa baris PPN. Status pajak masih `[ISI TIM]`.
+6. **Jumlah sekolah Balikpapan 18 sesuai arahan**, walaupun laporan Balikpapan mencatat 25 sekolah terdata dan 46 penerima beasiswa. Daftar 18 sekolah menyusul dari Pertamina Foundation. Tuban 21 sekolah sesuai Lampiran A laporan Tuban.
+7. **Contoh aset hanya satu jenis**: kolase dalam pigura. Contoh Tuban ditampilkan besar karena nama sekolahnya sudah pasti. Contoh Balikpapan ditampilkan kecil dengan tulisan "Nama Sekolah Penerima".
+8. **Angka di kolase** diambil dari laporan: Balikpapan 54 guru luring dari 24 sekolah dan 24 guru Tuban daring. Tuban 29 guru luring, 21 sekolah sasaran, 22 guru Balikpapan daring.
+
+## 3. Isian tim sebelum kirim
+
+| No | Isian | Tempat di proposal |
+|---|---|---|
+| 1 | Daftar 18 sekolah Balikpapan dari Pertamina Foundation | Bagian 4.1 |
+| 2 | Tanggal mulai dan tanggal distribusi, menyesuaikan kalender sekolah setelah libur semester | Bagian 5 |
+| 3 | Penawaran tertulis tiga vendor per kota untuk cetak dan pigura, lalu kunci harga | Bagian 6, catatan di bawah tabel |
+| 4 | Status PKP Sanggabiz: tulis "sudah termasuk pajak" atau tambah baris PPN | Bagian 6 |
+| 5 | Tanggal surat | Bagian 8 |
+| 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
+| 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
+
+## 4. Hitungan internal anggaran
+
+| Kelompok | Jumlah (Rp) |
+|---|---|
+| A. Desain kolase: 2 x 1.500.000 + 39 x 25.000 + 2 x 90.000 | 4.155.000 |
+| B. Cetak dan pigura Balikpapan: 18 x (90.000 + 225.000 + 25.000 + 10.000) | 6.300.000 |
+| C. Cetak dan pigura Tuban: 21 x (80.000 + 200.000 + 25.000 + 10.000) | 6.615.000 |
+| D. Distribusi Balikpapan: 18 x 50.000 + 2 x 750.000 + 2 x 200.000 + 2 x 300.000 | 3.400.000 |
+| E. Distribusi Tuban: 21 x 50.000 + 3 x 600.000 + 3 x 250.000 + 3 x 300.000 | 4.500.000 |
+| F. Manajer proyek 0,5 x 8.000.000 dan laporan 1.000.000 | 5.000.000 |
+| **Subtotal (biaya langsung D)** | **29.970.000** |
+| Fee Manajemen 10 persen | 2.997.000 |
+| **Total** | **32.967.000** |
+| Bila PPN 11 persen dikenakan | 36.593.370 |
+
+Rata-rata per sekolah Rp 32.967.000 / 39 = Rp 845.000 (dibulatkan). Dihitung ulang oleh skrip `_build/build_proposal.js`, cocok dengan tabel di atas.
+
+Dasar tiap angka:
+| Baris | Dasar | Tingkat |
+|---|---|---|
+| Desain kolase Rp 1.500.000 per desain | Termasuk memilih foto dari dua folder dokumentasi dan dua kali revisi. Belum ada acuan di `STANDAR-HARGA.md` | [E] |
+| Nama sekolah dan berkas cetak Rp 25.000 per berkas | Mengganti nama, memeriksa ejaan, ekspor 7087 x 4724 px | [E] |
+| Cetak, pigura, kemasan, paku | Lihat `01-RISET-HARGA.md` | [E] dengan pembanding [P] |
+| Koordinasi Rp 50.000 per sekolah | Telepon dan WhatsApp, surat pengantar, lembar tanda terima. Lebih ringan dari kunjungan advokasi sekolah Rp 250.000 sampai 450.000 di `STANDAR-HARGA.md` bagian 4D karena hanya mengatur jadwal | [E] |
+| Sewa mobil dengan sopir | Lihat `01-RISET-HARGA.md` | [P] dan [E] |
+| Petugas serah terima Rp 300.000 per hari | Batas bawah fasilitator di `STANDAR-HARGA.md` bagian 4A | [E] |
+| Manajer proyek 0,5 orang-bulan x Rp 8.000.000 | Standar `STANDAR-HARGA.md` bagian 4A, empat minggu paruh waktu | [E] |
+| Laporan distribusi Rp 1.000.000 | Di bawah rentang monev dan laporan Rp 2.500.000 sampai 4.500.000 karena tidak ada pre-test dan analisis. Pembanding laporan BPR NBP 27 Rp 600.000 | [E] |
+
+Penyangga biaya kecil: tidak ada pembulatan khusus. Total penyangga 0 persen dari D, jadi masih ada ruang sampai sekitar 5 persen bila penawaran vendor lebih tinggi.
+
+Jumlah hari antar: Balikpapan 18 sekolah dalam kota, sekitar 9 sekolah per hari, 2 hari. Tuban 21 sekolah, sebagian besar di Kecamatan Jenu dan sekitarnya tetapi beberapa di kecamatan lain, sekitar 7 sekolah per hari, 3 hari. Cek alamat setiap sekolah dan rapatkan rute sebelum mengunci jumlah hari.
+
+## 5. Daftar cek klaim
+
+| Klaim di proposal | Sumber |
+|---|---|
+| PIED Balikpapan 13 November 2026 di Atwork Coworking Space, 54 guru dari 24 sekolah luring, 24 guru Tuban daring | Laporan Balikpapan hlm 1 dan 5 |
+| PIED Tuban 26 November 2026 di Ruang Rapat lantai 2 Dinas Pendidikan Kabupaten Tuban, 29 guru dari 20 sekolah luring, 22 guru Balikpapan daring | Laporan Tuban hlm 1, 2, dan 6 |
+| 21 sekolah Tuban dan namanya | Laporan Tuban Lampiran A, hlm 11 sampai 12 |
+| Beasiswa Sobat Istimewa | Laporan Balikpapan dan Tuban bagian 1.1 |
+| Susunan tagihan: subtotal, Fee Manajemen (10%), total | Laporan Balikpapan hlm 9 dan Tuban hlm 9 sampai 10 |
+| Lebar list sekitar 2 cm, kaca 2 mm | Spesifikasi umum pigura aluminium. Pastikan dengan contoh vendor |
+
+## 6. Cara membuat ulang
+
+```bash
+python3 -I pied-pertamina/_build/build_kolase.py
+python3 -I pied-pertamina/_build/build_alur.py
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js
+```
+
+Untuk berkas cetak sebenarnya, ganti foto di `_build/assets/foto-*` dengan foto asli resolusi penuh, lalu ubah ukuran kanvas di `build_kolase.py` menjadi 7087 x 4724 px (60 x 40 cm pada 300 dpi). Semua ukuran huruf dan jarak perlu dikali 2,36.

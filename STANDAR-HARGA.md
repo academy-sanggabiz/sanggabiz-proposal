@@ -225,6 +225,10 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 30 November 2026 | Pendukung acara Jakarta | Usher Rp 300.000 - 700.000 per hari, MC mulai Rp 1.500.000, fotografer 4 jam Rp 750.000 - 2.400.000 [P] | Halaman vendor | Lihat `modernpreneur/02-RISET-HARGA-JAKARTA.md` | Modernpreneur |
 | 30 November 2026 | Platform tiket dan iklan | Loket 3,5 persen termasuk PPN. CPM Meta Indonesia sekitar Rp 27.393, CPC sekitar Rp 1.709 [P] | Loket, Adsumo | Lihat berkas riset yang sama | Modernpreneur |
 | 2 Desember 2026 | Lisensi Zoom Workplace Pro, 100 peserta | USD 15,99 per bulan tagihan bulanan, USD 13,32 tagihan tahunan [P]. Dipakai Rp 300.000 per bulan | zoom.com halaman Indonesia | Kelas online 2 jam | Modernpreneur |
+| 18 Desember 2026 | Cetak foto 60 x 40 cm, doff kualitas lab | Pembanding Rp 42.500 - 82.000 [P]. Dipakai Balikpapan Rp 90.000, Tuban Rp 80.000 [E] | Listing marketplace (Malang, Makassar, Bogor) | Belum ada penawaran lokal. Lihat `pied-pertamina/01-RISET-HARGA.md` | Artefak PIED |
+| 18 Desember 2026 | Pigura list aluminium silver 60 x 40 cm, kaca, papan belakang, gantungan | Pembanding bingkai 40 x 60 berkaca Rp 64.300 - 196.900, paket cetak dan frame di Tuban Rp 161.530 [P]. Dipakai Balikpapan Rp 225.000, Tuban Rp 200.000 [E] | Informa (Ruparupa, Tokopedia), BigGo, MSPRINTING Tuban | Termasuk memasang cetakan. Tunggu tiga penawaran per kota | Artefak PIED |
+| 18 Desember 2026 | Sewa mobil dengan sopir | Balikpapan Rp 650.000 - 750.000 per hari belum BBM [P]. Dipakai Balikpapan Rp 750.000, Tuban Rp 600.000 [E] | Astra Otoshop, GridOto | Distribusi pigura ke sekolah | Artefak PIED |
+| 18 Desember 2026 | Desain kolase dokumentasi per kota | Rp 1.500.000 per desain, dua kali revisi [E] | Belum ada acuan | Kolase 60 x 40 cm, tujuh foto | Artefak PIED |
 
 ## 9. Sumber
 
