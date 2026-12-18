@@ -13,7 +13,7 @@ Panggilan: Konsultan Penguatan Kapasitas dan Dukungan Teknis Komunikasi Program 
 | `_build/` | Skrip pembuat proposal dan aset |
 
 ## Status
-v1 selesai 16 Desember 2026. Masih ada bagian `[ISI TIM: ...]`: nama dan CV tim, portofolio anggota, status PKP, kontak. Lihat `03-CATATAN-TIM.md` bagian 2.
+v2 dikirim ke Penabulu oleh tim pada 18 Desember 2026, sebelum batas pukul 17.00 WIB. Total penawaran Rp 201.220.800 termasuk fee dan PPN.
 
 ## Cara membangun ulang
 ```
