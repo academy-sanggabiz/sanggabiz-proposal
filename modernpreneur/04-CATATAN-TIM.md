@@ -332,3 +332,37 @@ Hasil: `05-RENCANA-TEKNIS-KELAS-ONLINE.md`. Rekomendasi Claude (perlu persetujua
 Tanggal kelas 1 bergeser dari Selasa 19 Januari (v7 dan v8) ke Selasa 26 Januari, supaya persiapan setelah kesepakatan akhir Desember punya tiga minggu promosi dan kelas jatuh setelah tanggal gajian.
 
 Yang perlu dicek: kapasitas akun Zoom (Pro 100 peserta), tanggal Ramadan dan Idul Fitri setelah sidang isbat, kalender Ramadan Mas Putra, bentuk program B2C Ramadan.
+
+## 18. Konsep produk kelas offline (18 Desember 2026)
+
+Masukan tim (kutipan, tidak diubah):
+
+> Nah untuk kelas offline sebenernya konsep utama produknya:
+>
+> * Kelas yang mengajarkan cara mengemas keahlian profesional menjadi jasa layanan digital (monetisasi online atau mengubah expertise menjadi income).
+> * Fokus pada alur kerja dan proses bisnis yang dijalankan secara digital.
+>
+> Target Peserta
+>
+> * Karyawan level menengah (mid-level) yang ingin berkarier atau menambah penghasilan sebagai coach maupun trainer.
+> * Syarat utama: Peserta wajib sudah memiliki keahlian/pengalaman (expertise) di bidangnya masing-masing.
+>
+> Secara garis besar, peserta akan dipandu untuk bisa menyusun infrastruktur bisnis digital mereka sendiri melalui tahapan berikut:
+>
+> 1. Validasi Produk & Pasar: Menentukan jasa apa yang mau dijual dan siapa target pasarnya.
+> 2. Digital Positioning: Memahami cara memosisikan diri dan keahlian secara tepat di ranah digital.
+> 3. Infrastruktur Bisnis: Membangun sarana bisnis digital (contohnya: membuat landing page).
+> 4. Kesiapan Konten: Menyiapkan materi konten yang siap diunggah (upload).
+> 5. Akuisisi Prospek: Strategi mencari calon klien (leads) yang berkualitas agar arus pendapatan bisa stabil.
+
+Yang berubah di `05-RENCANA-TEKNIS-KELAS-ONLINE.md`:
+1. Bagian 2 baru: lima tahap dicocokkan dengan modul M.O.D.E.R.N dan topik webinar. Kelas online menyiapkan bahan tahap 1 (peta keahlian dan draf penawaran), kelas offline membangun tahap 1 sampai 5.
+2. Pilihan topik online tetap 01 di Januari dan 02 di Ramadan. Topik 03 tidak lagi disebut isi workshop saja, tetapi tahap 4 dan 5 yang dimulai di workshop dan diselesaikan di coaching.
+3. Usulan bentuk offline: workshop sehari untuk tahap 1 sampai 3 dan awal tahap 4, lalu tiga sesi coaching untuk tahap 4 dan 5. Perlu keputusan tim.
+4. Bagian 5 baru: kelas online sebagai penyaring peserta. Syarat peserta di halaman pendaftaran, tiga pertanyaan penyaring, patokan pembeli yang memenuhi syarat. Batas pengalaman tiga tahun adalah usulan Claude.
+5. Bagian 13 baru: persiapan teknis kelas offline (laptop, internet, colokan, alat landing page, pendamping 1 untuk 8 - 10 peserta, tugas sebelum workshop, alat kerja yang dibawa pulang).
+
+Tafsiran Claude yang perlu dicek:
+1. Sasaran "menjadi coach atau trainer" membuat kelas coach dan trainer 2 - 3 hari (tabel 1b `03-RISET-PASAR-OFFLINE.md`) menjadi pembanding harga yang setara. Ini mengubah catatan v4 (bagian 9 butir 2), yang menilai kelas untuk menjadi coach bukan pembanding. Catatan v4 tetap benar untuk program coaching Mas Putra, tetapi untuk kelas offline baru ini pembandingnya berubah. Harga kelas offline di v8 perlu dihitung ulang saat proposal lengkap disusun.
+2. Pembeda dari kelas coach dan trainer lain: mereka mengajarkan cara melatih dan memberi sertifikat, kelas ini mengajarkan cara mengemas, menjual, dan menjalankan jasanya secara digital.
+3. Proposal v8 dan konsep v11 masih menulis isi workshop sebagai menguji penawaran jasa. Bila dipakai lagi, sesuaikan dengan lima tahap ini.

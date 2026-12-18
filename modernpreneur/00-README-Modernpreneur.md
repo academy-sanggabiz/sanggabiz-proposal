@@ -10,7 +10,7 @@ Proposal kerja sama Sanggabiz dengan Modernpreneur (Mas Putra, founder) untuk me
 | `02-RISET-HARGA-JAKARTA.md` | Harga tempat, SBM, platform tiket, iklan Meta, UMP DKI, pendukung acara di Jakarta |
 | `03-RISET-PASAR-OFFLINE.md` | Harga tiket acara pembanding, pola pemain lain dari online ke offline, patokan konversi, fakta pasar Jakarta |
 | `04-CATATAN-TIM.md` | Keputusan yang perlu dikonfirmasi, isian, cek klaim, hitungan internal, tempat cadangan |
-| `05-RENCANA-TEKNIS-KELAS-ONLINE.md` | Rencana teknis dua kelas online (Januari dan Ramadan 2027) sebelum workshop offline: pilihan topik, titik keputusan, pembagian kerja, linimasa, susunan acara |
+| `05-RENCANA-TEKNIS-KELAS-ONLINE.md` | Rencana teknis dua kelas online (Januari dan Ramadan 2027) sebelum kelas offline: konsep produk offline lima tahap dan kaitannya dengan topik online, penyaringan peserta, titik keputusan, pembagian kerja, linimasa, susunan acara, persiapan teknis kelas offline |
 | `proposal/` | v11 konsep untuk diskusi awal: dikerjakan dan diputuskan bersama, data peserta milik bersama, hal lain dibahas setelah ide besar disepakati (`build_konsep.js`). v8 proposal lengkap dengan angka. v1 sampai v7, konsep v9 dan v10: arsip |
 | `preview/` | PDF pratinjau proposal |
 | `sumber/` | MoM dan laporan data followers asli |
