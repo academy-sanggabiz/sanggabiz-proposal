@@ -503,3 +503,44 @@ Tafsiran Claude:
 5. Usul titik keputusan offline: lanjut bila 24 peserta lunas, jalan dengan ruang lebih kecil pada 16 - 23, tunda di bawah 16.
 6. Pemanis non-uang untuk Mas Putra: buku kerja dan alat kerja yang didesain Sanggabiz boleh dipakai Mas Putra setelah program, materi tetap milik Mas Putra, dan daftar peserta yang setuju dihubungi dipakai bersama.
 7. Belum dipakai di proposal. v12 masih menulis 60:40 sampai tim memutuskan.
+
+## 22. Target peserta, HPP, dan titik impas untuk v13 (21 Desember 2026)
+
+Arahan tim (kutipan, tidak diubah):
+
+> Menarik nih skema online 50:50, offline 70:30. Untuk V13 pakai skema ini saja dulu. Tapi sebelum kamu susunkan bantu jawab target audience online 1, online 2 dan offline berapa? Hitung HPP juga dan kira-kira berapa peserta bisa BEP?
+
+Keputusan: v13 memakai skema bagian 21 (E2). Online 50:50 dengan risiko bersama, offline 70:30 dengan honor dijamin Sanggabiz.
+
+Target peserta dan asal pembeli. Semua persentase adalah asumsi Sanggabiz, perlu dicocokkan dengan riwayat webinar Mas Putra.
+
+| Kelas | Siapa | Target | Asal pembeli |
+|---|---|---|---|
+| Online 1 | Karyawan dan profesional 25 - 44 tahun yang punya keahlian, seluruh Indonesia | 120 | Sekitar 100 dari followers Mas Putra (0,15 persen dari 68.170, atau sekitar 1.100 pembuka halaman dari 22.000 followers aktif, 9 persen membeli) dan sekitar 20 dari jaringan Sanggabiz |
+| Online 2 | Sama dengan online 1, ditambah peserta program B2C Ramadan | 80 | Sekitar 35 pembeli online 1 yang ikut lagi (30 persen), 30 pembeli baru dari followers, 15 dari program B2C Ramadan dan jaringan Sanggabiz |
+| Offline | Karyawan mid-level berpengalaman yang ingin menjadi coach atau trainer, tinggal di Jabodetabek | 30 (kapasitas 40) | Sekitar 16 dari 165 pembeli online unik (10 persen, di dalam patokan 5 - 15 persen), 8 dari pelanggan lama Mas Putra di Jabodetabek, 6 dari iklan Jabodetabek dan jaringan Sanggabiz |
+
+HPP per peserta = seluruh biaya kelas (biaya pihak ketiga, honor Mas Putra, jasa pengelolaan Sanggabiz) dibagi jumlah peserta.
+
+| Kelas | Harga rata-rata | Diterima per peserta setelah biaya platform 3,5 persen | Biaya pada target | HPP pada target | Laba pada target |
+|---|---|---|---|---|---|
+| Online 1 (120) | Rp 124.000 | Rp 119.660 | Rp 8.400.000 (pihak ketiga 2,4 juta termasuk tambahan Zoom, honor 1,5 juta, jasa 4,5 juta) | Rp 70.000 | Rp 5.959.200 |
+| Online 2 (80) | Rp 174.000 | Rp 167.910 | Rp 6.750.000 (pihak ketiga 1,5 juta, honor 1,5 juta, jasa 3,75 juta) | Rp 84.375 | Rp 6.682.800 |
+| Offline (30) | Rp 2.000.000 | Rp 1.930.000 | Rp 48.400.000 (pihak ketiga 30,4 juta, honor 7 juta, jasa 11 juta) | Rp 1.613.333 | Rp 9.500.000 |
+
+Biaya offline yang ikut jumlah peserta: paket meeting Rp 380.000, buku kerja dan perlengkapan Rp 85.000, biaya platform sekitar Rp 70.000, jadi sekitar Rp 535.000 per peserta, ditambah satu pendamping Rp 600.000 tiap 10 peserta. Sisanya biaya tetap.
+
+Titik impas (jumlah peserta):
+
+| Kelas | Biaya pihak ketiga tertutup | Ditambah honor Mas Putra | Ditambah jasa pengelolaan (impas penuh) | Target dibanding impas penuh |
+|---|---|---|---|---|
+| Online 1 | 13 | 26 | 63 | 1,9 kali |
+| Online 2 | 9 | 18 | 41 | 2,0 kali |
+| Offline | 11 | 16 | 24 | 1,25 kali |
+
+Bila harga normal offline Rp 2.500.000 (harga rata-rata Rp 2.125.000), impas penuh offline turun ke 22 peserta.
+
+Tafsiran Claude:
+1. Kelas online punya ruang aman lebar. Kelas offline paling tipis: hanya 6 peserta di atas impas penuh.
+2. Di bawah impas penuh, skema E2 mengatur siapa yang menanggung: di online, honor dan jasa turun bersama. Di offline, jasa Sanggabiz turun lebih dulu, dan kas Sanggabiz baru minus di bawah 16 peserta.
+3. Target offline 30 bergantung pada pelanggan lama Mas Putra. [ISI TIM: minta ke Mas Putra jumlah pelanggan program high-ticket di Jabodetabek dan riwayat webinar: pendaftar, hadir, membeli]
