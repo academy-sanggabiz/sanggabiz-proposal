@@ -81,6 +81,7 @@ Jumlah hari antar: Balikpapan 18 sekolah dalam kota, sekitar 9 sekolah per hari,
 
 ```bash
 python3 -I pied-pertamina/_build/build_kolase.py
+python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v2
@@ -90,3 +91,33 @@ NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v1.js  # v1, 
 Pratinjau v2 di LibreOffice butuh huruf Montserrat terpasang (salin `tanoto/fonts/*.ttf` ke `~/.fonts`). Di Word huruf pengganti dipakai bila Montserrat tidak ada.
 
 Untuk berkas cetak sebenarnya, ganti foto di `_build/assets/foto-*` dengan foto asli resolusi penuh, lalu ubah ukuran kanvas di `build_kolase.py` menjadi 7087 x 4724 px (60 x 40 cm pada 300 dpi). Semua ukuran huruf dan jarak perlu dikali 2,36.
+
+## 7. Desain kolase polaroid per daerah (21 Desember 2026)
+
+Permintaan (kutipan, tidak diubah):
+
+> buatkan aku versi fotonya seperti yang ada di gambar jpg, tapi dari foto foto yang ada di dalam pdf ini. Mintanya atasanku bentuknya seperti yang ada di gambar jpg, tapi per daerah (balikpapan sendiri, tuban sendiri), secara ukuran polaroid juga beda-beda, highlight yang acara-acara intinya
+
+Contoh: "Lampiran II Contoh Bingkai Artefak Pembelajaran" (kolase polaroid gabungan dua kota di atas latar kertas koran). Sumber foto: PDF "Kolase Dokumentasi PIED" (3 halaman: halaman 1 dan 2 Tuban, halaman 3 Balikpapan).
+
+Foto sumber (`_build/assets/polaroid-*`) dan hasil gambar (`_build/out/*polaroid*`) tidak disimpan di repo karena memuat foto anak penerima beasiswa (lihat `.gitignore`). Untuk membuat ulang, ambil gambar dari PDF sumber dengan `pdfimages -all`, beri nama sesuai nomor di skrip (misalnya gambar ke-332 menjadi b332.jpg), lalu jalankan skrip.
+
+Hasil: `_build/out/kolase-polaroid-balikpapan.jpg`, `_build/out/kolase-polaroid-tuban.jpg`, dan gambar tiruan dalam pigura `_build/out/pigura-polaroid-*.jpg`.
+
+Label nama jabatan dicocokkan dengan keterangan foto dan susunan acara di laporan kegiatan:
+
+| Kota | Foto | Label | Dasar |
+|---|---|---|---|
+| Balikpapan | b332 | Ketua Tim Kurikulum dan Pembelajaran Bidang Pembinaan Sekolah Dasar Kota Balikpapan | Laporan hlm 7 (Bapak Suyitna). Nama tertulis di layar belakang |
+| Balikpapan | b329 | Perwakilan Pertamina Foundation | Laporan hlm 7 |
+| Balikpapan | b347 | Manager Communication & Relation PT Pertamina Patra Niaga Region 6 Kalimantan | Laporan hlm 8 menulis "Manager Comrel PPN Region Kalimantan". Kata "Region 6" diambil dari contoh JPG |
+| Balikpapan | b341, b353 | Materi 1 dan Materi 2 | Laporan hlm 8 |
+| Tuban | t160 | Plt. Kepala Dinas Pendidikan dan Kebudayaan Kabupaten Tuban | Laporan hlm 8 dan contoh JPG (orang yang sama) |
+| Tuban | t030 | Perwakilan Fuel Terminal Manager Tuban | Laporan hlm 8, foto yang sama dari sudut lain |
+| Tuban | t054, t045, t066 | Sesi Materi, Sesi Studi Kasus, Sesi Diskusi dan Tanya Jawab | Susunan acara Tuban |
+
+Yang perlu dicek tim:
+1. Foto sambutan Bupati Tuban tidak ada di PDF sumber, jadi tidak masuk kolase Tuban. Tambahkan bila fotonya ada di folder dokumentasi.
+2. Penulisan jabatan Manager Comrel: "Region 6 Kalimantan" (contoh JPG) atau "Region Kalimantan" (laporan).
+3. Pilihan lima foto anak per kota. Pastikan orang tua sudah setuju foto anaknya dipajang di sekolah.
+4. Foto di PDF sumber berukuran kecil (kebanyakan lebar 383 px). Untuk dicetak 60 x 40 cm, ambil foto asli dari bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban, simpan dengan nama berkas yang sama di `_build/assets/polaroid-*`, lalu jalankan `python3 -I pied-pertamina/_build/build_kolase_polaroid.py --cetak`. Nomor berkas (misalnya b332) adalah urutan gambar di dalam PDF sumber.

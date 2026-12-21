@@ -17,8 +17,9 @@ Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Bali
 | `02-CATATAN-TIM.md` | **Mulai dari sini.** Permintaan asli, keputusan, isian tim, hitungan anggaran, daftar cek klaim |
 | `proposal/` | Proposal docx A4 portrait. Pakai berkas berawalan versi terbaru |
 | `_build/build_kolase.py` | Membuat contoh desain kolase per kota dan gambar tiruannya di dalam pigura |
+| `_build/build_kolase_polaroid.py` | **Desain kolase polaroid per daerah** (Balikpapan dan Tuban), mengikuti contoh bingkai artefak dari Pertamina Foundation. Dengan `--cetak` membuat berkas 7087 x 4724 px |
 | `_build/build_alur.py` | Gambar alur empat tahap. Dengan `--compro` memakai warna navy dan kuning untuk v2 |
 | `_build/build_proposal.js` | Membuat proposal v2 |
 | `_build/build_proposal_v1.js` | Arsip skrip proposal v1 bentuk laporan |
-| `_build/assets/` | Logo Sanggabiz dan foto kegiatan yang diambil dari laporan PDF (resolusi rendah) |
-| `_build/out/` | Hasil gambar: `kolase-*.jpg`, `pigura-*.jpg`, `alur-kerja.png`, `alur-kerja-compro.png` |
+| `_build/assets/` | Logo Sanggabiz, foto dari laporan PDF (`foto-*`), dan 33 foto terpilih dari PDF Kolase Dokumentasi PIED (`polaroid-*`, tidak disimpan di repo). Semua resolusi rendah |
+| `_build/out/` | Hasil gambar: `kolase-polaroid-*.jpg` dan `pigura-polaroid-*.jpg` (desain terbaru), `kolase-*.jpg` dan `pigura-*.jpg` (contoh lama), `alur-kerja.png`, `alur-kerja-compro.png` |
