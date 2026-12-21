@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v2 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v3 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 dan v2 tetap disimpan sebagai arsip.
+
+v3 (21 Desember 2026) dibuat atas permintaan (kutipan): "ini untuk daftar terbaru yang akan mendapatkan artefak, gausah state aneh aneh (pembiayaan antar pulau dll), langsung inti intinya aja per masing-masing sub bab". Perubahannya: daftar 39 sekolah mengikuti Lampiran I Daftar Sekolah Sasaran dari Pertamina Foundation (18 Balikpapan, 21 Tuban), gambar memakai desain kolase polaroid, dan isi tiap subbab diringkas. Alasan teknis seperti cetak di kota masing-masing dan asal petugas tidak lagi ditulis di proposal. Angka anggaran tidak berubah. Baris A.2 diganti nama menjadi "Berkas cetak 300 dpi dan label nama sekolah di balik pigura" karena desain polaroid tidak memuat nama sekolah di muka kolase. Nama "SDK Sento Petrus" di Lampiran I ditulis "SDK Santo Petrus" sesuai laporan Tuban. Cek ulang ke Pertamina Foundation.
 
 v2 dibuat atas permintaan "coba buatkan proposalnya dengan bentuk kaya gini aja" (21 Desember 2026), dengan contoh proposal EO Workshop Pembelajaran Berdiferensiasi SLB dan SD Balikpapan v3. Isi dan angka sama dengan v1. Perubahannya: sampul navy dengan tiga angka kunci, bab Pendahuluan dengan tujuan, indikator keberhasilan, dan profil Sanggabiz, tabel sekolah Tuban dengan jenjang dan jumlah murid penerima, jadwal serah terima per sekolah, dan tabel anggaran berkode dengan kolom volume, frekuensi, dan subtotal per kelompok.
 
@@ -25,7 +27,7 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 
 | No | Isian | Tempat di proposal |
 |---|---|---|
-| 1 | Daftar 18 sekolah Balikpapan dari Pertamina Foundation | Bagian 4.1 |
+| 1 | ~~Daftar 18 sekolah Balikpapan~~ Sudah ada di v3 dari Lampiran I | Bagian 2.2 |
 | 2 | Tanggal mulai dan tanggal distribusi, menyesuaikan kalender sekolah setelah libur semester | Bagian 5 |
 | 3 | Penawaran tertulis tiga vendor per kota untuk cetak dan pigura, lalu kunci harga | Bagian 6, catatan di bawah tabel |
 | 4 | Status PKP Sanggabiz: tulis "sudah termasuk pajak" atau tambah baris PPN | Bagian 6 |
@@ -84,7 +86,8 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v2
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v3
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v2.js  # v2, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v1.js  # v1, arsip
 ```
 

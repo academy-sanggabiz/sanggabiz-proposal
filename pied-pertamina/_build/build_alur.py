@@ -26,8 +26,8 @@ if COMPRO:
 
 TAHAP = [
     ("1", "Desain", "Minggu 1", [["Pilih foto terbaik", "tiap kota"], ["Susun kolase", "60 x 40 cm"], ["Persetujuan Pertamina", "Foundation"]], "2 desain kolase"),
-    ("2", "Cetak dan pigura", "Minggu 2", [["Nama sekolah di", "tiap berkas cetak"], ["Cetak uji warna"], ["Cetak dan pigura di", "vendor lokal tiap kota"]], "39 pigura siap gantung"),
-    ("3", "Distribusi", "Minggu 3", [["Atur jadwal dengan", "tiap sekolah"], ["Antar dengan mobil"], ["Serah terima kepada", "kepala sekolah"]], "39 sekolah menerima"),
+    ("2", "Cetak dan pigura", "Minggu 2", [["Cetak uji warna"], ["Cetak foto", "60 x 40 cm"], ["Pasang pigura dan", "periksa satu per satu"]], "39 pigura siap gantung"),
+    ("3", "Distribusi", "Minggu 3", [["Atur jadwal dengan", "tiap sekolah"], ["Antar pigura", "ke sekolah"], ["Serah terima kepada", "kepala sekolah"]], "39 sekolah menerima"),
     ("4", "Laporan", "Minggu 4", [["Foto serah terima", "di tiap sekolah"], ["Tanda terima", "berstempel sekolah"], ["Laporan kepada", "Pertamina Foundation"]], "1 laporan distribusi"),
 ]
 

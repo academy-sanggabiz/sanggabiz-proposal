@@ -6,7 +6,7 @@ Dibuat 18 Desember 2026. Klien: Pertamina Foundation. Lanjutan dari dua kegiatan
 
 Pekerjaan: satu kolase foto kegiatan 60 x 40 cm dalam pigura list aluminium silver berkaca dengan gantungan, untuk setiap sekolah yang anak didiknya menerima Beasiswa Sobat Istimewa. 18 sekolah di Balikpapan (nama menyusul) dan 21 sekolah di Tuban.
 
-Status: **draf v2, belum dikirim.** v2 mengikuti bentuk proposal EO Workshop Pembelajaran Berdiferensiasi SLB dan SD Balikpapan (v3): sampul navy, huruf Montserrat, satu bab per halaman, dan tabel anggaran berkode. v1 berbentuk laporan dan tetap disimpan. Isian tim ada di `02-CATATAN-TIM.md` bagian 3. Harga cetak dan pigura belum punya penawaran vendor.
+Status: **draf v3, belum dikirim.** v3 memakai daftar 39 sekolah dari Lampiran I Pertamina Foundation, desain kolase polaroid, dan isi yang diringkas. v2 mengikuti bentuk proposal EO Workshop Pembelajaran Berdiferensiasi SLB dan SD Balikpapan (v3): sampul navy, huruf Montserrat, satu bab per halaman, dan tabel anggaran berkode. v1 berbentuk laporan dan tetap disimpan. Isian tim ada di `02-CATATAN-TIM.md` bagian 3. Harga cetak dan pigura belum punya penawaran vendor.
 
 Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Balikpapan). Jangan mencampur aset dan angka.
 
@@ -19,7 +19,8 @@ Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Bali
 | `_build/build_kolase.py` | Membuat contoh desain kolase per kota dan gambar tiruannya di dalam pigura |
 | `_build/build_kolase_polaroid.py` | **Desain kolase polaroid per daerah** (Balikpapan dan Tuban), mengikuti contoh bingkai artefak dari Pertamina Foundation. Dengan `--cetak` membuat berkas 7087 x 4724 px |
 | `_build/build_alur.py` | Gambar alur empat tahap. Dengan `--compro` memakai warna navy dan kuning untuk v2 |
-| `_build/build_proposal.js` | Membuat proposal v2 |
+| `_build/build_proposal.js` | Membuat proposal v3 |
+| `_build/build_proposal_v2.js` | Arsip skrip proposal v2 |
 | `_build/build_proposal_v1.js` | Arsip skrip proposal v1 bentuk laporan |
 | `_build/assets/` | Logo Sanggabiz, foto dari laporan PDF (`foto-*`), dan 30 foto terpilih per kota (`polaroid-*`) dari PDF Kolase Dokumentasi PIED, ditambah foto Bupati dan foto bersama Tuban kiriman pengguna. Semua resolusi rendah |
 | `_build/out/` | Hasil gambar: `kolase-polaroid-*.jpg` dan `pigura-polaroid-*.jpg` (desain terbaru), `kolase-*.jpg` dan `pigura-*.jpg` (contoh lama), `alur-kerja.png`, `alur-kerja-compro.png` |
