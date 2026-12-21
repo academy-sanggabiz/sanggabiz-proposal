@@ -544,3 +544,57 @@ Tafsiran Claude:
 1. Kelas online punya ruang aman lebar. Kelas offline paling tipis: hanya 6 peserta di atas impas penuh.
 2. Di bawah impas penuh, skema E2 mengatur siapa yang menanggung: di online, honor dan jasa turun bersama. Di offline, jasa Sanggabiz turun lebih dulu, dan kas Sanggabiz baru minus di bawah 16 peserta.
 3. Target offline 30 bergantung pada pelanggan lama Mas Putra. [ISI TIM: minta ke Mas Putra jumlah pelanggan program high-ticket di Jabodetabek dan riwayat webinar: pendaftar, hadir, membeli]
+
+## 23. Target diturunkan ke 60, 40, 30 dan tiga tingkat harga (21 Desember 2026)
+
+Arahan tim (kutipan, tidak diubah):
+
+> Agak muluk-muluk jika peserta online pertama targetnya 120 orang. Menurut saya kelas berbayar online 1 dengan audience minimal 60, online ke 2 pas puasa 40, offline di angka 30 peserta. Bagaimana menurut kamu? Nah nanti harganya kita buat skemanya:
+>
+> 1. Early bird
+> 2. Pre-Sale
+> 3. Harga normal
+>
+> Ke 3 webinar akan pakai 3 skema harga ini
+
+Usulan tiga tingkat harga. Early bird dibatasi kuota supaya harga rata-rata bisa diperkirakan. Pembanding kelas online di pasar mulai Rp 125.000 (Satu Persen, berkas 02).
+
+| Kelas | Early bird | Pre-sale | Harga normal | Perkiraan sebaran pada target | Harga rata-rata |
+|---|---|---|---|---|---|
+| Online 1, Selasa 26 Januari | Rp 99.000, 20 kursi pertama, 5 - 10 Januari | Rp 129.000, 11 - 19 Januari | Rp 149.000, 20 - 26 Januari | 20, 25, 15 | Rp 124.000 |
+| Online 2, Sabtu 20 Februari | Rp 139.000, 15 kursi, alumni online 1 lebih dulu, 30 Januari - 5 Februari | Rp 169.000, 6 - 13 Februari | Rp 199.000, 14 - 20 Februari | 15, 15, 10 | Rp 165.250 |
+| Offline, Sabtu 17 April | Rp 1.750.000, 10 kursi, alumni kelas online, tanda jadi Rp 500.000 sampai 28 Februari | Rp 2.000.000, 1 - 21 Maret | Rp 2.500.000, 22 Maret - 10 April | 10, 12, 8 | Rp 2.050.000 |
+
+Pelunasan early bird dan pre-sale offline paling lambat Sabtu 3 April (titik keputusan 3).
+
+Jasa pengelolaan online diturunkan karena peserta separuh dari rencana awal: online 1 Rp 3.500.000 (admin 3 minggu Rp 1.000.000, halaman dan formulir Rp 500.000, desain Rp 1.000.000, iklan Rp 500.000, operator Zoom Rp 500.000), online 2 Rp 2.750.000 (admin Rp 1.000.000, desain Rp 750.000, iklan Rp 500.000, operator Rp 500.000). Offline tetap Rp 11.000.000. Semua [E].
+
+HPP dan titik impas dengan target baru (skema online 50:50, offline 70:30):
+
+| Kelas | Uang masuk per peserta | Total biaya pada target | HPP pada target | Laba pada target | Impas: pihak ketiga / ditambah honor / penuh |
+|---|---|---|---|---|---|
+| Online 1 (60) | Rp 119.660 | Rp 6.500.000 | Rp 108.333 | Rp 679.600 | 13 / 26 / 55 |
+| Online 2 (40) | Rp 159.466 | Rp 5.750.000 | Rp 143.750 | Rp 628.650 | 10 / 19 / 37 |
+| Offline (30) | Rp 1.978.250 | Rp 48.400.000 | Rp 1.613.333 | Rp 10.947.500 | 11 / 15 / 23 |
+
+Tambahan kapasitas Zoom tidak dibutuhkan lagi karena peserta di bawah 100.
+
+Hasil (juta rupiah, Sanggabiz / Mas Putra):
+
+| Kasus | Hasil |
+|---|---|
+| Online 1 tanpa pembeli | -1,5 / 0 |
+| Online 1 sepi, 30 pembeli, program berhenti | 1,5 / 0,6 |
+| Dua kelas online sesuai target, offline batal | 6,9 / 3,7 |
+| Offline 20 peserta | 14,7 / 10,7 |
+| Target 60, 40, 30 | 25,6 / 13,9 |
+| Optimis 100, 60, 40 | 39,5 / 22,2 |
+
+Pembanding: bila jasa online tetap Rp 4,5 juta dan Rp 3,75 juta, impas penuh online menjadi 63 dan 43 (di atas target), dan pada target Sanggabiz 26,4 / Mas Putra 13,1.
+
+Tafsiran Claude:
+1. Target 60 dan 40 lebih masuk akal. 60 pembeli sama dengan 0,09 persen followers Mas Putra, dan 40 di bulan Ramadan sesuai jam malam yang terpakai ibadah.
+2. Dengan target ini kelas online hanya impas dengan laba kecil. Fungsinya mengisi kelas offline dan membayar kerja kedua pihak. Laba utama ada di offline.
+3. Target offline 30 menjadi paling berat. Pembeli online yang berbeda orang hanya sekitar 85 (60 ditambah 40, dikurangi 15 yang ikut dua kali). Dengan 10 - 15 persen naik ke offline, hanya 9 - 13 peserta dari kelas online. Sisanya 17 - 21 harus dari pelanggan lama Mas Putra, iklan Jabodetabek, dan jaringan Sanggabiz.
+4. Titik keputusan offline diusulkan menjadi: lanjut bila 23 peserta lunas, ruang lebih kecil pada 15 - 22, tunda di bawah 15. Bila perlu, iklan Jabodetabek dinaikkan dari Rp 3 juta ke Rp 4,5 juta setelah titik keputusan 2 Maret (impas penuh menjadi 24).
+5. Belum dipakai di proposal. Menunggu persetujuan tim atas harga tiga tingkat.
