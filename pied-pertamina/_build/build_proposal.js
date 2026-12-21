@@ -1,10 +1,11 @@
-// Membuat proposal docx artefak PIED, v3. Jalankan dari akar repo:
+// Membuat proposal docx artefak PIED, v4. Jalankan dari akar repo:
 //   python3 -I pied-pertamina/_build/build_kolase_polaroid.py && python3 -I pied-pertamina/_build/build_alur.py --compro
 //   NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js
 // Bentuk halaman mengikuti "v3 Proposal EO Workshop Pembelajaran Berdiferensiasi - SLB dan SD Balikpapan"
 // (sampul biru tua penuh, Montserrat, judul bab bergaris kuning, satu bab per halaman, tabel anggaran
-// berkolom Kode, Uraian, Volume, Frekuensi, Harga, Jumlah). Arsip: build_proposal_v1.js, build_proposal_v2.js.
+// berkolom Kode, Uraian, Volume, Frekuensi, Harga, Jumlah). Arsip: build_proposal_v1.js, build_proposal_v2.js, build_proposal_v3.js.
 // v3: daftar 39 sekolah dari Lampiran I Pertamina Foundation, desain kolase polaroid, isi tiap subbab diringkas.
+// v4: anggaran disesuaikan dengan batas Rp 250.000 per pigura dan total paling banyak Rp 15.000.000 termasuk fee.
 const fs = require("fs");
 const path = require("path");
 const {
@@ -12,7 +13,7 @@ const {
   AlignmentType, BorderStyle, WidthType, ShadingType, HeightRule, LevelFormat, VerticalAlign,
 } = require("docx");
 
-const VERSI = "v3";
+const VERSI = "v4";
 const OUT = path.join(__dirname, "..", "proposal", `${VERSI} Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`);
 const A = (f) => path.join(__dirname, "assets", f);
 const O = (f) => path.join(__dirname, "out", f);
@@ -110,35 +111,26 @@ const N_BPP = BALIKPAPAN.length, N_TBN = TUBAN.length, N_ALL = N_BPP + N_TBN;
 // Dasar harga: ../01-RISET-HARGA.md dan ../02-CATATAN-TIM.md bagian 4.
 const ANGGARAN = [
   { kode: "A", group: "Desain Kolase" },
-  ["Pilih foto dan desain kolase per kota, dua kali revisi", 2, "desain", 1, "paket", 1500000],
-  ["Berkas cetak 300 dpi dan label nama sekolah di balik pigura", N_ALL, "berkas", 1, "kali", 25000],
-  ["Cetak uji warna 60 x 40 cm", 2, "lembar", 1, "kali", 90000],
+  ["Desain kolase per kota dan label nama sekolah, dua kali revisi", 2, "desain", 1, "paket", 600000],
+  ["Cetak uji warna 60 x 40 cm", 2, "lembar", 1, "kali", 70000],
   { kode: "B", group: `Cetak dan Pigura, Kota Balikpapan (${N_BPP} sekolah)` },
-  ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_BPP, "lembar", 1, "kali", 90000],
-  ["Pigura aluminium silver 60 x 40 cm, kaca, papan belakang, gantungan, pasang cetakan", N_BPP, "unit", 1, "kali", 225000],
-  ["Kemasan: pelindung sudut, plastik gelembung, kardus", N_BPP, "unit", 1, "kali", 25000],
-  ["Paku beton dan kait untuk dinding sekolah", N_BPP, "set", 1, "kali", 10000],
+  ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_BPP, "lembar", 1, "kali", 70000, "cetak"],
+  ["Pigura aluminium silver berkaca dan gantungan, pasang cetakan", N_BPP, "unit", 1, "kali", 165000, "pigura"],
+  ["Kemasan pelindung sudut dan plastik gelembung", N_BPP, "unit", 1, "kali", 10000, "kemasan"],
   { kode: "C", group: `Cetak dan Pigura, Kabupaten Tuban (${N_TBN} sekolah)` },
-  ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_TBN, "lembar", 1, "kali", 80000],
-  ["Pigura aluminium silver 60 x 40 cm, kaca, papan belakang, gantungan, pasang cetakan", N_TBN, "unit", 1, "kali", 200000],
-  ["Kemasan: pelindung sudut, plastik gelembung, kardus", N_TBN, "unit", 1, "kali", 25000],
-  ["Paku beton dan kait untuk dinding sekolah", N_TBN, "set", 1, "kali", 10000],
-  { kode: "D", group: "Distribusi dan Serah Terima, Kota Balikpapan" },
-  ["Koordinasi jadwal, surat pengantar, dan tanda terima", N_BPP, "sekolah", 1, "kali", 50000],
-  ["Sewa mobil dengan sopir", 1, "unit", 2, "hari", 750000],
-  ["Bahan bakar dan parkir", 1, "unit", 2, "hari", 200000],
-  ["Petugas serah terima dan dokumentasi", 1, "orang", 2, "hari", 300000],
-  { kode: "E", group: "Distribusi dan Serah Terima, Kabupaten Tuban" },
-  ["Koordinasi jadwal, surat pengantar, dan tanda terima", N_TBN, "sekolah", 1, "kali", 50000],
-  ["Sewa mobil dengan sopir", 1, "unit", 3, "hari", 600000],
-  ["Bahan bakar dan parkir", 1, "unit", 3, "hari", 250000],
-  ["Petugas serah terima dan dokumentasi", 1, "orang", 3, "hari", 300000],
-  { kode: "F", group: "Manajemen Proyek dan Laporan" },
-  ["Project manager, empat minggu paruh waktu", 1, "orang", 0.5, "bulan", 8000000],
-  ["Laporan distribusi, foto dan tanda terima 39 sekolah", 1, "paket", 1, "kali", 1000000],
+  ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_TBN, "lembar", 1, "kali", 60000, "cetak"],
+  ["Pigura aluminium silver berkaca dan gantungan, pasang cetakan", N_TBN, "unit", 1, "kali", 150000, "pigura"],
+  ["Kemasan pelindung sudut dan plastik gelembung", N_TBN, "unit", 1, "kali", 10000, "kemasan"],
+  { kode: "D", group: "Pengantaran dan Serah Terima" },
+  ["Mobil dan sopir, Balikpapan", 1, "unit", 2, "hari", 600000],
+  ["Bensin dan parkir, Balikpapan", 1, "unit", 2, "hari", 100000],
+  ["Mobil dan sopir, Tuban", 1, "unit", 2, "hari", 500000],
+  ["Bensin dan parkir, Tuban", 1, "unit", 2, "hari", 125000],
+  ["Petugas serah terima dan dokumentasi", 1, "orang", 4, "hari", 150000],
 ];
 const angka = (v) => String(v).replace(".", ",");
 let SUBTOTAL = 0;
+const BARANG = {};
 const kelompok = [];
 for (const r of ANGGARAN) {
   if (r.group) { kelompok.push({ kode: r.kode, nama: r.group, rows: [], total: 0 }); continue; }
@@ -146,10 +138,13 @@ for (const r of ANGGARAN) {
   const j = r[1] * r[3] * r[5];
   g.rows.push([`${g.kode}.${g.rows.length + 1}`, r[0], angka(r[1]), r[2], angka(r[3]), r[4], n(r[5]), n(j)]);
   g.total += j; SUBTOTAL += j;
+  if (r[6]) BARANG[r[6]] = (BARANG[r[6]] || 0) + j;
 }
 const FEE = Math.round(SUBTOTAL * 0.10);
 const TOTAL = SUBTOTAL + FEE;
-const PER_SEKOLAH = Math.round(TOTAL / N_ALL / 1000) * 1000;
+const TOTAL_BARANG = BARANG.cetak + BARANG.pigura + BARANG.kemasan;
+const PER_PIGURA = Math.round(TOTAL_BARANG / N_ALL / 100) * 100;
+const totalKel = (k) => kelompok.find((g) => g.kode === k).total;
 
 function tabelAnggaran() {
   const wd = [680, 3290, 420, 860, 420, 720, 1500, 1748];
@@ -271,8 +266,7 @@ const bab2 = [
     ["Cetak", "Kertas foto doff kualitas lab, 300 dpi"],
     ["Pigura", "List aluminium silver dengan kaca bening"],
     ["Bagian belakang", "Papan penutup, gantungan, dan label nama sekolah"],
-    ["Kemasan", "Pelindung sudut, plastik gelembung, dan kardus"],
-    ["Pemasangan", "Paku dan kait disertakan untuk dinding sekolah"],
+    ["Kemasan", "Pelindung sudut dan plastik gelembung"],
   ], { bold: [true, false] }),
   spacer(160),
   centerImg(O("pigura-polaroid-tuban.jpg"), 420, 300, "jpg"),
@@ -329,15 +323,14 @@ const bab4 = [
   h2("4.2 Pembagian Hari Pengantaran"),
   table([3200, 3200, W - 6400], ["Kota", "Hari", "Sekolah"], [
     ["Kota Balikpapan", "2 hari", `${N_BPP} sekolah, 9 sekolah per hari`],
-    ["Kabupaten Tuban", "3 hari", `${N_TBN} sekolah, 7 sekolah per hari`],
+    ["Kabupaten Tuban", "2 hari", `${N_TBN} sekolah, 10 sampai 11 sekolah per hari`],
   ], { bold: [true, false, false] }),
   h2("4.3 Urutan Serah Terima di Setiap Sekolah"),
   table([1500, 1500, W - 3000], ["Urutan", "Durasi", "Kegiatan"], [
     ["1", "5 menit", "Tiba dan melapor ke tata usaha"],
     ["2", "10 menit", "Membuka kemasan dan memeriksa pigura bersama pihak sekolah"],
     ["3", "10 menit", "Serah terima kepada kepala sekolah atau wakilnya, tanda tangan dan stempel"],
-    ["4", "15 menit", "Membantu memasang pigura bila tempatnya sudah disiapkan"],
-    ["5", "5 menit", "Foto serah terima"],
+    ["4", "5 menit", "Foto serah terima"],
   ], { align: [AlignmentType.CENTER, AlignmentType.CENTER, null] }),
 ];
 
@@ -345,16 +338,25 @@ const bab4 = [
 const bab5 = [
   h1("5. Anggaran"),
   h2("5.1 Dasar Penyusunan"),
-  bullet(`Cetak, pigura, kemasan, dan paku dihitung satu set per sekolah: ${N_BPP} untuk Balikpapan dan ${N_TBN} untuk Tuban.`),
+  bullet(`Cetak, pigura, dan kemasan dihitung satu set per sekolah: ${N_BPP} untuk Balikpapan dan ${N_TBN} untuk Tuban.`),
   bullet(`Desain dihitung dua, satu per kota.`),
-  bullet(`Distribusi dihitung dua hari di Balikpapan dan tiga hari di Tuban.`),
-  bullet(`Fee manajemen 10 persen dari subtotal.`),
-  h2("5.2 Rincian Anggaran"),
+  bullet(`Pengantaran dihitung dua hari di setiap kota, dengan satu mobil dan satu petugas serah terima.`),
+  bullet(`Fee manajemen 10 persen dari subtotal, mencakup koordinasi jadwal dengan sekolah dan laporan distribusi.`),
+  h2("5.2 Ringkasan Anggaran"),
+  table([4200, 2900, W - 7100], ["Komponen", "Jumlah (Rp)", "Rata-rata per pigura (Rp)"], [
+    ["Desain kolase dan cetak uji warna", n(totalKel("A")), n(Math.round(totalKel("A") / N_ALL))],
+    ["Cetak foto", n(BARANG.cetak), n(Math.round(BARANG.cetak / N_ALL))],
+    ["Pigura dan pemasangan cetakan", n(BARANG.pigura), n(Math.round(BARANG.pigura / N_ALL))],
+    ["Kemasan", n(BARANG.kemasan), n(Math.round(BARANG.kemasan / N_ALL))],
+    ["Pengantaran dan serah terima", n(totalKel("D")), n(Math.round(totalKel("D") / N_ALL))],
+    ["Fee manajemen (10%)", n(FEE), n(Math.round(FEE / N_ALL))],
+    ["Total", n(TOTAL), n(Math.round(TOTAL / N_ALL))],
+  ], { bold: [true, false, false], align: [null, AlignmentType.RIGHT, AlignmentType.RIGHT] }),
+  new Paragraph({ heading: "Heading2", children: [new TextRun("5.3 Rincian Anggaran")], pageBreakBefore: true, keepNext: true }),
   tabelAnggaran(),
   new Paragraph({ spacing: { before: 160, after: 40 }, children: [new TextRun({ text: "Catatan *)", bold: true, size: 18 })] }),
-  p(`Rata-rata biaya sekitar Rp ${n(PER_SEKOLAH)} per sekolah.`, { after: 40, run: { size: 18 } }),
+  p(`Cetak, pigura, dan kemasan rata-rata sekitar Rp ${n(PER_PIGURA)} per pigura. Anggaran bersifat estimatif dan masih dapat dinegosiasikan sesuai kesepakatan bersama.`, { after: 40, run: { size: 18 } }),
   p(`[ISI TIM: tulis "Anggaran di atas sudah termasuk pajak" atau tambahkan baris PPN sesuai status PKP]`, { after: 40, run: { size: 18 } }),
-  p(`Anggaran bersifat estimatif dan masih dapat dinegosiasikan sesuai kesepakatan bersama.`, { run: { size: 18 } }),
 ];
 
 // ---------- 6. Penutup ----------
@@ -389,6 +391,6 @@ const doc = new Document({
 Packer.toBuffer(doc).then((buf) => {
   fs.writeFileSync(OUT, buf);
   console.log("tersimpan:", OUT);
-  console.log("subtotal", n(SUBTOTAL), "fee", n(FEE), "total", n(TOTAL), "per sekolah", n(PER_SEKOLAH));
+  console.log("subtotal", n(SUBTOTAL), "fee", n(FEE), "total", n(TOTAL), "barang per pigura", n(PER_PIGURA), BARANG);
   for (const g of kelompok) console.log(g.kode, g.nama, n(g.total));
 });

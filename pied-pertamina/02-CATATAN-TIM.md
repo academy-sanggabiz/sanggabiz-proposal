@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v3 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 dan v2 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v4 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1, v2, dan v3 tetap disimpan sebagai arsip.
+
+v4 (21 Desember 2026) dibuat atas permintaan (kutipan): "untuk proposalnya yang artefak, mereka ada pagu 250.000/pigura udah termasuk dengan desain, cetak, pemasangan pigura, yang nganternya juga, dll nah tapi pasti kita tidak se saklek itu kan ya. tambahannya itu baiknya untuk apa aja, kayaknya ini mereka maksimal di 15 juta (termasuk handling fee, dll). pembayaran untuk cetak, pigura berapa yang nganter berapa, handling fee berapa, coba kamu tuliskan dulu dalam v04". Anggaran v4 ada di bagian 4a.
 
 v3 (21 Desember 2026) dibuat atas permintaan (kutipan): "ini untuk daftar terbaru yang akan mendapatkan artefak, gausah state aneh aneh (pembiayaan antar pulau dll), langsung inti intinya aja per masing-masing sub bab". Perubahannya: daftar 39 sekolah mengikuti Lampiran I Daftar Sekolah Sasaran dari Pertamina Foundation (18 Balikpapan, 21 Tuban), gambar memakai desain kolase polaroid, dan isi tiap subbab diringkas. Alasan teknis seperti cetak di kota masing-masing dan asal petugas tidak lagi ditulis di proposal. Angka anggaran tidak berubah. Baris A.2 diganti nama menjadi "Berkas cetak 300 dpi dan label nama sekolah di balik pigura" karena desain polaroid tidak memuat nama sekolah di muka kolase. Nama "SDK Sento Petrus" di Lampiran I ditulis "SDK Santo Petrus" sesuai laporan Tuban. Cek ulang ke Pertamina Foundation.
 
@@ -35,7 +37,37 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 | 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
 | 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
 
-## 4. Hitungan internal anggaran
+## 4a. Hitungan anggaran v4 (batas Rp 15.000.000)
+
+Pagu dari Pertamina Foundation: Rp 250.000 per pigura, 39 x 250.000 = Rp 9.750.000. Batas atas yang diperkirakan: Rp 15.000.000 termasuk fee.
+
+| Komponen | Hitungan | Jumlah (Rp) |
+|---|---|---|
+| Desain kolase | 2 x 600.000 | 1.200.000 |
+| Cetak uji warna | 2 x 70.000 | 140.000 |
+| Cetak foto | 18 x 70.000 + 21 x 60.000 | 2.520.000 |
+| Pigura dan pasang cetakan | 18 x 165.000 + 21 x 150.000 | 6.120.000 |
+| Kemasan | 39 x 10.000 | 390.000 |
+| Mobil dan sopir | 2 x 600.000 + 2 x 500.000 | 2.200.000 |
+| Bensin dan parkir | 2 x 100.000 + 2 x 125.000 | 450.000 |
+| Petugas serah terima | 4 x 150.000 | 600.000 |
+| **Subtotal** | | **13.620.000** |
+| Fee manajemen 10 persen | | 1.362.000 |
+| **Total** | | **14.982.000** |
+
+Pembagian terhadap pagu:
+- Barang per pigura (cetak, pigura, kemasan) Rp 9.030.000, rata-rata Rp 231.500 per pigura. Masih di bawah pagu Rp 250.000.
+- Tambahan di atas pagu Rp 5.232.000 (14.982.000 dikurangi 9.750.000). Tambahan ini menutup desain dan uji warna, pengantaran dan serah terima, serta fee.
+
+Yang berubah dari v3 supaya muat di batas:
+1. Harga cetak dan pigura turun dari batas atas riset ke tengah rentang. Cetak Rp 70.000 (Balikpapan) dan Rp 60.000 (Tuban). Pigura Rp 165.000 dan Rp 150.000. Pembanding paket cetak dan pigura di Tuban Rp 161.530 ada di `01-RISET-HARGA.md`. **Harga ini harus dicek dengan penawaran vendor.** Bila pigura aluminium silver berkaca ternyata di atas Rp 165.000, ruang di batas Rp 15.000.000 tinggal sekitar Rp 18.000.
+2. Desain turun dari Rp 1.500.000 menjadi Rp 600.000 per kota karena desain kolase sudah dikerjakan. Baris berkas cetak dan label (39 x 25.000) dihapus, label masuk ke baris desain.
+3. Paku dan kait dihapus. Kemasan dibuat pelindung sudut dan plastik gelembung saja, tanpa kardus, karena pigura diantar dengan mobil di dalam kota.
+4. Tuban diantar dalam dua hari, bukan tiga. Langkah membantu memasang pigura di dinding dihapus dari urutan serah terima.
+5. Biaya koordinasi per sekolah, manajer proyek, dan laporan dihapus sebagai baris sendiri. Pekerjaan itu ditanggung fee manajemen.
+6. Bila Sanggabiz PKP dan PPN 11 persen harus masuk di dalam Rp 15.000.000, subtotal paling banyak Rp 12.285.000 (15.000.000 dibagi 1,1 dibagi 1,11), jadi perlu turun sekitar Rp 1.340.000. Contohnya petugas serah terima dirangkap sopir (hemat Rp 600.000) dan harga desain diturunkan. Pilihannya diputuskan tim.
+
+## 4. Hitungan internal anggaran v1 sampai v3
 
 | Kelompok | Jumlah (Rp) |
 |---|---|
@@ -86,7 +118,8 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v3
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v4
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v3.js  # v3, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v2.js  # v2, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v1.js  # v1, arsip
 ```
