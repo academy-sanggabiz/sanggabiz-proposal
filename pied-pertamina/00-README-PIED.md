@@ -21,5 +21,5 @@ Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Bali
 | `_build/build_alur.py` | Gambar alur empat tahap. Dengan `--compro` memakai warna navy dan kuning untuk v2 |
 | `_build/build_proposal.js` | Membuat proposal v2 |
 | `_build/build_proposal_v1.js` | Arsip skrip proposal v1 bentuk laporan |
-| `_build/assets/` | Logo Sanggabiz, foto dari laporan PDF (`foto-*`), dan 25 foto terpilih per kota dari PDF Kolase Dokumentasi PIED (`polaroid-*`). Semua resolusi rendah |
+| `_build/assets/` | Logo Sanggabiz, foto dari laporan PDF (`foto-*`), dan 30 foto terpilih per kota (`polaroid-*`) dari PDF Kolase Dokumentasi PIED, ditambah foto Bupati dan foto bersama Tuban kiriman pengguna. Semua resolusi rendah |
 | `_build/out/` | Hasil gambar: `kolase-polaroid-*.jpg` dan `pigura-polaroid-*.jpg` (desain terbaru), `kolase-*.jpg` dan `pigura-*.jpg` (contoh lama), `alur-kerja.png`, `alur-kerja-compro.png` |

@@ -100,7 +100,7 @@ Permintaan (kutipan, tidak diubah):
 
 Contoh: "Lampiran II Contoh Bingkai Artefak Pembelajaran" (kolase polaroid gabungan dua kota di atas latar kertas koran). Sumber foto: PDF "Kolase Dokumentasi PIED" (3 halaman: halaman 1 dan 2 Tuban, halaman 3 Balikpapan).
 
-Isi tiap kolase: 20 foto kegiatan dengan ukuran berbeda, sebagian bertumpuk, ditambah 5 foto anak penerima beasiswa. Arahan tambahan (kutipan): "untuk foto yang saat event bisa dibuat sejumlah 20 buah per kegiatan ditambah foto anak anaknya, di belakangnya nanti agak sedikit tumpang tindih dengan foto lain juga gapapa".
+Isi tiap kolase: 23 foto kegiatan (termasuk foto bersama) dengan ukuran berbeda, sebagian bertumpuk, ditambah 7 foto anak penerima beasiswa. Arahan terakhir (kutipan): "coba buat fotonya jadi foto anak ada 7, terus foto kegiatan termasuk foto bersama ada 23". Arahan ini datang bersama dua foto Tuban, tetapi jumlah yang sama dipakai juga untuk Balikpapan supaya kedua pigura serasi. Arahan tambahan (kutipan): "untuk foto yang saat event bisa dibuat sejumlah 20 buah per kegiatan ditambah foto anak anaknya, di belakangnya nanti agak sedikit tumpang tindih dengan foto lain juga gapapa".
 
 Hasil: `_build/out/kolase-polaroid-balikpapan.jpg`, `_build/out/kolase-polaroid-tuban.jpg`, dan gambar tiruan dalam pigura `_build/out/pigura-polaroid-*.jpg`.
 
@@ -114,10 +114,12 @@ Label nama jabatan dicocokkan dengan keterangan foto dan susunan acara di lapora
 | Balikpapan | b341, b353 | Materi 1 dan Materi 2 | Laporan hlm 8 |
 | Tuban | t160 | Plt. Kepala Dinas Pendidikan dan Kebudayaan Kabupaten Tuban | Laporan hlm 8 dan contoh JPG (orang yang sama) |
 | Tuban | t030 | Perwakilan Fuel Terminal Manager Tuban | Laporan hlm 8, foto yang sama dari sudut lain |
+| Tuban | t-bupati | Bupati Tuban | Foto dari pengguna (21 Desember 2026), dipotong agar Bupati terlihat jelas. Laporan hlm 2: Aditya Halindra Faridzky, S.E. |
+| Tuban | t-foto-bersama | Foto Bersama Peserta dan Tamu Undangan | Foto dari pengguna (21 Desember 2026) |
 | Tuban | t054, t045, t066 | Sesi Materi, Sesi Studi Kasus, Sesi Diskusi dan Tanya Jawab | Susunan acara Tuban |
 
 Yang perlu dicek tim:
-1. Foto sambutan Bupati Tuban tidak ada di PDF sumber, jadi tidak masuk kolase Tuban. Tambahkan bila fotonya ada di folder dokumentasi.
+1. Foto sambutan Bupati Tuban dan foto bersama Tuban sudah masuk dari foto kiriman pengguna (resolusi 2000 x 1333 px).
 2. Penulisan jabatan Manager Comrel: "Region 6 Kalimantan" (contoh JPG) atau "Region Kalimantan" (laporan).
-3. Pilihan lima foto anak per kota. Pastikan orang tua sudah setuju foto anaknya dipajang di sekolah.
+3. Pilihan tujuh foto anak per kota. Pastikan orang tua sudah setuju foto anaknya dipajang di sekolah.
 4. Foto di PDF sumber berukuran kecil (kebanyakan lebar 383 px). Untuk dicetak 60 x 40 cm, ambil foto asli dari bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban, simpan dengan nama berkas yang sama di `_build/assets/polaroid-*`, lalu jalankan `python3 -I pied-pertamina/_build/build_kolase_polaroid.py --cetak`. Nomor berkas (misalnya b332) adalah urutan gambar di dalam PDF sumber.
