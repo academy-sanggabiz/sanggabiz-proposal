@@ -447,3 +447,59 @@ Tafsiran Claude:
 2. Mengubah pembagian hanya menggeser sekitar Rp 2 juta per 5 poin pada skenario dasar. 70:30 pun belum menutup tim pada tarif penuh. Pengungkit yang lebih besar adalah jumlah peserta offline, harga normal offline, dan jam tim yang dipakai.
 3. Usulan: skema berjenjang 70:30 sampai laba Rp 40 juta, lalu 50:50. Sanggabiz terlindungi pada hasil biasa, Mas Putra tetap mendapat hampir sama dengan 60:40 bila hasil bagus. Cadangan: 70:30 rata. Alasan ke Mas Putra: honor sudah membayar waktu mengajar dengan tarif standar, bagian laba adalah tambahan untuk audiens dan nama Mas Putra, sementara modal, tim, dan rugi ada di Sanggabiz.
 4. Belum dipakai di proposal. v12 masih menulis 60:40 sampai tim memutuskan.
+
+## 21. Skema risiko bersama: honor, jasa pengelolaan, lalu bagi laba (21 Desember 2026)
+
+Arahan tim (kutipan, tidak diubah):
+
+> Gini sanggabiz gamau rugi dong tentunya, resource dari Sanggabiz, tetapi kurikulum dan materi dari mas putra. Kelas online mas putra turut menanggung risiko. Jadi kami Sanggabiz yang bantu marketing dll.
+>
+> Nah perhitungannya adalah inginnya mas putra itu ada hitungan honor sendiri, lalu nanti Sanggabiz juga akan ada hitungan untuk biaya operasional marketing (ads), kalau kelas offline ada uang resource bayar tenaga freelance yang membantu menyiapkan kelas dll.
+>
+> Bantu saya justifikasi mana yang menguntungkan sanggabiz dengan risiko ditanggung bersama. tetapi juga merupakah mpenawaran menarik untuk mas putra
+
+Baris baru: jasa pengelolaan Sanggabiz, dibayar dari pendapatan program seperti honor Mas Putra. Tarif paruh waktu dan freelance, semua perkiraan [E], belum dicek ke vendor.
+
+| Kelas | Isi jasa pengelolaan | Jumlah |
+|---|---|---|
+| Online 1 | Admin pendaftaran dan WhatsApp 1 bulan paruh waktu Rp 1.500.000, halaman pendaftaran dan formulir penyaring Rp 500.000, desain konten promosi Rp 1.000.000, pengelolaan iklan Rp 750.000, operator Zoom dan moderator Rp 750.000 | Rp 4.500.000 |
+| Online 2 | Admin 1 bulan Rp 1.500.000, desain promosi Rp 750.000, pengelolaan iklan Rp 750.000, operator Zoom Rp 750.000 | Rp 3.750.000 |
+| Offline | Admin penjualan 1,5 bulan Rp 2.250.000, desain promosi Rp 1.000.000, pengelolaan iklan Rp 1.500.000, koordinator acara (tempat, vendor, freelance) Rp 3.000.000, desain buku kerja dan alat kerja dari materi Mas Putra Rp 2.500.000, admin grup pendampingan Rp 750.000 | Rp 11.000.000 |
+| Total | | Rp 19.250.000 |
+
+Belanja iklan, Zoom, tempat, pendamping, MC, kru, cetak, dan dokumentasi tetap baris biaya terpisah seperti v12.
+
+Skema yang diusulkan (E2), urutan pembayaran tiap kelas:
+1. Biaya pihak ketiga dikembalikan dulu ke Sanggabiz yang menalangi.
+2. Honor Mas Putra dan jasa pengelolaan Sanggabiz dibayar bersamaan. Di kelas online, bila uang kurang, keduanya dibayar sebanding dan sama-sama turun. Di kelas offline, honor Mas Putra dijamin Sanggabiz.
+3. Sisa laba: kelas online 50:50, kelas offline 70:30 untuk Sanggabiz.
+4. Mas Putra tidak pernah menyetor uang. Kekurangan uang iklan kelas online ditutup dari kelas berikutnya, dan bila program berhenti, ditanggung Sanggabiz (paling banyak Rp 1,5 juta, atau Rp 500.000 bila iklan lanjutan belum dibelanjakan).
+
+Hasil (juta rupiah). SB = jasa pengelolaan ditambah bagian laba Sanggabiz. MP = honor ditambah bagian laba Mas Putra.
+
+| Kasus | v12 60:40: SB / MP | E2: SB / MP | E2: SB dikurangi tim tarif penuh |
+|---|---|---|---|
+| Kelas online 1 tanpa pembeli | -3,0 / 1,5 | -1,5 / 0 | -11,8 |
+| Kelas online 1 sepi, 15 pembeli | -1,2 / 1,5 | 0,2 / 0,1 | -10,1 |
+| Berhenti setelah kelas online 1, 40 pembeli | 1,1 / 2,2 | 2,5 / 0,8 | -7,8 |
+| Dua kelas online saja (120 dan 80) | 12,5 / 11,4 | 14,6 / 9,3 | -3,7 |
+| Offline dipaksa jalan dengan 12 peserta | 7,6 / 18,4 | 9,7 / 16,3 | -26,5 |
+| Batas bawah offline, 20 peserta | 16,6 / 21,1 | 21,4 / 16,3 | -14,8 |
+| Dasar, 30 peserta | 24,8 / 26,6 | 32,2 / 19,2 | -4,0 |
+| Optimis, 200 dan 130 online, 40 offline | 43,3 / 38,9 | 50,3 / 31,8 | 14,1 |
+
+Pembanding lain yang dihitung:
+- E1 (online 50:50, offline 60:40): dasar SB 31,3 / MP 20,1, optimis 48,0 / 34,1.
+- E3 (online 60:40, offline 70:30): dasar 33,5 / 17,9, optimis 53,3 / 28,8.
+- Risiko bersama di semua kelas, sisa 60:40 (honor offline ikut berisiko): dasar 32,5 / 18,9, optimis 51,0 / 31,2. Offline dipaksa 12 peserta: MP hanya 8,7.
+
+Jumlah pembeli supaya honor dan jasa terbayar penuh: online 1 mulai 63, online 2 mulai 41, offline mulai 24 peserta lunas. Biaya pihak ketiga saja tertutup mulai 13, 9, dan 11. Kas offline Sanggabiz tidak minus mulai 16 peserta.
+
+Tafsiran Claude:
+1. E2 paling sesuai dengan arahan. Risiko kelas online dibagi (honor Mas Putra ikut turun bila sepi), kelas offline yang modalnya besar dipegang Sanggabiz dengan bagian 70 persen.
+2. Dibanding v12, pada skenario dasar Sanggabiz naik Rp 7,4 juta (24,8 ke 32,2) dan Mas Putra turun Rp 7,4 juta (26,6 ke 19,2). Dalam uang tunai, Sanggabiz hanya minus bila kelas online 1 tanpa pembeli sama sekali.
+3. Jasa pengelolaan Rp 19,25 juta masih di bawah nilai tim inti pada tarif penuh (Rp 36,2 juta). Selisih pada skenario dasar tinggal Rp 4,0 juta, dibanding Rp 11,4 juta di v12.
+4. Jasa pengelolaan bisa diperlakukan sebagai pengganti fee 10 persen dari arahan Pak Priyo. Perlu persetujuan pimpinan.
+5. Usul titik keputusan offline: lanjut bila 24 peserta lunas, jalan dengan ruang lebih kecil pada 16 - 23, tunda di bawah 16.
+6. Pemanis non-uang untuk Mas Putra: buku kerja dan alat kerja yang didesain Sanggabiz boleh dipakai Mas Putra setelah program, materi tetap milik Mas Putra, dan daftar peserta yang setuju dihubungi dipakai bersama.
+7. Belum dipakai di proposal. v12 masih menulis 60:40 sampai tim memutuskan.
