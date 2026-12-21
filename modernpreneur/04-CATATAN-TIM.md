@@ -424,3 +424,26 @@ Yang perlu dicek sebelum kirim:
 5. Penawaran tertulis Sofyan Hotel Tebet, termasuk uji internet dan colokan.
 6. Batas pengalaman kerja tiga tahun untuk syarat peserta.
 7. Jam kelas online 2: Sabtu 16.00 WIB masih usulan sampai survei kelas online 1.
+
+## 20. Perbandingan skema pembagian laba (21 Desember 2026)
+
+Pertanyaan tim (kutipan, tidak diubah):
+
+> Tunggu 60:40 ini apakah Sanggabiz tidak rugi karena sebenernya penanggung resikonya adalah sanggabiz. Bagaimana dengan Skema 70:30? Atau menurut kamu perhitungan 60:40 sudah okey?
+
+Dihitung dengan model `_build/build_proposal.js` (harga, honor, dan biaya v12 tidak diubah). SB = bagian Sanggabiz, MP = honor ditambah bagian laba Modernpreneur. Selisih tim = bagian Sanggabiz dikurangi tim inti pada tarif penuh.
+
+| Skema | Dasar: SB / selisih tim / MP | Optimis: SB / selisih tim / MP | Dua online saja: SB / MP |
+|---|---|---|---|
+| 60:40 | 24,8 / -11,4 / 26,6 juta | 43,3 / 7,1 / 38,9 juta | 12,5 / 11,4 juta |
+| 65:35 | 26,9 / -9,3 / 24,5 juta | 46,9 / 10,7 / 35,2 juta | 13,6 / 10,3 juta |
+| 70:30 | 29,0 / -7,2 / 22,4 juta | 50,5 / 14,3 / 31,6 juta | 14,6 / 9,3 juta |
+| 70:30 sampai laba Rp 40 juta, 50:50 di atasnya | 28,7 / -7,5 / 22,7 juta | 44,1 / 7,9 / 38,1 juta | 14,6 / 9,3 juta |
+
+Risiko uang tunai Sanggabiz (sebelum memperhitungkan tim): kelas online 1 tanpa pembeli rugi Rp 3,0 juta, dengan 15 pembeli Rp 1,2 juta. Kelas offline dengan 12 peserta rugi Rp 4,9 juta, atau Rp 8,3 juta bila hotel meminta minimum 30 orang. Titik keputusan membatasi kerugian di angka ini.
+
+Tafsiran Claude:
+1. Dalam uang tunai, Sanggabiz hampir tidak pernah rugi. Yang belum tertutup adalah waktu tim inti pada tarif penuh.
+2. Mengubah pembagian hanya menggeser sekitar Rp 2 juta per 5 poin pada skenario dasar. 70:30 pun belum menutup tim pada tarif penuh. Pengungkit yang lebih besar adalah jumlah peserta offline, harga normal offline, dan jam tim yang dipakai.
+3. Usulan: skema berjenjang 70:30 sampai laba Rp 40 juta, lalu 50:50. Sanggabiz terlindungi pada hasil biasa, Mas Putra tetap mendapat hampir sama dengan 60:40 bila hasil bagus. Cadangan: 70:30 rata. Alasan ke Mas Putra: honor sudah membayar waktu mengajar dengan tarif standar, bagian laba adalah tambahan untuk audiens dan nama Mas Putra, sementara modal, tim, dan rugi ada di Sanggabiz.
+4. Belum dipakai di proposal. v12 masih menulis 60:40 sampai tim memutuskan.
