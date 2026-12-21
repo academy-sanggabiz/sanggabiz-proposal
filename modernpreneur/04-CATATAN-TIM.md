@@ -598,3 +598,36 @@ Tafsiran Claude:
 3. Target offline 30 menjadi paling berat. Pembeli online yang berbeda orang hanya sekitar 85 (60 ditambah 40, dikurangi 15 yang ikut dua kali). Dengan 10 - 15 persen naik ke offline, hanya 9 - 13 peserta dari kelas online. Sisanya 17 - 21 harus dari pelanggan lama Mas Putra, iklan Jabodetabek, dan jaringan Sanggabiz.
 4. Titik keputusan offline diusulkan menjadi: lanjut bila 23 peserta lunas, ruang lebih kecil pada 15 - 22, tunda di bawah 15. Bila perlu, iklan Jabodetabek dinaikkan dari Rp 3 juta ke Rp 4,5 juta setelah titik keputusan 2 Maret (impas penuh menjadi 24).
 5. Belum dipakai di proposal. Menunggu persetujuan tim atas harga tiga tingkat.
+
+## 24. Proposal v13 (21 Desember 2026)
+
+Arahan tim (kutipan, tidak diubah):
+
+> Yuk sudah bisa menyusun V13 dengan skema terakhir kita tadi
+
+Berkas: `proposal/v13 Proposal Program Modernpreneur 2027 - Dua Kelas Online dan Satu Kelas Offline.docx` dan PDF di `preview/`, 21 halaman. Skrip `_build/build_proposal.js`, arsip v12 di `_build/build_proposal_v12.js`, grafik di `_build/visual-v13/`.
+
+Yang berubah dari v12:
+1. Target 60, 40, dan 30 peserta. Bab 2.5 baru: target dan perkiraan asal pembeli.
+2. Tiga tingkat harga (Bab 3.1) sesuai bagian 23. Tanda jadi Rp 500.000 untuk kursi early bird dan pre-sale offline, pelunasan paling lambat 3 April.
+3. Jasa pengelolaan Sanggabiz Rp 17.250.000 masuk anggaran per baris (online 1 Rp 3,5 juta, online 2 Rp 2,75 juta, offline Rp 11 juta). Tabel anggaran dikelompokkan: biaya ke pihak lain, honor Mas Putra, jasa Sanggabiz.
+4. Bab 4: urutan pembayaran, tabel pembagian risiko, skema pembayaran Mas Putra (honor online penuh mulai 55 dan 37 pembeli, honor offline dijamin), jasa pengelolaan, dan yang dipakai bersama (materi milik Mas Putra, buku kerja boleh dipakai, daftar peserta yang setuju dihubungi).
+5. Bab 7: HPP per peserta, titik impas bertingkat, titik keputusan baru.
+6. Nilai tim inti pada tarif penuh dan nilai per jam Mas Putra tidak lagi dicetak di proposal. Keduanya tetap di catatan ini.
+
+Titik keputusan v13:
+- 29 Januari: lanjut 55 pembeli atau lebih, 26 - 54 kelas 2 tetap dibuka dengan promosi dipertajam, di bawah 26 kelas 2 tidak dibuka.
+- 2 Maret: 10 kursi early bird offline terisi, tempat dipesan. 6 - 9 ruang lebih ringkas atau geser ke Mei. Di bawah 6 ditunda.
+- 3 April: lanjut 23 peserta lunas, 15 - 22 ruang lebih ringkas, di bawah 15 ditunda.
+
+Hasil (juta rupiah, Sanggabiz / Mas Putra): berhenti setelah online 1 dengan 25 pembeli 1,0 / 0,4. Dua online saja 6,9 / 3,7. Offline di batas lanjut 23 peserta 18,2 / 10,8. Target 25,6 / 13,9. Optimis 100, 60, 40 39,5 / 22,2.
+
+Catatan internal: dibanding tim inti pada tarif penuh (Rp 36,2 juta), Sanggabiz masih kurang Rp 10,6 juta pada target dan baru lebih Rp 3,3 juta pada skenario optimis. Nilai per jam Mas Putra pada target sekitar Rp 340.000 (Rp 13,9 juta untuk 41 jam termasuk persiapan dan promosi).
+
+Perubahan tanggal: tidak ada. Pre-sale offline tetap 1 - 21 Maret dengan catatan penjualan berhenti 3 - 15 Maret selama libur Lebaran.
+
+Yang perlu dicek sebelum kirim:
+1. Persetujuan pimpinan atas jasa pengelolaan sebagai pengganti fee 10 persen.
+2. Tarif jasa pengelolaan [E] dengan biaya riil admin dan desainer lepas Sanggabiz.
+3. Riwayat webinar Mas Putra dan jumlah pelanggan lama di Jabodetabek, untuk mencocokkan target.
+4. Isian [ISI TIM] di dokumen: PPN tiket, bentuk usaha Modernpreneur, detail ruang hotel, tanggal pertemuan kedua, kontak penanggung jawab.

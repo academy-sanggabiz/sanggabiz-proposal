@@ -230,6 +230,7 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 21 Desember 2026 | Modem dan kuota cadangan, terminal listrik tambahan | 350.000 dan 300.000 per paket [E] | Estimasi | Kelas praktik dengan laptop | Modernpreneur v12 |
 | 21 Desember 2026 | Kereta Yogyakarta - Jakarta pulang pergi, menginap 1 malam | 1.000.000 per orang, 600.000 per kamar [E] | Estimasi | Manajer proyek | Modernpreneur v12 |
 | 21 Desember 2026 | Honor narasumber kelas berbayar bagi hasil | 1.000.000 per jam mengajar, standar bagian 4A | Bagian 4A | Kelas online 1,5 jam, kelas offline 6 jam | Modernpreneur v12 |
+| 21 Desember 2026 | Jasa pengelolaan penyelenggara, tarif paruh waktu dan tenaga lepas | Admin paruh waktu 1.000.000 per 3 minggu atau 1.500.000 per bulan, desain promosi 750.000 - 1.000.000 per paket, pengelolaan iklan 500.000 per kelas online atau 1.500.000 per bulan, operator Zoom 500.000 per sesi, koordinator acara 3.000.000 per acara, desain buku kerja dan alat kerja 2.500.000 [E] | Estimasi | Kelas online 60 dan 40 peserta, kelas offline 30 peserta | Modernpreneur v13 |
 
 ## 9. Sumber
 
