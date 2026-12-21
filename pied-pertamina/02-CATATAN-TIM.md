@@ -100,7 +100,7 @@ Permintaan (kutipan, tidak diubah):
 
 Contoh: "Lampiran II Contoh Bingkai Artefak Pembelajaran" (kolase polaroid gabungan dua kota di atas latar kertas koran). Sumber foto: PDF "Kolase Dokumentasi PIED" (3 halaman: halaman 1 dan 2 Tuban, halaman 3 Balikpapan).
 
-Foto sumber (`_build/assets/polaroid-*`) dan hasil gambar (`_build/out/*polaroid*`) tidak disimpan di repo karena memuat foto anak penerima beasiswa (lihat `.gitignore`). Untuk membuat ulang, ambil gambar dari PDF sumber dengan `pdfimages -all`, beri nama sesuai nomor di skrip (misalnya gambar ke-332 menjadi b332.jpg), lalu jalankan skrip.
+Isi tiap kolase: 20 foto kegiatan dengan ukuran berbeda, sebagian bertumpuk, ditambah 5 foto anak penerima beasiswa. Arahan tambahan (kutipan): "untuk foto yang saat event bisa dibuat sejumlah 20 buah per kegiatan ditambah foto anak anaknya, di belakangnya nanti agak sedikit tumpang tindih dengan foto lain juga gapapa".
 
 Hasil: `_build/out/kolase-polaroid-balikpapan.jpg`, `_build/out/kolase-polaroid-tuban.jpg`, dan gambar tiruan dalam pigura `_build/out/pigura-polaroid-*.jpg`.
 

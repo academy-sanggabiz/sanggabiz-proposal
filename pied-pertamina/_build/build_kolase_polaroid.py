@@ -159,27 +159,44 @@ def pita(teks, size=40):
 
 
 # ---------------------------------------------------------------- susunan per daerah
-# (berkas, x, y, w, h, miring, label, fokus vertikal, ukuran huruf label)
+# Tempat foto kegiatan pada kanvas 3000 x 2000: (x, y, lebar, tinggi, miring).
+# Urutan menentukan tumpukan: yang di bawah daftar ditempel paling atas.
+SLOT = {
+    "a1": (760, 30, 470, 380, 2.0), "a2": (1210, 50, 440, 360, -2.5), "a3": (1630, 30, 470, 380, 1.5),
+    "a4": (2080, 55, 440, 350, -2.0), "a5": (2500, 30, 470, 380, 2.5),
+    "b1": (2250, 400, 370, 300, -2.5), "b2": (2600, 410, 370, 300, 2.0),
+    "b3": (2250, 690, 370, 300, 2.0), "b4": (2600, 700, 370, 300, -2.5),
+    "b5": (2250, 980, 370, 300, -1.5), "b6": (2600, 990, 370, 300, 2.5),
+    "c1": (760, 1060, 450, 290, -3.0), "c2": (1180, 1070, 450, 290, 2.5),
+    "c3": (1610, 890, 650, 400, -2.0),
+    "k1": (30, 920, 370, 310, -3.0), "k2": (385, 925, 370, 310, 3.0),
+    "H3": (1610, 400, 650, 520, 1.5),
+    "H1": (30, 370, 730, 570, 2.0),
+    "H4": (30, 1225, 730, 745, -1.5),
+    "H2": (760, 410, 860, 680, -2.0),
+}
+
+# label per tempat: (berkas, label, fokus vertikal, ukuran huruf label)
 KOTA = {
     "tuban": {
         "folder": A / "polaroid-tuban",
         "kota": "Kabupaten Tuban",
         "tanggal": "26 November 2026",
         "seed": 26,
-        "foto": [
-            ("t018.jpg", 815, 40, 520, 380, 2.0, None, 0.5, 30),
-            ("t006.jpg", 1350, 50, 390, 370, -2.5, None, 0.4, 30),
-            ("t051.jpg", 2470, 40, 490, 380, 2.5, None, 0.4, 30),
-            ("t063.jpg", 2465, 425, 490, 380, -2.0, None, 0.4, 30),
-            ("t024.jpg", 2470, 815, 490, 380, 1.5, None, 0.3, 30),
-            ("t045.jpg", 1760, 40, 700, 560, -1.5, "Sesi Studi Kasus", 0.35, 32),
-            ("t054.jpg", 1760, 615, 700, 590, 2.0, "Sesi Materi: Integrasi PPI dan MoSI-Edu dalam Pembelajaran Adaptif", 0.35, 27),
-            ("t075.jpg", 425, 990, 375, 330, 3.0, None, 0.35, 30),
-            ("t009.jpg", 40, 995, 390, 330, -3.0, None, 0.4, 30),
-            ("t160.jpg", 40, 375, 760, 610, 2.0, "Plt. Kepala Dinas Pendidikan dan Kebudayaan Kabupaten Tuban", 0.6, 31),
-            ("t066.jpg", 40, 1335, 760, 630, -1.5, "Sesi Diskusi dan Tanya Jawab", 0.4, 32),
-            ("t030.jpg", 805, 430, 950, 770, -2.0, "Perwakilan Fuel Terminal Manager Tuban", 0.4, 38),
-        ],
+        "isi": {
+            "a1": ("t018.jpg", None, 0.5, 26), "a2": ("t006.jpg", None, 0.4, 26), "a3": ("t003.jpg", None, 0.5, 26),
+            "a4": ("t015.jpg", None, 0.35, 26), "a5": ("t051.jpg", None, 0.4, 26),
+            "b1": ("t063.jpg", None, 0.35, 26), "b2": ("t024.jpg", None, 0.3, 26),
+            "b3": ("t075.jpg", None, 0.4, 26), "b4": ("t078.jpg", None, 0.35, 26),
+            "b5": ("t163.jpg", None, 0.35, 26), "b6": ("t057.jpg", None, 0.4, 26),
+            "c1": ("t033.jpg", None, 0.45, 26), "c2": ("t036.jpg", None, 0.45, 26),
+            "c3": ("t045.jpg", "Sesi Studi Kasus", 0.4, 26),
+            "k1": ("t009.jpg", None, 0.4, 26), "k2": ("t072.jpg", None, 0.35, 26),
+            "H3": ("t054.jpg", "Sesi Materi: Integrasi PPI dan MoSI-Edu dalam Pembelajaran Adaptif", 0.35, 25),
+            "H1": ("t160.jpg", "Plt. Kepala Dinas Pendidikan dan Kebudayaan Kabupaten Tuban", 0.6, 30),
+            "H4": ("t066.jpg", "Sesi Diskusi dan Tanya Jawab", 0.4, 32),
+            "H2": ("t030.jpg", "Perwakilan Fuel Terminal Manager Tuban", 0.4, 36),
+        },
         "anak": ["t090.jpg", "t111.jpg", "t120.jpg", "t154.jpg", "t166.jpg"],
     },
     "balikpapan": {
@@ -187,19 +204,20 @@ KOTA = {
         "kota": "Kota Balikpapan",
         "tanggal": "13 November 2026",
         "seed": 13,
-        "foto": [
-            ("b320.jpg", 2470, 40, 490, 380, 2.5, None, 0.45, 30),
-            ("b371.jpg", 2465, 425, 490, 380, -2.0, None, 0.45, 30),
-            ("b365.jpg", 2470, 815, 490, 380, 1.5, "Sesi Diskusi", 0.4, 26),
-            ("b304.jpg", 40, 1030, 390, 320, -3.0, None, 0.4, 30),
-            ("b323.jpg", 425, 1025, 375, 320, 3.0, "Pembukaan oleh MC", 0.35, 24),
-            ("b329.jpg", 1760, 40, 700, 560, -1.5, "Perwakilan Pertamina Foundation", 0.3, 31),
-            ("b353.jpg", 1760, 615, 700, 590, 2.0, "Materi 2: MoSI-Edu R2, dari Respons Sensori menuju Kesiapan Belajar", 0.3, 27),
-            ("b341.jpg", 40, 1365, 760, 600, -1.5, "Materi 1: Program Pembelajaran Individual", 0.3, 30),
-            ("b332.jpg", 40, 375, 760, 650, 2.0, "Ketua Tim Kurikulum dan Pembelajaran Bidang Pembinaan Sekolah Dasar Kota Balikpapan", 0.3, 28),
-            ("b338.jpg", 815, 40, 930, 600, 1.5, "Foto Bersama Peserta dan Tamu Undangan", 0.5, 32),
-            ("b347.jpg", 805, 650, 950, 600, -2.0, "Manager Communication & Relation PT Pertamina Patra Niaga Region 6 Kalimantan", 0.25, 30),
-        ],
+        "isi": {
+            "a1": ("b304.jpg", None, 0.4, 26), "a2": ("b310.jpg", None, 0.4, 26), "a3": ("b320.jpg", None, 0.45, 26),
+            "a4": ("b335.jpg", None, 0.4, 26), "a5": ("b326.jpg", None, 0.45, 26),
+            "b1": ("b323.jpg", None, 0.35, 26), "b2": ("b356.jpg", None, 0.3, 26),
+            "b3": ("b362.jpg", None, 0.35, 26), "b4": ("b368.jpg", None, 0.35, 26),
+            "b5": ("b374.jpg", None, 0.35, 26), "b6": ("b377.jpg", None, 0.4, 26),
+            "c1": ("b359.jpg", None, 0.45, 26), "c2": ("b386.jpg", None, 0.4, 26),
+            "c3": ("b353.jpg", "Materi 2: MoSI-Edu R2, dari Respons Sensori menuju Kesiapan Belajar", 0.3, 23),
+            "k1": ("b329.jpg", "Perwakilan Pertamina Foundation", 0.3, 21), "k2": ("b365.jpg", None, 0.4, 26),
+            "H3": ("b338.jpg", "Foto Bersama Peserta dan Tamu Undangan", 0.5, 27),
+            "H1": ("b332.jpg", "Ketua Tim Kurikulum dan Pembelajaran Bidang Pembinaan Sekolah Dasar Kota Balikpapan", 0.3, 27),
+            "H4": ("b341.jpg", "Materi 1: Program Pembelajaran Individual", 0.3, 31),
+            "H2": ("b347.jpg", "Manager Communication & Relation PT Pertamina Patra Niaga Region 6 Kalimantan", 0.25, 30),
+        },
         "anak": ["b392.jpg", "b404.jpg", "b398.jpg", "b416.jpg", "b425.jpg"],
     },
 }
@@ -209,20 +227,21 @@ def kolase(key):
     k = KOTA[key]
     rnd = random.Random(k["seed"])
     kanvas = latar(k["seed"]).convert("RGBA")
-    for f, x, y, w, h, rot, cap, fy, fs in k["foto"]:
+    for nama, (x, y, w, h, rot) in SLOT.items():
+        f, cap, fy, fs = k["isi"][nama]
         tempel(kanvas, polaroid(k["folder"] / f, w, h, cap, fy, fs), x, y, rot)
 
     # foto anak penerima beasiswa: satu baris di kanan bawah
-    x0, x1, y0 = 815, 2960, 1290
+    x0, x1, y0 = 765, 2975, 1335
     n = len(k["anak"])
     cw = (x1 - x0) / n
     for i, f in enumerate(k["anak"]):
         rot = rnd.choice([-3.0, -2.0, 2.0, 3.0])
-        tempel(kanvas, polaroid(k["folder"] / f, cw - 20, 680, None, 0.3), x0 + i * cw + 10, y0 + rnd.randint(-10, 10), rot)
+        tempel(kanvas, polaroid(k["folder"] / f, cw - 16, 630, None, 0.3), x0 + i * cw + 8, y0 + rnd.randint(-10, 10), rot)
     p = pita("Penerima Beasiswa Sobat Istimewa", 40)
-    tempel(kanvas, p, (x0 + x1) / 2 - p.width / S / 2, y0 - 55, 1.0)
+    tempel(kanvas, p, (x0 + x1) / 2 - p.width / S / 2, y0 - 50, 1.0)
 
-    tempel(kanvas, kartu_judul(k["kota"], k["tanggal"]), 55, 45, -3.0)
+    tempel(kanvas, kartu_judul(k["kota"], k["tanggal"]), 45, 40, -3.0)
 
     hasil = kanvas.convert("RGB")
     akhiran = "-cetak" if CETAK else ""
