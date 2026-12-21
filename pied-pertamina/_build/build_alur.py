@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Gambar alur kerja empat tahap untuk proposal. Jalankan: python3 -I pied-pertamina/_build/build_alur.py"""
+"""Gambar alur kerja empat tahap untuk proposal.
+
+Jalankan: python3 -I pied-pertamina/_build/build_alur.py            (warna laporan, dipakai v1)
+          python3 -I pied-pertamina/_build/build_alur.py --compro   (navy dan kuning compro, dipakai v2)
+"""
+import sys
 from pathlib import Path
 from PIL import Image, ImageDraw, ImageFont
 
@@ -15,6 +20,9 @@ def f(w, s):
 
 
 NAVY, BLUE, CYAN, LIGHT, INK, MUTED = (27, 79, 121), (16, 92, 140), (52, 189, 207), (234, 242, 249), (29, 29, 31), (92, 95, 102)
+COMPRO = "--compro" in sys.argv
+if COMPRO:
+    NAVY, BLUE, CYAN, LIGHT = (11, 57, 109), (11, 57, 109), (255, 192, 12), (238, 243, 249)
 
 TAHAP = [
     ("1", "Desain", "Minggu 1", [["Pilih foto terbaik", "tiap kota"], ["Susun kolase", "60 x 40 cm"], ["Persetujuan Pertamina", "Foundation"]], "2 desain kolase"),
@@ -33,7 +41,7 @@ for i, (n, judul, waktu, isi, hasil) in enumerate(TAHAP):
     d.rounded_rectangle([x, top, x + bw, top + 170], 28, fill=NAVY)
     d.rectangle([x, top + 120, x + bw, top + 170], fill=NAVY)
     d.ellipse([x + 30, top + 40, x + 120, top + 130], fill=CYAN)
-    d.text((x + 75, top + 85), n, font=f("ExtraBold", 50), fill="white", anchor="mm")
+    d.text((x + 75, top + 85), n, font=f("ExtraBold", 50), fill=(NAVY if COMPRO else "white"), anchor="mm")
     fs = 42
     while d.textlength(judul, font=f("Bold", fs)) > bw - 170:
         fs -= 2
@@ -52,5 +60,5 @@ for i, (n, judul, waktu, isi, hasil) in enumerate(TAHAP):
         ax = x + bw + 6
         d.polygon([(ax, H // 2 - 26), (ax + 28, H // 2), (ax, H // 2 + 26)], fill=CYAN)
     x += bw + gap
-im.save(OUT / "alur-kerja.png")
+im.save(OUT / ("alur-kerja-compro.png" if COMPRO else "alur-kerja.png"))
 print("selesai")

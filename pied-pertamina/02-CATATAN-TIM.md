@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal: `proposal/v1 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v2 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 tetap disimpan sebagai arsip.
+
+v2 dibuat atas permintaan "coba buatkan proposalnya dengan bentuk kaya gini aja" (21 Desember 2026), dengan contoh proposal EO Workshop Pembelajaran Berdiferensiasi SLB dan SD Balikpapan v3. Isi dan angka sama dengan v1. Perubahannya: sampul navy dengan tiga angka kunci, bab Pendahuluan dengan tujuan, indikator keberhasilan, dan profil Sanggabiz, tabel sekolah Tuban dengan jenjang dan jumlah murid penerima, jadwal serah terima per sekolah, dan tabel anggaran berkode dengan kolom volume, frekuensi, dan subtotal per kelompok.
 
 ## 1. Permintaan (kutipan, tidak diubah)
 
@@ -80,7 +82,11 @@ Jumlah hari antar: Balikpapan 18 sekolah dalam kota, sekitar 9 sekolah per hari,
 ```bash
 python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_alur.py
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js
+python3 -I pied-pertamina/_build/build_alur.py --compro
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v2
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v1.js  # v1, arsip
 ```
+
+Pratinjau v2 di LibreOffice butuh huruf Montserrat terpasang (salin `tanoto/fonts/*.ttf` ke `~/.fonts`). Di Word huruf pengganti dipakai bila Montserrat tidak ada.
 
 Untuk berkas cetak sebenarnya, ganti foto di `_build/assets/foto-*` dengan foto asli resolusi penuh, lalu ubah ukuran kanvas di `build_kolase.py` menjadi 7087 x 4724 px (60 x 40 cm pada 300 dpi). Semua ukuran huruf dan jarak perlu dikali 2,36.

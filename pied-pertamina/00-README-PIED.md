@@ -6,7 +6,7 @@ Dibuat 18 Desember 2026. Klien: Pertamina Foundation. Lanjutan dari dua kegiatan
 
 Pekerjaan: satu kolase foto kegiatan 60 x 40 cm dalam pigura list aluminium silver berkaca dengan gantungan, untuk setiap sekolah yang anak didiknya menerima Beasiswa Sobat Istimewa. 18 sekolah di Balikpapan (nama menyusul) dan 21 sekolah di Tuban.
 
-Status: **draf v1, belum dikirim.** Isian tim ada di `02-CATATAN-TIM.md` bagian 3. Harga cetak dan pigura belum punya penawaran vendor.
+Status: **draf v2, belum dikirim.** v2 mengikuti bentuk proposal EO Workshop Pembelajaran Berdiferensiasi SLB dan SD Balikpapan (v3): sampul navy, huruf Montserrat, satu bab per halaman, dan tabel anggaran berkode. v1 berbentuk laporan dan tetap disimpan. Isian tim ada di `02-CATATAN-TIM.md` bagian 3. Harga cetak dan pigura belum punya penawaran vendor.
 
 Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Balikpapan). Jangan mencampur aset dan angka.
 
@@ -17,7 +17,8 @@ Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Bali
 | `02-CATATAN-TIM.md` | **Mulai dari sini.** Permintaan asli, keputusan, isian tim, hitungan anggaran, daftar cek klaim |
 | `proposal/` | Proposal docx A4 portrait. Pakai berkas berawalan versi terbaru |
 | `_build/build_kolase.py` | Membuat contoh desain kolase per kota dan gambar tiruannya di dalam pigura |
-| `_build/build_alur.py` | Gambar alur empat tahap |
-| `_build/build_proposal.js` | Membuat proposal docx |
+| `_build/build_alur.py` | Gambar alur empat tahap. Dengan `--compro` memakai warna navy dan kuning untuk v2 |
+| `_build/build_proposal.js` | Membuat proposal v2 |
+| `_build/build_proposal_v1.js` | Arsip skrip proposal v1 bentuk laporan |
 | `_build/assets/` | Logo Sanggabiz dan foto kegiatan yang diambil dari laporan PDF (resolusi rendah) |
-| `_build/out/` | Hasil gambar: `kolase-*.jpg`, `pigura-*.jpg`, `alur-kerja.png` |
+| `_build/out/` | Hasil gambar: `kolase-*.jpg`, `pigura-*.jpg`, `alur-kerja.png`, `alur-kerja-compro.png` |
