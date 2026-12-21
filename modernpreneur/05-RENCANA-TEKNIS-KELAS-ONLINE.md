@@ -4,6 +4,8 @@ Disusun 18 Desember 2026 sebagai dokumen kerja tim (sudut pandang manajer proyek
 
 Dokumen ini untuk internal. Angka uang tidak ditulis di sini. Harga tiket, iklan, dan bagi hasil tetap mengikuti hitungan v8 sampai dibahas ulang dengan Mas Putra (lihat `STANDAR-PROPOSAL-KERJA-SAMA-KELAS.md` bagian 1).
 
+Pembaruan 21 Desember 2026: tim menyepakati dua kelas online lalu satu kelas offline. Kelas offline dibuat sehari penuh ditambah grup pendampingan 14 hari dan satu sesi tindak lanjut lewat Zoom, tanpa coaching berbayar. Harga, honor, dan pembagian laba ada di proposal v12 dan `04-CATATAN-TIM.md` bagian 19. Bila dokumen ini berbeda dengan v12, v12 yang berlaku.
+
 Riwayat: versi pertama 18 Desember 2026. Di hari yang sama diperbarui setelah tim memberi konsep produk offline (bagian 2). Perubahan dicatat di `04-CATATAN-TIM.md` bagian 17 dan 18.
 
 ## 1. Rekomendasi singkat

@@ -366,3 +366,61 @@ Tafsiran Claude yang perlu dicek:
 1. Sasaran "menjadi coach atau trainer" membuat kelas coach dan trainer 2 - 3 hari (tabel 1b `03-RISET-PASAR-OFFLINE.md`) menjadi pembanding harga yang setara. Ini mengubah catatan v4 (bagian 9 butir 2), yang menilai kelas untuk menjadi coach bukan pembanding. Catatan v4 tetap benar untuk program coaching Mas Putra, tetapi untuk kelas offline baru ini pembandingnya berubah. Harga kelas offline di v8 perlu dihitung ulang saat proposal lengkap disusun.
 2. Pembeda dari kelas coach dan trainer lain: mereka mengajarkan cara melatih dan memberi sertifikat, kelas ini mengajarkan cara mengemas, menjual, dan menjalankan jasanya secara digital.
 3. Proposal v8 dan konsep v11 masih menulis isi workshop sebagai menguji penawaran jasa. Bila dipakai lagi, sesuaikan dengan lima tahap ini.
+
+## 19. Proposal v12: dua kelas online dan satu kelas offline, Sanggabiz sebagai penyelenggara (21 Desember 2026)
+
+Permintaan tim (kutipan, tidak diubah):
+
+> Saya sepakat dengan 2 kelas online baru 1 kelas offline. Bantu saya menyusun proposalnya yang menarik. Nah di pertemuan meeting ke 2 ini sudah ada usulan terkait hitungan keuangan, Saya ingin kamu bantu saya menjadi EO yang handal. Hitungkan juga harga kelas online 1, Kelas online 2 dan harga offline dengan perkiraan rate jakarta. Hitungkan skema pembayaran mas putra sebagai narasumber dan pembagian profit Sanggabiz 60:40 Modernpreneur
+
+Hasil: `proposal/v12 Proposal Program Modernpreneur 2027 - Dua Kelas Online dan Satu Kelas Offline.docx`, 17 halaman, dibuat oleh `_build/build_proposal.js`. Arsip skrip v8: `_build/build_proposal_v8.js`. Visual baru di `visual.js` (`alurTigaKelas`, `aliranUang`, `hasilDuaPihak`), keluaran di `_build/visual-v12/`. Pratinjau di `preview/`.
+
+Skema yang dipakai (tafsiran Claude atas "pembagian profit Sanggabiz 60:40 Modernpreneur", perlu dikonfirmasi):
+1. Sanggabiz penyelenggara. Uang tiket masuk ke rekening Sanggabiz. Ini berbeda dari v8 (rekening Modernpreneur).
+2. Laba program = uang tiket - biaya platform 3,5 persen - honor Mas Putra - biaya ke pihak lain. Laba dibagi 60 Sanggabiz, 40 Modernpreneur, per kelas.
+3. Tim inti Sanggabiz tidak dibebankan ke program. Dibayar dari bagian 60 persen.
+4. Rugi satu kelas ditanggung Sanggabiz dulu, lalu dikurangkan dari laba kelas berikutnya. Sisa rugi di akhir ditanggung Sanggabiz.
+5. Fee 10 persen (`ARAHAN-PRIYO.md`) tidak dipakai karena tidak ada tagihan ke klien. Keuntungan Sanggabiz datang dari bagian 60 persen. Perlu persetujuan Pak Priyo atau pimpinan.
+6. Kelas offline sehari penuh ditambah grup pendampingan 14 hari dan satu sesi tindak lanjut 60 menit lewat Zoom (Selasa 4 Mei 2027). Coaching berbayar di v8 tidak lagi masuk hitungan.
+
+Harga (tafsiran Claude, perkiraan rate Jakarta):
+
+| Kelas | Harga awal | Harga normal | Dasar |
+|---|---|---|---|
+| Kelas online 1 | Rp 99.000 | Rp 149.000 | Sama dengan v8. Satu Persen kelas online mulai Rp 125.000 |
+| Kelas online 2 | Rp 149.000 | Rp 199.000 | Masih di rentang webinar dan seminar Rp 100.000 - 350.000 |
+| Kelas offline | Rp 1.750.000 | Rp 2.250.000 | Kelas coach dan trainer Jakarta sekitar Rp 1,2 - 2 juta per hari (NCA, Infojasa, Certrova). Personal branding 8 jam Rp 3,5 - 4 juta (SITRA ITS). Sehari penuh Rp 6,9 juta (Uma Hapsari) |
+
+Honor Mas Putra: Rp 1.000.000 per jam mengajar (`STANDAR-HARGA.md` 4A, standar). Kelas online Rp 1.500.000 (1,5 jam). Kelas offline Rp 6.000.000 (6 jam) dan sesi tindak lanjut Rp 1.000.000. Total Rp 10.000.000. Dibayar H+3, berapa pun jumlah peserta.
+
+Hitungan v12 (dari `_build/build_proposal.js`):
+
+| Skenario | Pembeli K1 / K2 / offline | Laba program | Modernpreneur (honor dan 40 persen) | Sanggabiz 60 persen | Sanggabiz dikurangi tim inti tarif penuh |
+|---|---|---|---|---|---|
+| Berhenti setelah kelas online 1 | 40 / 0 / 0 | 1.786.400 | 2.214.560 | 1.071.840 | -9.228.160 |
+| Dua kelas online saja | 120 / 80 / 0 | 20.892.000 | 11.356.800 | 12.535.200 | -5.764.800 |
+| Batas bawah offline | 120 / 80 / 20 | 27.722.000 | 21.088.800 | 16.633.200 | -19.566.800 |
+| Dasar | 120 / 80 / 30 | 41.392.000 | 26.556.800 | 24.835.200 | -11.364.800 |
+| Optimis | 200 / 130 / 40 | 72.130.300 | 38.852.120 | 43.278.180 | 7.078.180 |
+| Kelas online 1 sepi | 15 / 0 / 0 | -1.205.100 | 1.500.000 | -1.205.100 | -11.505.100 |
+
+Titik impas (seluruh biaya program termasuk honor): kelas online 1 26 pembeli, kelas online 2 18 pembeli, kelas offline 16 peserta. Biaya kelas offline pada 30 peserta: Rp 30.400.000 ke pihak lain dan Rp 7.000.000 honor.
+
+Tim inti Sanggabiz pada tarif standar: kelas online 1 Rp 10.300.000, kelas online 2 Rp 8.000.000, kelas offline Rp 17.900.000, total Rp 36.200.000. Angka ini ditulis di proposal Bab 4.4 untuk menunjukkan apa yang dibiayai dari 60 persen.
+
+Temuan untuk pimpinan Sanggabiz:
+1. Pada skenario dasar, bagian 60 persen (Rp 24,8 juta) belum menutup tim inti pada tarif penuh (Rp 36,2 juta). Selisihnya sekitar Rp 11,4 juta. Baru tertutup di skenario optimis. Biaya riil lebih rendah bila tim sudah digaji tetap. [ISI TIM: biaya riil tim internal per orang-bulan]
+2. Pada skenario dasar Modernpreneur menerima sedikit lebih banyak dari Sanggabiz (Rp 26,6 juta dan Rp 24,8 juta) karena honor dibayar sebelum laba dibagi. Bila ingin berimbang, pilihannya: honor online diserap ke bagian laba, harga normal offline Rp 2.500.000, atau kapasitas offline dinaikkan ke 50.
+3. Risiko uang tunai Sanggabiz kecil di kelas online (uji iklan Rp 500.000 dan honor Rp 1.500.000 per kelas), dan baru besar setelah titik keputusan 2 Maret (uang muka tempat).
+4. Penjualan program lanjutan Modernpreneur ke alumni sengaja ditulis "dibahas terpisah". Belum diputuskan apakah Sanggabiz meminta bagian.
+
+Angka baru yang belum dicek vendor [E]: tambahan kapasitas Zoom Rp 900.000 per bulan, modem dan kuota cadangan Rp 350.000, terminal listrik Rp 300.000, kereta Yogyakarta - Jakarta pulang pergi Rp 1.000.000, menginap Rp 600.000. Paket meeting sehari penuh Rp 380.000 adalah angka atas pembanding Sofyan Tebet Rp 350.000 dan Azka Rp 380.000 [P], dipilih untuk menampung pajak dan servis.
+
+Yang perlu dicek sebelum kirim:
+1. Persetujuan pimpinan atas skema penyelenggara, tidak memakai fee 10 persen, dan rugi ditanggung Sanggabiz.
+2. Status PKP Sanggabiz dan perlakuan PPN atas tiket kelas.
+3. Bentuk usaha Modernpreneur untuk pajak bagian laba.
+4. Apakah manajer proyek perlu datang dari Yogyakarta atau ada tim di Jakarta.
+5. Penawaran tertulis Sofyan Hotel Tebet, termasuk uji internet dan colokan.
+6. Batas pengalaman kerja tiga tahun untuk syarat peserta.
+7. Jam kelas online 2: Sabtu 16.00 WIB masih usulan sampai survei kelas online 1.
