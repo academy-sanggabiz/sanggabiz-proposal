@@ -15,12 +15,14 @@ from pptx.oxml.ns import qn
 from pptx.util import Inches, Pt
 from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN
+from pptx.enum.shapes import MSO_SHAPE
+from pptx.enum.dml import MSO_LINE
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-rujukan.pptx")
 ASSET = os.path.join(ROOT, "resinda-group", "_build", "assets")
 OUT = os.path.join(ROOT, "resinda-group", "proposal",
-                   "v1 Proposal Internalisasi Core Values - Resinda Group.pptx")
+                   "v4 Proposal Internalisasi Core Values - Resinda Group.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -208,6 +210,25 @@ def cards(judul, sub, isi, catatan):
     return s
 
 
+GAMBAR = {"Susun Arah": "susun-arah.jpg", "Pipa Estafet": "pipa-estafet.jpg", "Menara Gelas": "menara-gelas.jpg",
+          "Layani Tamu": "layani-tamu.jpg", "Galeri Komitmen": "galeri-komitmen.jpg",
+          "Deklarasi Unit": "deklarasi-unit.jpg"}
+
+
+def permainan(judul, sub_, daftar):
+    """Tiga kartu permainan: nama, cara main, dan gambar ilustrasi."""
+    s = new_slide(R_DIDAPAT, upto=CHROME)
+    header(s, judul, sub_)
+    for k, (nama, cara, makna, _) in enumerate(daftar):
+        x = 0.67 + k * 4.06
+        text(s, x, 1.82, 3.88, 0.3, nama, 14, "13314F", True, "Montserrat")
+        text(s, x, 2.15, 3.88, 0.62, cara, 10.5, "222222")
+        text(s, x, 2.80, 3.88, 0.42, makna, 10, "15908F", True)
+        s.shapes.add_picture(os.path.join(ROOT, "resinda-group", "aset", "gambar-permainan", GAMBAR[nama]),
+                             Inches(x), Inches(3.35), Inches(3.88), Inches(2.91))
+    text(s, 0.67, 6.42, 12.0, 0.25, "Gambar ilustrasi buatan AI, bukan foto kegiatan atau foto lokasi.", 9, "777777")
+
+
 # ---------------- 1. sampul
 s = prs.slides.add_slide(prs.slide_layouts[6])
 for i, sh in enumerate(R_RUNDOWN.shapes):
@@ -230,14 +251,14 @@ cards("YANG KAMI PAHAMI DARI KEBUTUHAN RESINDA",
                        "Peserta mencobanya lewat permainan dan simulasi"]),
        ("Berkomitmen", ["Tiap unit kerja menyepakati perilaku yang dijalankan",
                         "Tiap peserta membawa pulang satu komitmen pribadi",
-                        "Atasan mengecek kemajuannya setelah 30 hari"])],
+                        "Komitmen dibacakan di depan pimpinan"])],
       ["Tujuan akhirnya: ",
        "karyawan menerapkan value dalam pekerjaan sehari-hari. Karena itu sebagian besar waktu dipakai untuk "
        "mencoba, berdiskusi, dan menyepakati, dengan paparan singkat di awal."])
 
 # ---------------- 3. alur
 cards("ALUR PROGRAM",
-      "Persiapan, dua hari acara, lalu pengecekan 30 hari.",
+      "Persiapan, dua hari pelatihan, dan hasil yang dibawa pulang.",
       [("Sebelum acara", ["Kami mempelajari visi, misi, dan value tiap unit",
                           "Obrolan singkat dengan wakil tiap unit untuk mengumpulkan kejadian kerja nyata",
                           "Permainan dan simulasi disusun dari bahan itu",
@@ -246,12 +267,12 @@ cards("ALUR PROGRAM",
                            "Hari 2: mempraktikkan lewat simulasi kerja",
                            "Kelompok Hari 1 dicampur antar unit",
                            "Hari 2 siang peserta duduk per unit untuk membuat komitmen"]),
-       ("30 hari sesudahnya", ["Atasan membahas komitmen bersama tim di rapat singkat",
-                               "Peserta menandai kartu komitmennya tiap minggu",
-                               "Kami mengumpulkan kabar lewat formulir singkat",
-                               "Kami menyerahkan laporan kepada Resinda"])],
-      ["Batas yang perlu kami sampaikan. ",
-       "Dua hari acara membuka jalan. Kebiasaan baru terbentuk bila atasan ikut memberi contoh dan mengingatkan."])
+       ("Setelah pelatihan", ["Peserta membawa pulang modul ringkas dan kartu saku",
+                              "Tiap unit punya daftar perilaku dan lembar komitmen",
+                              "Resinda menerima foto dan video kegiatan",
+                              "Kami menyerahkan laporan pelatihan kepada Resinda"])],
+      ["Peran atasan. ",
+       "Perilaku yang disepakati lebih mudah dijalankan bila atasan ikut memberi contoh."])
 
 
 def rundown(judul, sub, gambaran, angka, rows):
@@ -308,12 +329,28 @@ modul("SILABUS PELATIHAN: MODUL 1 DAN 2", [
      "Peserta bisa menceritakan arah perusahaan dengan bahasa sendiri."),
     ("Modul 2", "Jelajah Core Values", "11.00 - 15.00 WIB",
      ["Arti tiap Core Value", "Contoh perilaku yang sesuai dan yang bertentangan", "Value yang sama di unit yang berbeda"],
-     ["Kelompok berpindah dari pos ke pos, satu pos satu value.",
+     ["Kelompok berpindah dari pos ke pos, satu pos satu value. Contoh pos: Pipa Estafet dan Menara Gelas.",
       "Di tiap pos ada tantangan fisik atau teka-teki yang hanya selesai bila value itu dijalankan.",
       "Sesudahnya fasilitator bertanya: kapan hal ini terjadi di tempat kerja?",
       "Kelompok menempel satu contoh perilaku di papan pos."],
      "Perlengkapan permainan, kartu kasus, stiker", "Permainan luar dan dalam ruang",
      "Kumpulan contoh perilaku untuk setiap value, dibawa ke Hari 2."),
+])
+
+permainan("GAMBARAN PERMAINAN HARI 1", "Contoh permainan. Pasangan permainan dan value ditentukan setelah value resmi kami terima.", [
+    ("Susun Arah", "Potongan kalimat visi dan misi disebar. Kelompok mencari, menyusun, lalu menjelaskan artinya.",
+     "Yang terasa: tiap orang memegang satu potongan arah.",
+     "Adegan: sekitar 10 peserta berdiri mengelilingi meja panjang di ballroom, bersama-sama menyusun potongan "
+     "karton besar berwarna seperti puzzle, satu orang menunjuk potongan yang pas, kelompok lain terlihat di latar."),
+    ("Pipa Estafet", "Bola kecil dialirkan lewat potongan pipa setengah lingkaran yang dipegang tiap orang sampai masuk ember.",
+     "Yang terasa: satu orang lengah, hasil satu tim gagal.",
+     "Adegan: di taman hotel, barisan 10 peserta masing-masing memegang potongan pipa PVC terbelah yang "
+     "disambung berurutan, sebutir bola kecil menggelinding di dalamnya, ember di ujung barisan, peserta paling "
+     "belakang berlari pindah ke depan."),
+    ("Menara Gelas", "Gelas ditumpuk menjadi menara memakai karet bertali. Tangan tidak boleh menyentuh gelas.",
+     "Yang terasa: harus saling memberi aba-aba dan sabar.",
+     "Adegan: empat peserta menarik tali yang terikat pada satu karet gelang untuk mengangkat gelas plastik "
+     "dan menumpuknya menjadi piramida di atas meja, rekan satu kelompok memberi semangat di sekeliling."),
 ])
 
 # ---------------- 6-7. hari 2
@@ -322,7 +359,7 @@ rundown("SILABUS HARI 2: MENERAPKAN DAN BERKOMITMEN",
         "Peserta mencoba value pada kejadian kerja yang akrab, lalu tiap unit menyepakati apa yang akan dijalankan.",
         [("Pagi", "SIMULASI", "Kejadian nyata dari pekerjaan tiap unit dimainkan ulang."),
          ("Siang", "PER UNIT", "Tim duduk bersama atasannya untuk bersepakat."),
-         ("30 hari", "TINDAK LANJUT", "Komitmen dicek kembali sebulan sesudah acara.")],
+         ("Akhir", "KOMITMEN UNIT", "Tiap unit membawa pulang kesepakatannya.")],
         [("09.00 - 09.30", "Pemanasan", "Permainan singkat yang mengulang value dari Hari 1."),
          ("09.30 - 10.30", "Modul 3. Value di meja kerja (bagian 1)", "Simulasi kejadian kerja: tamu, pengunjung, penghuni, rekan tim."),
          ("10.30 - 10.45", "Rehat", ""),
@@ -341,14 +378,29 @@ modul("SILABUS PELATIHAN: MODUL 3 DAN 4", [
      "Kartu kejadian, atribut peran, pengatur waktu", "Bermain peran, diskusi",
      "Peserta pernah mempraktikkan perilaku yang diharapkan."),
     ("Modul 4", "Sepakat dan berkomitmen", "13.00 - 14.45 WIB",
-     ["Memilih perilaku yang paling berpengaruh di unitnya", "Menulis komitmen yang bisa dicek", "Cara saling mengingatkan"],
+     ["Memilih perilaku yang paling berpengaruh di unitnya", "Menulis komitmen yang jelas", "Cara saling mengingatkan"],
      ["Peserta duduk per unit kerja bersama atasannya.",
       "Unit memilih tiga perilaku dari hasil dua hari.",
-      "Unit menentukan kapan perilaku itu dicek dan oleh siapa.",
       "Tiap orang mengisi kartu komitmen pribadi.",
       "Hasil ditempel dan dikunjungi unit lain."],
      "Kertas plano, spidol, kartu komitmen", "Diskusi kelompok, pameran karya",
      "Lembar komitmen unit dan kartu komitmen tiap peserta."),
+])
+
+permainan("GAMBARAN KEGIATAN HARI 2", "Dari kejadian kerja sampai kesepakatan tiap unit.", [
+    ("Layani Tamu", "Satu orang menjadi tamu atau penghuni yang mengeluh, satu melayani, sisanya mengamati.",
+     "Yang terasa: value diuji saat situasinya tidak enak.",
+     "Adegan: bermain peran di ruang pelatihan hotel, satu peserta berperan sebagai tamu dengan koper yang "
+     "tampak kecewa, satu peserta melayani di meja resepsionis tiruan sambil mendengarkan, delapan rekan "
+     "duduk setengah lingkaran mengamati dan mencatat."),
+    ("Galeri Komitmen", "Tiap unit menempel perilaku pilihannya di kertas besar. Unit lain berkeliling dan memberi masukan.",
+     "Yang terasa: unit lain tahu apa yang kita janjikan.",
+     "Adegan: lembar kertas plano penuh catatan tempel warna-warni digantung di dinding ballroom, kelompok "
+     "peserta berkeliling membaca, menunjuk, dan menempel catatan baru."),
+    ("Deklarasi Unit", "Perwakilan tiap unit membacakan komitmen di depan pimpinan dan semua peserta.",
+     "Yang terasa: komitmen disaksikan bersama.",
+     "Adegan: tiga perwakilan peserta berdiri di panggung ballroom membacakan selembar komitmen dengan mikrofon, "
+     "pimpinan perusahaan berbatik berdiri di samping, sekitar 200 peserta bertepuk tangan."),
 ])
 
 # ---------------- 8. yang didapat
@@ -361,11 +413,11 @@ cards("YANG DIDAPAT RESINDA GROUP",
        ("Untuk pimpinan dan atasan", ["Daftar perilaku per value untuk tiap unit",
                                       "Lembar komitmen tiap unit kerja",
                                       "Foto, video sorotan, dan 5 video pendek",
-                                      "Laporan acara dan kabar 30 hari"]),
+                                      "Laporan pelatihan"]),
        ("Cara kami melihat hasilnya", ["Kuis yang sama di awal dan akhir",
                                        "Fasilitator mengamati saat simulasi",
                                        "Survei kepuasan peserta",
-                                       "Formulir singkat untuk atasan setelah 30 hari"])],
+                                       "Lembar komitmen yang disepakati tiap unit"])],
       ["Tim yang mendampingi. ",
        "Satu fasilitator utama, 10 fasilitator kelompok, dan satu pembawa acara. "
        "[ISI TIM: nama dan pengalaman fasilitator utama]"])
@@ -388,7 +440,7 @@ for n in ("Rounded Rectangle 22", "TextBox 23", "Rounded Rectangle 24", "TextBox
     sh.height = sh.height - Inches(0.3)
 set_text(find(s, "TextBox 23"), ["Apa ini", "Pengingat perilaku yang ringkas, bisa dibawa di saku atau ditaruh di meja."])
 set_text(find(s, "TextBox 25"), ["Isinya", "Value resmi Resinda dan contoh perilaku per unit."])
-set_text(find(s, "TextBox 27"), ["Dipakai di", "Modul 4 dan 30 hari sesudahnya."])
+set_text(find(s, "TextBox 27"), ["Dipakai di", "Modul 4, lalu dibawa pulang ke tempat kerja."])
 
 # ---------------- 10. anggaran
 GRUP = [
@@ -404,7 +456,7 @@ GRUP = [
                         ("Foto, video sorotan, dan 5 video pendek", 1, "paket", 4_500_000),
                         ("Transport tim ke Karawang", 28, "orang-hari", 150_000),
                         ("Kesekretariatan, kebersihan, dan P3K", 1, "paket", 750_000)]),
-    ("Sesudah acara", [("Kuis, survei, pengecekan 30 hari, dan laporan", 1, "paket", 4_500_000)]),
+    ("Evaluasi dan laporan", [("Kuis, survei, dan laporan pelatihan", 1, "paket", 3_000_000)]),
 ]
 
 
@@ -433,7 +485,7 @@ set_text(find(s, "TextBox 20"), ["Sudah termasuk",
                                  "• Seluruh tim fasilitator dan pembawa acara",
                                  "• Modul, kartu saku, dan alat permainan",
                                  "• Dokumentasi foto dan video",
-                                 "• Pengecekan 30 hari dan laporan"])
+                                 "• Kuis, survei, dan laporan pelatihan"])
 set_text(find(s, "TextBox 22"), ["Disediakan Resinda",
                                  "• Ruang, area luar, sound system, proyektor",
                                  "• Konsumsi dan akomodasi peserta serta tim"])
