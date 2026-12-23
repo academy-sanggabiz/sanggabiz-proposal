@@ -1,0 +1,58 @@
+# Catatan tim: Resinda Group, internalisasi Core Values
+
+Dibuat 23 Desember 2026. Proposal: `proposal/v1 ...pptx` dan PDF. Gaya silabus: B (slide), dipilih pengguna.
+
+## Permintaan klien (ditulis apa adanya)
+
+> - Program: Internalisasi Visi, Misi & Core Values
+> - Format: Team Building (Fun Training)
+> - Objektif:
+> 1. Memastikan seluruh karyawan memahami Visi, Misi, dan Core Values perusahaan serta masing-masing business unit
+> 2. Menerjemahkan Core Values ke dalam contoh perilaku nyata yang relevan dengan pekerjaan sehari-hari melalui aktivitas yang interaktif dan berkesan.
+> 3. Membangun keselarasan tim dan komitmen penerapan Core Values di unit kerja masing-masing.
+> - Format & Penekanan Materi: Team Building & Internalization Workshop (penekanan utama pada Core Values, proporsi aktivitas/simulasi lebih dominan dibanding teori satu arah).
+> - Profil & Jumlah Peserta: Estimasi ±200 orang (Level Manager, Supervisor, dan Staff) dari 3 unit bisnis.
+> - Rencana Tanggal & Waktu: 26–27 Januari 2027 (durasi 2 hari, estimasi pukul 09.00–16.00 WIB).
+> - Lokasi Pelaksanaan: Resinda Hotel Karawang (lokasi dan akomodasi peserta disiapkan oleh kami).
+> - Goals: krn penekanan di core value, kami harap karyawan bisa menerapkan value dalam pekerjaan sehari2
+> - Biaya: belum ada range tertentu
+
+## Daftar isian sebelum dikirim
+
+1. Nama dan pengalaman fasilitator utama.
+2. Status PKP Sanggabiz. Bila PKP, total ditambah PPN efektif 11 persen (Rp 9.123.400), menjadi Rp 92.063.400.
+3. Visi, misi, dan Core Values resmi. Situs resindaestate.com belum bisa dibuka dari sesi Claude.
+
+## Daftar cek klaim dan asumsi
+
+1. Nama unit pada kartu saku (Hotel, Mal, Perumahan) adalah contoh. Tiga unit bisnis yang ikut belum disebut klien.
+2. "Melayani dengan tulus" adalah value rekaan untuk contoh kartu.
+3. Konsumsi peserta dan tim dianggap disediakan Resinda. Klien hanya menulis lokasi dan akomodasi peserta. Bila konsumsi masuk anggaran kami, tambahkan sesuai `STANDAR-HARGA.md` bagian 4B.
+4. Penginapan tim dianggap disediakan Resinda. Perlu dikonfirmasi.
+5. Seluruh 200 orang hadir dua hari. Bila dibagi dua gelombang, rundown dan biaya berubah.
+6. Janji 5 video pendek dan pengecekan 30 hari punya baris biaya (baris 10 dan 13).
+
+## Hitungan internal
+
+Biaya langsung Rp 75.400.000. Fee 10 persen Rp 7.540.000. Total Rp 82.940.000 tanpa PPN. Per peserta Rp 414.700.
+
+| Baris | Dasar | Tingkat bukti |
+|---|---|---|
+| Manajer proyek 0,75 orang-bulan | Standar 4A. Rentang di berkas itu memakai UMK Balikpapan, UMK Karawang belum dicek | [E] |
+| Pemetaan dan modul Rp 6.000.000 | Dalam rentang 4D | [E] |
+| Pembekalan fasilitator Rp 300.000 | Batas bawah fasilitator | [E] |
+| Fasilitator utama Rp 1.000.000 per jam | Standar 4A | [R] dan [PP] |
+| Fasilitator kelompok, pembawa acara | Standar 4A | [E] |
+| Kit Rp 75.000 | Standar 4C | [PP] |
+| Perlengkapan permainan Rp 250.000 per kelompok | Belum ada acuan. Perlu penawaran | [E] |
+| Spanduk Rp 950.000 | 4E | [PP] |
+| Dokumentasi Rp 4.500.000 | Batas atas 4D karena dua hari | [E] |
+| Transport tim Rp 150.000 per orang-hari | Di luar paket 4D karena tim 14 orang. Tergantung asal tim | [E] |
+| Kesekretariatan Rp 750.000 | 4E | [PP] |
+| Evaluasi dan laporan Rp 4.500.000 | Batas atas 4D karena 200 peserta dan 3 unit | [E] |
+
+Harga untuk Karawang belum dicari. Baris [E] perlu penawaran sebelum angka dianggap final.
+
+## Catatan bentuk
+
+Contoh modul delapan bagian (`ATURAN-PROPOSAL.md` bagian 3 butir 7) belum dibuat. Proposal memakai satu contoh aset sesuai bagian 0 butir 5. Buat contoh modul setelah value resmi diterima, bila tim menginginkannya.
