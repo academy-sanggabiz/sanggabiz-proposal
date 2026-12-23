@@ -9,6 +9,7 @@ Repo ini berisi proposal dan dokumen kerja Sanggabiz.
 2c. Pengetahuan umum yang bisa dipakai lintas proposal disimpan di folder `pengetahuan/` (misalnya `pengetahuan/BISINDO-LAYANAN-KEUANGAN.md`). Baca bila proposal menyentuh topik yang sama, dan tambahkan temuan baru dengan tanggal dan sumber.
 2d. Untuk proyek yang membuka acara tatap muka berbayar bagi mitra (misalnya kreator online), baca `STANDAR-PENETRASI-OFFLINE.md`.
 2e. Untuk proposal kerja sama pembukaan kelas bersama mitra (kreator, pakar, komunitas, lembaga), ikuti `STANDAR-PROPOSAL-KERJA-SAMA-KELAS.md`: konsep tanpa angka uang lebih dulu, proposal lengkap setelah ide besar disepakati.
+2f. Proposal PPT selalu diawali slide 1 sampai 8 dari rujukan terbaru, sebelum silabus. Lihat `FORMAT-STANDAR-PROPOSAL.md` bagian "Standar proposal PPT".
 3. Sebelum commit, jalankan `python3 tools/cek-gaya.py` pada file yang ditulis atau diubah. Perbaiki semua temuan, kecuali di kutipan dan salinan sumber.
 4. Setiap proyek proposal punya foldernya sendiri (`tanoto/`, `slb-kaltim/`). Jangan mencampur aturan atau aset antarproyek.
 5. Kutipan chat dan dokumen sumber ditulis apa adanya. Tafsiran dipisah dan diberi label.

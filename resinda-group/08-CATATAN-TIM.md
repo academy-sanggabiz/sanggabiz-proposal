@@ -69,3 +69,7 @@ Semua gambar buatan AI dan diberi keterangan ilustrasi di proposal.
 | layani-tamu | Ya | Tidak ada |
 | galeri-komitmen | Ya | Tulisan di kertas tempel tidak terbaca bila diperbesar |
 | deklarasi-unit | Ya | Ruangan dan pimpinan adalah rekaan, bukan Resinda Hotel atau orang sebenarnya |
+
+## v5 (23 Desember 2026)
+
+v5 adalah berkas kiriman pengguna: slide pembuka Sanggabiz (1 sampai 8) digabung dengan isi v4 (slide 9 sampai 20). Disimpan tanpa perubahan. `tools/gabung_proposal.py` bisa membuat ulang susunan yang sama dari v4.
