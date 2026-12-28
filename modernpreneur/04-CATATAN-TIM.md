@@ -631,3 +631,42 @@ Yang perlu dicek sebelum kirim:
 2. Tarif jasa pengelolaan [E] dengan biaya riil admin dan desainer lepas Sanggabiz.
 3. Riwayat webinar Mas Putra dan jumlah pelanggan lama di Jabodetabek, untuk mencocokkan target.
 4. Isian [ISI TIM] di dokumen: PPN tiket, bentuk usaha Modernpreneur, detail ruang hotel, tanggal pertemuan kedua, kontak penanggung jawab.
+
+## 25. Hitungan ROI per event, spreadsheet v13 (28 Desember 2026)
+
+Arahan tim (kutipan, tidak diubah):
+
+> Prposal yang sudah kita rincikan sebelumnya ini saya ingin ada hitungan ROInya untuk per masing-masing eventnya. Saya berikan contoh spreadsheetnya ya, supaya kamu bisa mencontoh spreadsheet tersebut
+
+Contoh yang dipakai: "Target_Penjualan_B2C_ROI_2027" di Google Drive (hanya baca, milik tim). Bentuk yang diambil: Ringkasan, Skema ROI (No, Uraian, Cara Hitung, Target, Aktual), Asumsi, Target Media, Log Publikasi, Rekap Media, warna dan format angka yang sama. Bedanya, kolom dibuat per event (kelas online 1, kelas online 2, kelas offline), bukan per bulan.
+
+Berkas: `proposal/v13 Hitungan ROI per Event Modernpreneur 2027.xlsx`, skrip `_build/build_roi.py`. Sepuluh sheet: Ringkasan, Skema ROI, Asumsi, Jadwal Kelas, Anggaran, Target Media, Log Publikasi, Rekap Media, Hitung Impas, Skenario. Semua hasil memakai rumus, jadi ikut berubah bila isian diubah.
+
+Tiga ukuran ROI yang dipakai:
+1. ROI publikasi = (omzet dikurangi biaya iklan) dibagi biaya iklan. Selalu tampak besar, dipakai untuk memilih media.
+2. ROI program = laba kelas dibagi seluruh biaya program (platform, pihak lain, honor, jasa). Dipakai untuk menilai kelayakan tiap event.
+3. ROI Sanggabiz = hasil bersih Sanggabiz dibagi uang yang dikeluarkan Sanggabiz (biaya pihak lain yang ditalangi, ditambah jasa yang dibayarkan ke tenaga lepas).
+
+Hasil pada target (60, 40, 30), angka sama dengan v13:
+
+| Ukuran | Kelas online 1 | Kelas online 2 | Kelas offline | Total |
+|---|---|---|---|---|
+| Omzet | Rp 7.440.000 | Rp 6.610.000 | Rp 61.500.000 | Rp 75.550.000 |
+| Total biaya program | Rp 6.760.400 | Rp 5.981.350 | Rp 50.552.500 | Rp 63.294.250 |
+| Laba kelas | Rp 679.600 | Rp 628.650 | Rp 10.947.500 | Rp 12.255.750 |
+| ROI publikasi | 396% | 341% | 1.950% | 1.159% |
+| ROI program | 10,1% | 10,5% | 21,7% | 19,4% |
+| ROI Sanggabiz, jasa 100% ke tenaga lepas | 6,8% | 7,4% | 18,5% | 16,4% |
+| ROI Sanggabiz, jasa dikerjakan tim bergaji tetap | 256% | 204% | 61,4% | 76,5% |
+
+Tafsiran (Claude):
+- ROI Sanggabiz yang sebenarnya ada di antara dua baris terakhir, tergantung berapa bagian jasa yang benar-benar dibayarkan ke tenaga lepas. Porsinya diatur di sheet Asumsi. Biaya tim inti bergaji tetap tidak dihitung di sini (lihat bagian 24).
+- Kelas offline memberi ROI program dua kali kelas online. Kelas online lebih berperan sebagai jalan masuk ke kelas offline.
+- Baris Meta Ads di sheet Target Media: dengan 9 pembeli dari iklan Rp 1,5 juta di kelas online 1, biaya iklan per pembeli Rp 166.667, di atas harga tiket rata-rata Rp 124.000. Usulan batas iklan tahap lanjutan: dijalankan bila biaya iklan per pembeli pada tahap uji paling tinggi sekitar harga tiket rata-rata (Rp 124.000 untuk kelas online 1, Rp 165.250 untuk kelas online 2). Perlu disepakati tim.
+- Persen konversi dan rata-rata reach di sheet Target Media adalah contoh asumsi, bukan data akun Mas Putra. Ganti setelah riwayat webinar beliau diterima.
+
+Cara pakai saat program berjalan:
+1. Setiap posting, iklan, dan broadcast dicatat satu baris di Log Publikasi. Baris 6 adalah contoh dan perlu ditimpa.
+2. Setelah penjualan tiap kelas ditutup, isi jumlah pembeli per tingkat harga di Jadwal Kelas.
+3. Isi Jumlah Aktual biaya pihak lain di Anggaran dari bukti bayar.
+4. Kolom Aktual di Ringkasan dan Skema ROI terisi sendiri. Bagian Cek Data menunjukkan selisih antara Log, Jadwal Kelas, dan Anggaran.
