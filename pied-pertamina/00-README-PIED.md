@@ -6,7 +6,7 @@ Dibuat 18 Desember 2026. Klien: Pertamina Foundation. Lanjutan dari dua kegiatan
 
 Pekerjaan: satu kolase foto kegiatan 60 x 40 cm dalam pigura list aluminium silver berkaca dengan gantungan, untuk setiap sekolah yang anak didiknya menerima Beasiswa Sobat Istimewa. 18 sekolah di Balikpapan (nama menyusul) dan 21 sekolah di Tuban.
 
-Status: **draf v7, belum dikirim.** v7 membuat pengantaran lima hari kerja di setiap kota dengan tim sendiri, total tetap Rp 15.972.000. v6 menjawab masukan Pertamina Foundation (penggantian pigura rusak, desain seragam per kota dengan label nama sekolah, ukuran cetakan dan ukuran luar pigura), totalnya Rp 15.972.000. v5 mengikuti perubahan tim pada v4, memperbaiki penjumlahan pengantaran, dan memakai satu petugas per kota, totalnya Rp 14.685.000. v4 menyesuaikan anggaran dengan pagu Rp 250.000 per pigura dan batas Rp 15.000.000 termasuk fee, totalnya Rp 14.982.000. v3 memakai daftar 39 sekolah dari Lampiran I Pertamina Foundation, desain kolase polaroid, dan isi yang diringkas. v2 mengikuti bentuk proposal EO Workshop Pembelajaran Berdiferensiasi SLB dan SD Balikpapan (v3): sampul navy, huruf Montserrat, satu bab per halaman, dan tabel anggaran berkode. v1 berbentuk laporan dan tetap disimpan. Isian tim ada di `02-CATATAN-TIM.md` bagian 3. Harga cetak dan pigura belum punya penawaran vendor.
+Status: **draf v8, belum dikirim.** v8 memakai pengantaran lima hari kerja per kota dengan petugas lokal bermobil, pigura dalam 60 x 40 cm dan luar 68 x 48 cm, totalnya Rp 15.950.000. v7 membuat pengantaran lima hari kerja di setiap kota dengan tim sendiri, total tetap Rp 15.972.000. v6 menjawab masukan Pertamina Foundation (penggantian pigura rusak, desain seragam per kota dengan label nama sekolah, ukuran cetakan dan ukuran luar pigura), totalnya Rp 15.972.000. v5 mengikuti perubahan tim pada v4, memperbaiki penjumlahan pengantaran, dan memakai satu petugas per kota, totalnya Rp 14.685.000. v4 menyesuaikan anggaran dengan pagu Rp 250.000 per pigura dan batas Rp 15.000.000 termasuk fee, totalnya Rp 14.982.000. v3 memakai daftar 39 sekolah dari Lampiran I Pertamina Foundation, desain kolase polaroid, dan isi yang diringkas. v2 mengikuti bentuk proposal EO Workshop Pembelajaran Berdiferensiasi SLB dan SD Balikpapan (v3): sampul navy, huruf Montserrat, satu bab per halaman, dan tabel anggaran berkode. v1 berbentuk laporan dan tetap disimpan. Isian tim ada di `02-CATATAN-TIM.md` bagian 3. Harga cetak dan pigura belum punya penawaran vendor.
 
 Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Balikpapan). Jangan mencampur aset dan angka.
 
@@ -19,7 +19,8 @@ Proyek ini terpisah dari `../slb-kaltim/` (proposal awal pelatihan guru SLB Bali
 | `_build/build_kolase.py` | Membuat contoh desain kolase per kota dan gambar tiruannya di dalam pigura |
 | `_build/build_kolase_polaroid.py` | **Desain kolase polaroid per daerah** (Balikpapan dan Tuban), mengikuti contoh bingkai artefak dari Pertamina Foundation. Dengan `--cetak` membuat berkas 7087 x 4724 px |
 | `_build/build_alur.py` | Gambar alur empat tahap. Dengan `--compro` memakai warna navy dan kuning untuk v2 |
-| `_build/build_proposal.js` | Membuat proposal v7 |
+| `_build/build_proposal.js` | Membuat proposal v8 |
+| `_build/build_proposal_v7.js` | Arsip skrip proposal v7 |
 | `_build/build_proposal_v6.js` | Arsip skrip proposal v6 |
 | `_build/build_proposal_v5.js` | Arsip skrip proposal v5 |
 | `_build/build_proposal_v4.js` | Arsip skrip proposal v4 |

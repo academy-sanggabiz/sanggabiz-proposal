@@ -178,7 +178,7 @@ def pigura(art, key, fw=46, ukuran=("60 cm", "40 cm")):
     """Gambar tiruan kolase di dalam pigura list aluminium silver dan kaca, tergantung di dinding."""
     art = art.resize((1500, 1000), Image.LANCZOS)
     # fw: lebar list dalam px. Kolase 1500 px = 60 cm, jadi 25 px per cm. ukuran: label garis ukur luar pigura.
-    BW, BH = 2100, 1500
+    BW, BH = 2100, max(1500, 170 + 1000 + 2 * fw + 160)
     bg = Image.new("RGB", (BW, BH))
     bd = ImageDraw.Draw(bg)
     for y in range(BH):

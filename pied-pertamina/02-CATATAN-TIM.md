@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v7 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v6 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v8 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v7 tetap disimpan sebagai arsip.
+
+v8 (29 Desember 2026) dibuat atas permintaan yang sama dengan v7, ditambah (kutipan): "Untuk ukuran pigura dalam 60x40, ukuran pigura luar 68x48". v7 dibuat Claude tetapi belum sempat dilaporkan ke pengguna. Uang transport v7 terlalu kecil, jadi pengguna diberi pilihan. Pengguna memilih "Tetap sekitar 16 juta". Rincian ada di bagian 4e.
 
 v7 (29 Desember 2026) dibuat atas permintaan (kutipan): "Di bagian 4.2 Pengantaran dilakukan selama 5 hari kerja di masing-masing kota ada timnya sendiri sendiri. Ini disesuaikan lagi juga di bagian anggaran". Rincian ada di bagian 4d.
 
@@ -42,6 +44,26 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 | 5 | Tanggal surat | Bagian 8 |
 | 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
 | 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
+
+## 4e. Anggaran v8
+
+Pilihan pengguna: total tetap sekitar Rp 16.000.000. Supaya pengantaran lima hari di setiap kota masuk dengan tarif yang masuk akal:
+1. Harga cetak dan pigura kembali ke v5: cetak Rp 70.000 dan Rp 60.000, pigura Rp 175.000 dan Rp 150.000. Kalimat cadangan penggantian di bagian 5.1 dihapus karena harga tidak lagi dinaikkan. Kewajiban penggantian di bagian 4.4 tetap berlaku dan ditanggung Sanggabiz.
+2. Setiap kota memakai satu petugas lokal yang membawa mobil sendiri. Tarif harian sudah termasuk bensin dan parkir: Balikpapan Rp 480.000, Tuban Rp 430.000. Angka ini estimasi [E], di bawah sewa mobil dengan sopir (Rp 650.000 sampai 750.000 per hari di Balikpapan, lihat `01-RISET-HARGA.md`). Pastikan ada petugas lokal yang mau dengan tarif ini.
+
+| Komponen | Hitungan | Jumlah (Rp) |
+|---|---|---|
+| Desain dan uji warna | 2 x 300.000 + 2 x 70.000 | 740.000 |
+| Cetak foto | 18 x 70.000 + 21 x 60.000 | 2.520.000 |
+| Pigura dan pasang cetakan | 18 x 175.000 + 21 x 150.000 | 6.300.000 |
+| Kemasan | 39 x 10.000 | 390.000 |
+| Petugas bermobil Balikpapan | 5 hari x 480.000 | 2.400.000 |
+| Petugas bermobil Tuban | 5 hari x 430.000 | 2.150.000 |
+| **Subtotal** | | **14.500.000** |
+| Fee manajemen 10 persen | | 1.450.000 |
+| **Total** | | **15.950.000** |
+
+Ukuran pigura: dalam 60 x 40 cm (sama dengan cetakan), luar 68 x 48 cm, jadi lebar list 4 cm. Garis ukur di gambar pigura diganti menjadi 68 x 48 cm.
 
 ## 4d. Pengantaran v7
 
@@ -190,7 +212,8 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v7
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v8
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v7.js  # v7, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v6.js  # v6, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v5.js  # v5, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v4.js  # v4, arsip

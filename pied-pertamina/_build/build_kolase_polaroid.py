@@ -261,5 +261,5 @@ if __name__ == "__main__":
     for key in KOTA:
         art = kolase(key)
         if not CETAK:
-            pigura(art, f"polaroid-{key}", fw=50, ukuran=("64 cm (ukuran luar pigura)", "44 cm"))
+            pigura(art, f"polaroid-{key}", fw=100, ukuran=("68 cm (ukuran luar pigura)", "48 cm"))
     print("selesai:", sorted(p.name for p in OUT.glob("*polaroid*")))
