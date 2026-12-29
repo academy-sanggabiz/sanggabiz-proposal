@@ -670,3 +670,5 @@ Cara pakai saat program berjalan:
 2. Setelah penjualan tiap kelas ditutup, isi jumlah pembeli per tingkat harga di Jadwal Kelas.
 3. Isi Jumlah Aktual biaya pihak lain di Anggaran dari bukti bayar.
 4. Kolom Aktual di Ringkasan dan Skema ROI terisi sendiri. Bagian Cek Data menunjukkan selisih antara Log, Jadwal Kelas, dan Anggaran.
+
+Versi Google Sheet (29 Desember 2026): diunggah dari berkas Excel yang sama ke folder Drive "Modernpreneur", judul "v13 Hitungan ROI per Event Modernpreneur 2027", format angka Indonesia, zona waktu WIB. Semua rumus jalan dan hasilnya sama dengan versi Excel. Bila salah satu versi diubah, versi lain perlu diperbarui juga.
