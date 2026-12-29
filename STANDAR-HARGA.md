@@ -226,6 +226,12 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 30 November 2026 | Platform tiket dan iklan | Loket 3,5 persen termasuk PPN. CPM Meta Indonesia sekitar Rp 27.393, CPC sekitar Rp 1.709 [P] | Loket, Adsumo | Lihat berkas riset yang sama | Modernpreneur |
 | 2 Desember 2026 | Lisensi Zoom Workplace Pro, 100 peserta | USD 15,99 per bulan tagihan bulanan, USD 13,32 tagihan tahunan [P]. Dipakai Rp 300.000 per bulan | zoom.com halaman Indonesia | Kelas online 2 jam | Modernpreneur |
 | 16 Desember 2026 | Tarif harian konsultan komunikasi | Ketua tim 2.000.000, tenaga ahli 1.500.000, koordinator 600.000 per hari [E]. Pembanding: billing rate INKINDO 2025 tenaga ahli S1 5 tahun sekitar Rp 30.500.000 per bulan menurut blog, tabel asli belum dibaca [P] | Estimasi Sanggabiz, lihat `penabulu/03-CATATAN-TIM.md` bagian 3 | Pelatihan daring dan dukungan teknis untuk lembaga nirlaba | Penabulu TFCCA |
+| 21 Desember 2026 | Paket meeting sehari penuh Jakarta | 380.000 per orang, angka atas pembanding Rp 350.000 - 380.000 [P] | Sofyan Hotel Tebet, Azka Hotel | Kelas offline sehari penuh | Modernpreneur v12 |
+| 21 Desember 2026 | Tambahan kapasitas Zoom di atas 100 peserta | 900.000 per bulan [E], belum dicek harga resmi | Estimasi | Kelas online 90 menit | Modernpreneur v12 |
+| 21 Desember 2026 | Modem dan kuota cadangan, terminal listrik tambahan | 350.000 dan 300.000 per paket [E] | Estimasi | Kelas praktik dengan laptop | Modernpreneur v12 |
+| 21 Desember 2026 | Kereta Yogyakarta - Jakarta pulang pergi, menginap 1 malam | 1.000.000 per orang, 600.000 per kamar [E] | Estimasi | Manajer proyek | Modernpreneur v12 |
+| 21 Desember 2026 | Honor narasumber kelas berbayar bagi hasil | 1.000.000 per jam mengajar, standar bagian 4A | Bagian 4A | Kelas online 1,5 jam, kelas offline 6 jam | Modernpreneur v12 |
+| 21 Desember 2026 | Jasa pengelolaan penyelenggara, tarif paruh waktu dan tenaga lepas | Admin paruh waktu 1.000.000 per 3 minggu atau 1.500.000 per bulan, desain promosi 750.000 - 1.000.000 per paket, pengelolaan iklan 500.000 per kelas online atau 1.500.000 per bulan, operator Zoom 500.000 per sesi, koordinator acara 3.000.000 per acara, desain buku kerja dan alat kerja 2.500.000 [E] | Estimasi | Kelas online 60 dan 40 peserta, kelas offline 30 peserta | Modernpreneur v13 |
 
 ## 9. Sumber
 

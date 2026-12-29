@@ -365,4 +365,106 @@ async function renderAll(specs, outDir) {
   return out;
 }
 
-module.exports = { keadaanLapangan, alur, siapaKeluar, hasil, titikImpas, alurOnlineOffline, titikImpasN, alurSatuKelas, renderAll };
+// ---------- v12: alur dua kelas online dan satu kelas offline ----------
+function alurTigaKelas(d) {
+  const W = 1100, x0 = 20, cw = 300, gap = 80, top = 20, inner = cw - 32;
+  const hs = d.kelas.map((k) => 84 + nLines(k.tgl, inner, 13.5, true) * 18 + 10 + nLines(k.isi, inner, 13.5) * 18 + 30 + nLines(k.hasil, inner, 13.5, true) * 18 + 64);
+  const ch = Math.max(...hs);
+  let b = "";
+  d.kelas.forEach((k, i) => {
+    const x = x0 + i * (cw + gap), warna = k.offline ? "#8A6500" : NAVY;
+    b += rect(x, top, cw, ch, BG, { r: 10, stroke: LINE });
+    b += rect(x, top, cw, 58, k.offline ? GOLD : NAVY, { r: 10 });
+    b += `<rect x="${x}" y="${top + 40}" width="${cw}" height="18" fill="${k.offline ? GOLD : NAVY}"/>`;
+    b += text(x + 16, top + 26, k.label, { size: 17, bold: true, fill: k.offline ? INK : WHITE });
+    b += text(x + 16, top + 47, k.topik, { size: 13, fill: k.offline ? INK : NAVY_L });
+    let y = top + 84;
+    b += text(x + 16, y, k.tgl, { size: 13.5, bold: true, fill: warna, width: inner, lh: 18 });
+    y += nLines(k.tgl, inner, 13.5, true) * 18 + 10;
+    b += text(x + 16, y, k.isi, { size: 13.5, width: inner, lh: 18 });
+    y += nLines(k.isi, inner, 13.5) * 18 + 12;
+    b += text(x + 16, y, "Peserta pulang membawa", { size: 12.5, fill: MUTED });
+    y += 18;
+    b += text(x + 16, y, k.hasil, { size: 13.5, bold: true, width: inner, lh: 18 });
+    b += rect(x + 14, top + ch - 46, cw - 28, 32, k.offline ? GOLD_L : NAVY_L, { r: 6 });
+    b += text(x + cw / 2, top + ch - 25, k.harga, { size: 14, bold: true, fill: warna, anchor: "middle" });
+  });
+  d.gerbang.forEach((g, i) => {
+    const gx = x0 + (i + 1) * cw + i * gap + 6, gw = gap - 12, gy = top + ch / 2 - 62;
+    b += rect(gx, gy, gw, 124, GO_L, { r: 8, stroke: GO });
+    b += text(gx + gw / 2, gy + 22, "Titik", { size: 12.5, bold: true, fill: GO, anchor: "middle" });
+    b += text(gx + gw / 2, gy + 38, "keputusan", { size: 12.5, bold: true, fill: GO, anchor: "middle" });
+    b += text(gx + gw / 2, gy + 62, g.tgl, { size: 12.5, bold: true, fill: INK, anchor: "middle" });
+    b += text(gx + gw / 2, gy + 84, g.ukur, { size: 11, fill: MUTED, anchor: "middle", width: gw - 6, lh: 13 });
+  });
+  const ay = top + ch + 18, ah = 30 + nLines(d.aturan, 1020, 13.5) * 19 + 12;
+  b += rect(x0, ay, 1060, ah, GOLD_L, { r: 10 });
+  b += `<rect x="${x0}" y="${ay}" width="6" height="${ah}" rx="3" fill="${GOLD}"/>`;
+  b += text(x0 + 22, ay + 24, d.aturanJudul, { size: 14.5, bold: true, fill: NAVY });
+  b += text(x0 + 22, ay + 48, d.aturan, { size: 13.5, width: 1020, lh: 19 });
+  const H = ay + ah + 36;
+  b += sumber(W, H, d.sumber);
+  return svg(W, H, b);
+}
+
+// ---------- v12: ke mana uang program pada satu skenario ----------
+function aliranUang(d) {
+  const W = 1100, x0 = 20, bw = 1060, top = 54;
+  const total = d.segmen.reduce((a, s) => a + s.v, 0);
+  let b = text(x0, 30, d.judul, { size: 16, bold: true, fill: NAVY });
+  let x = x0;
+  d.segmen.forEach((s) => {
+    const w = (s.v / total) * bw;
+    b += `<rect x="${x}" y="${top}" width="${w}" height="46" fill="${s.c}"/>`;
+    if (w > 70) b += text(x + w / 2, top + 29, d.fmtPendek(s.v), { size: 14, bold: true, fill: s.t || WHITE, anchor: "middle" });
+    x += w;
+  });
+  const cols = 2, colW = bw / cols;
+  d.segmen.forEach((s, i) => {
+    const cx = x0 + (i % cols) * colW, cy = top + 76 + Math.floor(i / cols) * 46;
+    b += rect(cx, cy - 13, 18, 18, s.c, { r: 4 });
+    b += text(cx + 28, cy + 1, `${s.label}: ${d.fmt(s.v)}`, { size: 14, bold: true });
+    b += text(cx + 28, cy + 19, s.ket, { size: 12.5, fill: MUTED, width: colW - 40 });
+  });
+  const ky = top + 76 + Math.ceil(d.segmen.length / cols) * 46 + 10, kw = 520, kh = 26 + Math.max(...d.kartu.map((k) => nLines(k.isi, kw - 40, 13.5))) * 19 + 46;
+  d.kartu.forEach((k, i) => {
+    const kx = x0 + i * (kw + 20);
+    b += rect(kx, ky, kw, kh, i ? GOLD_L : NAVY_L, { r: 10 });
+    b += text(kx + 20, ky + 28, k.judul, { size: 14.5, bold: true, fill: i ? "#8A6500" : NAVY });
+    b += text(kx + 20, ky + 58, k.angka, { size: 22, bold: true, fill: INK });
+    b += text(kx + 20, ky + 84, k.isi, { size: 13.5, width: kw - 40, lh: 19 });
+  });
+  const H = ky + kh + 36;
+  b += sumber(W, H, d.sumber);
+  return svg(W, H, b);
+}
+
+// ---------- v12: hasil dua pihak per skenario ----------
+function hasilDuaPihak(d) {
+  const W = 1100, rowH = 74, top = 64, H = top + d.rows.length * rowH + 58;
+  const lab = 300, x0 = 20 + lab, chartW = 1060 - lab - 150;
+  const vals = d.rows.flatMap((r) => [r.mp, r.sb]);
+  const mn = Math.min(0, ...vals), mx = Math.max(0, ...vals);
+  const sc = chartW / (mx - mn), zero = x0 + (-mn) * sc;
+  let b = "";
+  b += rect(x0, 14, 16, 16, NAVY, { r: 3 }) + text(x0 + 24, 27, d.legendMp, { size: 13.5, bold: true });
+  b += rect(x0 + 360, 14, 16, 16, GOLD, { r: 3 }) + text(x0 + 384, 27, d.legendSb, { size: 13.5, bold: true });
+  b += `<line x1="${zero}" y1="${top - 12}" x2="${zero}" y2="${top + d.rows.length * rowH}" stroke="${INK}" stroke-width="1.5"/>`;
+  b += text(zero, top + d.rows.length * rowH + 18, "Rp 0", { size: 12, fill: MUTED, anchor: "middle" });
+  d.rows.forEach((r, i) => {
+    const y = top + i * rowH;
+    if (i % 2 === 0) b += `<rect x="20" y="${y - 6}" width="1060" height="${rowH}" fill="${BG}"/>`;
+    b += text(32, y + 20, r.label, { size: 14, bold: true, width: lab - 30 });
+    b += text(32, y + 40, r.ket, { size: 12.5, fill: MUTED, width: lab - 30 });
+    [[r.mp, NAVY, 10], [r.sb, GOLD, 36]].forEach(([v, c, dy]) => {
+      const w = Math.max(2, Math.abs(v) * sc), x = v < 0 ? zero - w : zero;
+      b += `<rect x="${x}" y="${y + dy - 6}" width="${w}" height="20" rx="3" fill="${c}"/>`;
+      const t = d.fmt(v);
+      b += v < 0 ? text(x - 6, y + dy + 9, t, { size: 12.5, bold: true, anchor: "end" }) : text(x + w + 6, y + dy + 9, t, { size: 12.5, bold: true });
+    });
+  });
+  b += sumber(W, H, d.sumber);
+  return svg(W, H, b);
+}
+
+module.exports = { keadaanLapangan, alur, siapaKeluar, hasil, titikImpas, alurOnlineOffline, titikImpasN, alurSatuKelas, alurTigaKelas, aliranUang, hasilDuaPihak, renderAll };
