@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v6 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v5 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v7 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v6 tetap disimpan sebagai arsip.
+
+v7 (29 Desember 2026) dibuat atas permintaan (kutipan): "Di bagian 4.2 Pengantaran dilakukan selama 5 hari kerja di masing-masing kota ada timnya sendiri sendiri. Ini disesuaikan lagi juga di bagian anggaran". Rincian ada di bagian 4d.
 
 v6 (29 Desember 2026) menjawab masukan Pertamina Foundation dan permintaan pengguna. Rincian ada di bagian 4c.
 
@@ -40,6 +42,21 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 | 5 | Tanggal surat | Bagian 8 |
 | 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
 | 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
+
+## 4d. Pengantaran v7
+
+Bagian 4.2 sekarang menyebut pengantaran lima hari kerja di setiap kota, berjalan bersamaan, masing-masing oleh tim sendiri. Balikpapan 3 sampai 4 sekolah per hari, Tuban 4 sampai 5 sekolah per hari.
+
+Total tetap Rp 15.972.000 sesuai arahan harga 16 juta. Kelompok D tetap Rp 3.400.000, dibagi ulang menjadi lima hari:
+
+| Baris | Hitungan | Jumlah (Rp) |
+|---|---|---|
+| Transport dan bensin tim Balikpapan | 1 tim x 5 hari x 200.000 | 1.000.000 |
+| Petugas Balikpapan | 1 orang x 5 hari x 150.000 | 750.000 |
+| Transport dan bensin tim Tuban | 1 tim x 5 hari x 180.000 | 900.000 |
+| Petugas Tuban | 1 orang x 5 hari x 150.000 | 750.000 |
+
+Tafsiran Claude: satu tim berarti satu petugas yang memakai kendaraannya sendiri, bukan mobil sewaan dengan sopir. Uang transport Rp 180.000 sampai 200.000 per hari tidak cukup untuk sewa mobil dengan sopir (Rp 650.000 sampai 750.000 per hari di Balikpapan, lihat `01-RISET-HARGA.md`). Bila tim memakai mobil sewaan dengan sopir selama lima hari dan petugas dibayar Rp 200.000 per hari, kelompok D menjadi sekitar Rp 8.625.000 dan totalnya sekitar Rp 21.720.000.
 
 ## 4c. Masukan Pertamina Foundation dan anggaran v6
 
@@ -173,7 +190,8 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v6
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v7
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v6.js  # v6, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v5.js  # v5, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v4.js  # v4, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v3.js  # v3, arsip
