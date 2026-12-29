@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v8 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v7 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v9 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v8 tetap disimpan sebagai arsip.
+
+v9 (29 Desember 2026) dibuat atas permintaan (kutipan): "Bagian anggaran Untuk mark up harga cetak dan pigura in total untuk spare kerusakan @5 pcs/kota.tolong buatkan naikin aja harganya jadi maks 17.500.000". Rincian ada di bagian 4f.
 
 v8 (29 Desember 2026) dibuat atas permintaan yang sama dengan v7, ditambah (kutipan): "Untuk ukuran pigura dalam 60x40, ukuran pigura luar 68x48". v7 dibuat Claude tetapi belum sempat dilaporkan ke pengguna. Uang transport v7 terlalu kecil, jadi pengguna diberi pilihan. Pengguna memilih "Tetap sekitar 16 juta". Rincian ada di bagian 4e.
 
@@ -44,6 +46,21 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 | 5 | Tanggal surat | Bagian 8 |
 | 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
 | 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
+
+## 4f. Anggaran v9, cadangan pigura rusak
+
+| Baris | v8 | v9 | Kenaikan x jumlah |
+|---|---|---|---|
+| Cetak Balikpapan | 70.000 | 80.000 | 10.000 x 18 = 180.000 |
+| Pigura Balikpapan | 175.000 | 205.000 | 30.000 x 18 = 540.000 |
+| Cetak Tuban | 60.000 | 70.000 | 10.000 x 21 = 210.000 |
+| Pigura Tuban | 150.000 | 170.000 | 20.000 x 21 = 420.000 |
+
+Kenaikan seluruhnya Rp 1.350.000. Subtotal Rp 15.850.000, fee Rp 1.585.000, total Rp 17.435.000.
+
+Cadangan 5 set per kota dengan harga v8 butuh Rp 2.275.000: Balikpapan 5 x (70.000 + 175.000) = 1.225.000, Tuban 5 x (60.000 + 150.000) = 1.050.000. Kalau semuanya dimasukkan, totalnya Rp 18.491.000, melewati batas Rp 17.500.000. Dengan batas itu, kenaikan Rp 720.000 di Balikpapan dan Rp 630.000 di Tuban cukup untuk sekitar 3 set cetak dan pigura per kota. Cara lain mencapai 5 cadangan: kalau yang biasanya pecah hanya kacanya, cadangan kaca jauh lebih murah daripada satu set. Tanyakan harga kaca pengganti ke vendor.
+
+Di proposal, cadangan ditulis terbuka di bagian 5.1 tanpa menyebut jumlah set.
 
 ## 4e. Anggaran v8
 
@@ -212,7 +229,8 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v8
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v9
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v8.js  # v8, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v7.js  # v7, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v6.js  # v6, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v5.js  # v5, arsip
