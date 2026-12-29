@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v4 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1, v2, dan v3 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v5 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v4 tetap disimpan sebagai arsip.
+
+v5 (29 Desember 2026) dibuat dari salinan v4 yang sudah diubah tim, dikirim pengguna sebagai PDF. Pengguna menemukan dua ketidaksesuaian (kutipan): "Biaya D.1–D.3 berjumlah Rp4.200.000, tetapi subtotal pengantaran tertulis Rp3.200.000" dan "Dasar penyusunan anggaran menyebut satu petugas per kota, sedangkan rincian D.3 menggunakan dua petugas per kota". Rincian ada di bagian 4b.
 
 v4 (21 Desember 2026) dibuat atas permintaan (kutipan): "untuk proposalnya yang artefak, mereka ada pagu 250.000/pigura udah termasuk dengan desain, cetak, pemasangan pigura, yang nganternya juga, dll nah tapi pasti kita tidak se saklek itu kan ya. tambahannya itu baiknya untuk apa aja, kayaknya ini mereka maksimal di 15 juta (termasuk handling fee, dll). pembayaran untuk cetak, pigura berapa yang nganter berapa, handling fee berapa, coba kamu tuliskan dulu dalam v04". Anggaran v4 ada di bagian 4a.
 
@@ -36,6 +38,29 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 | 5 | Tanggal surat | Bagian 8 |
 | 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
 | 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
+
+## 4b. Hitungan anggaran v5
+
+Perubahan tim yang diikuti: desain Rp 300.000 per kota, pigura Balikpapan Rp 175.000, pengantaran digabung menjadi baris mobil dan bensin petugas per kota, catatan "Anggaran sudah termasuk pajak PPh 0,5 persen", dan isian tanggal di bagian 4.1 dihapus.
+
+Yang diperbaiki Claude:
+1. Salinan tim menulis subtotal pengantaran Rp 3.200.000, padahal barisnya berjumlah Rp 4.200.000 (1.400.000 + 1.200.000 + 1.600.000). Subtotal Rp 13.150.000 dan total Rp 14.465.000 di salinan itu ikut salah. Bila semua baris dipertahankan, totalnya Rp 15.565.000, melewati batas Rp 15.000.000.
+2. Petugas diselaraskan dengan bagian 5.1, yaitu satu orang per kota: 2 orang x 2 hari x Rp 200.000 = Rp 800.000.
+
+| Komponen | Hitungan | Jumlah (Rp) |
+|---|---|---|
+| Desain kolase | 2 x 300.000 | 600.000 |
+| Cetak uji warna | 2 x 70.000 | 140.000 |
+| Cetak foto | 18 x 70.000 + 21 x 60.000 | 2.520.000 |
+| Pigura dan pasang cetakan | 18 x 175.000 + 21 x 150.000 | 6.300.000 |
+| Kemasan | 39 x 10.000 | 390.000 |
+| Mobil dan bensin petugas | 2 x 700.000 + 2 x 600.000 | 2.600.000 |
+| Petugas serah terima | 2 orang x 2 hari x 200.000 | 800.000 |
+| **Subtotal** | | **13.350.000** |
+| Fee manajemen 10 persen | | 1.335.000 |
+| **Total** | | **14.685.000** |
+
+Bila tim memilih dua petugas per kota, baris petugas menjadi Rp 1.600.000 dan totalnya Rp 15.565.000. Supaya tetap di bawah Rp 15.000.000, subtotal harus turun paling sedikit Rp 514.000 dari angka itu.
 
 ## 4a. Hitungan anggaran v4 (batas Rp 15.000.000)
 
@@ -118,7 +143,8 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v4
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v5
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v4.js  # v4, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v3.js  # v3, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v2.js  # v2, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v1.js  # v1, arsip

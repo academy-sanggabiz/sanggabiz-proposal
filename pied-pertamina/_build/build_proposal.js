@@ -1,11 +1,12 @@
-// Membuat proposal docx artefak PIED, v4. Jalankan dari akar repo:
+// Membuat proposal docx artefak PIED, v5. Jalankan dari akar repo:
 //   python3 -I pied-pertamina/_build/build_kolase_polaroid.py && python3 -I pied-pertamina/_build/build_alur.py --compro
 //   NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js
 // Bentuk halaman mengikuti "v3 Proposal EO Workshop Pembelajaran Berdiferensiasi - SLB dan SD Balikpapan"
 // (sampul biru tua penuh, Montserrat, judul bab bergaris kuning, satu bab per halaman, tabel anggaran
-// berkolom Kode, Uraian, Volume, Frekuensi, Harga, Jumlah). Arsip: build_proposal_v1.js, build_proposal_v2.js, build_proposal_v3.js.
+// berkolom Kode, Uraian, Volume, Frekuensi, Harga, Jumlah). Arsip: build_proposal_v1.js, build_proposal_v2.js, build_proposal_v3.js, build_proposal_v4.js.
 // v3: daftar 39 sekolah dari Lampiran I Pertamina Foundation, desain kolase polaroid, isi tiap subbab diringkas.
 // v4: anggaran disesuaikan dengan batas Rp 250.000 per pigura dan total paling banyak Rp 15.000.000 termasuk fee.
+// v5: mengikuti salinan v4 yang diubah tim (desain, pigura Balikpapan, baris pengantaran, catatan pajak), dengan penjumlahan kelompok D diperbaiki dan petugas satu orang per kota.
 const fs = require("fs");
 const path = require("path");
 const {
@@ -13,7 +14,7 @@ const {
   AlignmentType, BorderStyle, WidthType, ShadingType, HeightRule, LevelFormat, VerticalAlign,
 } = require("docx");
 
-const VERSI = "v4";
+const VERSI = "v5";
 const OUT = path.join(__dirname, "..", "proposal", `${VERSI} Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`);
 const A = (f) => path.join(__dirname, "assets", f);
 const O = (f) => path.join(__dirname, "out", f);
@@ -111,22 +112,20 @@ const N_BPP = BALIKPAPAN.length, N_TBN = TUBAN.length, N_ALL = N_BPP + N_TBN;
 // Dasar harga: ../01-RISET-HARGA.md dan ../02-CATATAN-TIM.md bagian 4.
 const ANGGARAN = [
   { kode: "A", group: "Desain Kolase" },
-  ["Desain kolase per kota dan label nama sekolah, dua kali revisi", 2, "desain", 1, "paket", 600000],
+  ["Desain kolase per kota dan label nama sekolah, dua kali revisi", 2, "desain", 1, "paket", 300000],
   ["Cetak uji warna 60 x 40 cm", 2, "lembar", 1, "kali", 70000],
   { kode: "B", group: `Cetak dan Pigura, Kota Balikpapan (${N_BPP} sekolah)` },
   ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_BPP, "lembar", 1, "kali", 70000, "cetak"],
-  ["Pigura aluminium silver berkaca dan gantungan, pasang cetakan", N_BPP, "unit", 1, "kali", 165000, "pigura"],
+  ["Pigura aluminium silver berkaca dan gantungan, pasang cetakan", N_BPP, "unit", 1, "kali", 175000, "pigura"],
   ["Kemasan pelindung sudut dan plastik gelembung", N_BPP, "unit", 1, "kali", 10000, "kemasan"],
   { kode: "C", group: `Cetak dan Pigura, Kabupaten Tuban (${N_TBN} sekolah)` },
   ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_TBN, "lembar", 1, "kali", 60000, "cetak"],
   ["Pigura aluminium silver berkaca dan gantungan, pasang cetakan", N_TBN, "unit", 1, "kali", 150000, "pigura"],
   ["Kemasan pelindung sudut dan plastik gelembung", N_TBN, "unit", 1, "kali", 10000, "kemasan"],
   { kode: "D", group: "Pengantaran dan Serah Terima" },
-  ["Mobil dan sopir, Balikpapan", 1, "unit", 2, "hari", 600000],
-  ["Bensin dan parkir, Balikpapan", 1, "unit", 2, "hari", 100000],
-  ["Mobil dan sopir, Tuban", 1, "unit", 2, "hari", 500000],
-  ["Bensin dan parkir, Tuban", 1, "unit", 2, "hari", 125000],
-  ["Petugas serah terima dan dokumentasi", 1, "orang", 4, "hari", 150000],
+  ["Mobil dan bensin petugas, Kota Balikpapan", 1, "unit", 2, "hari", 700000],
+  ["Mobil dan bensin petugas, Kabupaten Tuban", 1, "unit", 2, "hari", 600000],
+  ["Petugas serah terima dan dokumentasi, 1 orang per kota", 2, "orang", 2, "hari", 200000],
 ];
 const angka = (v) => String(v).replace(".", ",");
 let SUBTOTAL = 0;
@@ -313,7 +312,7 @@ const bab3 = [
 const bab4 = [
   h1("4. Jadwal dan Serah Terima"),
   h2("4.1 Waktu Pelaksanaan"),
-  p(`Pekerjaan selesai dalam empat minggu sejak proposal disetujui. [ISI TIM: tanggal mulai dan tanggal distribusi]`),
+  p(`Pekerjaan selesai dalam empat minggu sejak proposal disetujui.`),
   table([2300, 2000, W - 4300], ["Tahap", "Waktu", "Keterangan"], [
     ["Desain dan persetujuan", "Minggu 1", "Dua desain kolase dikirim untuk disetujui"],
     ["Cetak dan pigura", "Minggu 2", `${N_ALL} pigura dicetak, dipasang, dan diperiksa`],
@@ -355,8 +354,7 @@ const bab5 = [
   new Paragraph({ heading: "Heading2", children: [new TextRun("5.3 Rincian Anggaran")], pageBreakBefore: true, keepNext: true }),
   tabelAnggaran(),
   new Paragraph({ spacing: { before: 160, after: 40 }, children: [new TextRun({ text: "Catatan *)", bold: true, size: 18 })] }),
-  p(`Cetak, pigura, dan kemasan rata-rata sekitar Rp ${n(PER_PIGURA)} per pigura. Anggaran bersifat estimatif dan masih dapat dinegosiasikan sesuai kesepakatan bersama.`, { after: 40, run: { size: 18 } }),
-  p(`[ISI TIM: tulis "Anggaran di atas sudah termasuk pajak" atau tambahkan baris PPN sesuai status PKP]`, { after: 40, run: { size: 18 } }),
+  p(`Anggaran sudah termasuk pajak PPh 0,5 persen.`, { after: 40, run: { size: 18 } }),
 ];
 
 // ---------- 6. Penutup ----------
