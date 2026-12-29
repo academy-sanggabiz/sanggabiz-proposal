@@ -63,6 +63,18 @@ Contoh: `05-silabus-dan-alat-bantu-IHT-Asia-Pramulia.pptx` (dan PDF-nya). Diteta
 - Satu kasus latihan dipakai sepanjang hari dan hasil satu sesi diteruskan ke sesi berikutnya. Data kasus ditulis sebagai buatan Sanggabiz, bukan data klien.
 - Alat bantu berupa lembar kerja Excel dengan rumus hidup yang dibawa pulang peserta.
 
+## Standar proposal PPT: slide 1 sampai 8 lebih dulu
+Ditetapkan 23 Desember 2026. Rujukan terbaru: `reference/standar-proposal-ppt/RUJUKAN Proposal PPT Sanggabiz - Resinda v5 (mentahan).pptx` (20 slide, 20 x 11,25 inci). Kutipan chat, tidak diubah:
+
+> simpen dong proposal nya mentahan ya, disimpen semua sebagai rujukan terbaru, terus abis itu kamu pelajari dan gunakan gaya proosal page 1 - 8 100% sama tanpa mengubah apapun, baru di slide 9 masukkan propsal yang kamu buat tadi. jadi gabungkan keduanya agar sesuai standart terbaru ini ? paham ? untuk propsal ppt kedepan ingat juga kalau slide 1-8 harusa da sebelum silabus diberikan,
+
+Cara menerapkan (tafsiran Claude, koreksi bila keliru):
+1. Setiap proposal PPT diawali slide 1 sampai 8 dari rujukan, tanpa mengubah apa pun. Pengecualian: teks sampul (judul, keterangan program, tanggal, peserta, nama klien, bulan pengajuan) diganti sesuai klien.
+2. Isi slide pembuka: (1) sampul, (2) layanan Sanggabiz, (3) pengalaman para ahli, (4) alasan Sanggabiz ada, (5) kemajuan dampak, (6) kerangka pelatihan, (7) bidang pelatihan, (8) klien.
+3. Isi khusus klien mulai slide 9. Urutan yang dipakai di Resinda: yang kami pahami, alur program, silabus per hari, rincian modul, gambaran kegiatan bergambar, yang didapat klien, contoh bawaan peserta, anggaran, langkah berikutnya.
+4. Cara membuat: susun slide isi 16:9 (13,33 x 7,5 inci), lalu gabungkan dengan `python3 tools/gabung_proposal.py ISI.pptx KELUARAN.pptx --lewati 0 --sampul sampul.json`. Jangan menggambar ulang slide 1 sampai 8.
+5. Slide 6 memuat kerangka Define, Design, Deliver, Discuss. `ATURAN-PROPOSAL.md` bagian 1 butir 2 melarang kerangka itu. Untuk proposal PPT, arahan 23 Desember 2026 di atas yang diikuti sampai tim memutuskan lain.
+
 ## Gaya silabus yang sudah ada
 Arahan tim, 26 November 2026: **setiap kali diminta membuat silabus, tanyakan dulu gaya mana yang dipakai.** Jangan memilih sendiri. Pilihan saat ini:
 
