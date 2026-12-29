@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1223 480" width="1223" height="480" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<rect x="0.0" y="10" width="395.6666666666667" height="220" rx="14" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<rect x="0.0" y="10" width="8" height="220" rx="4" fill="#15908F"/>
+<circle cx="52.0" cy="64" r="30" fill="#15908F"/><g transform="translate(34.8,46.8) scale(1.438)"><rect x="3" y="4" width="18" height="16" rx="2" fill="#fff"/><path d="M3 9h18M3 14h18M9 4v16M15 4v16" stroke="#000" stroke-opacity="0.3" stroke-width="1.5"/></g>
+<text font-size="16" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="98.0" y="60.4">Templat Google Sheet</tspan></text>
+<text font-size="13" fill="#555555" text-anchor="start"><tspan x="26.0" y="125.7">Database kerja sama daerah standar untuk 1 OPD,</tspan><tspan x="26.0" y="142.6">dengan aturan isian dan hitungan IKU</tspan></text>
+<rect x="26.0" y="184" width="63.5" height="30" rx="15.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="57.75" y="202.3">Basic</tspan></text>
+<rect x="413.6666666666667" y="10" width="395.6666666666667" height="220" rx="14" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<rect x="413.6666666666667" y="10" width="8" height="220" rx="4" fill="#15908F"/>
+<circle cx="465.6666666666667" cy="64" r="30" fill="#15908F"/><g transform="translate(448.4,46.8) scale(1.438)"><path d="M3 17a9 9 0 0 1 18 0" fill="none" stroke="#fff" stroke-width="3"/><path d="M12 17l5-6" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="17" r="2.2" fill="#fff"/></g>
+<text font-size="16" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="511.6666666666667" y="60.4">Templat dashboard Looker Studio</tspan></text>
+<text font-size="13" fill="#555555" text-anchor="start"><tspan x="439.6666666666667" y="125.7">Templat awal dan bantuan pengisian data</tspan></text>
+<rect x="439.6666666666667" y="184" width="116.0" height="30" rx="15.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="497.6666666666667" y="202.3">Intermediate</tspan></text>
+<rect x="827.3333333333334" y="10" width="395.6666666666667" height="220" rx="14" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<rect x="827.3333333333334" y="10" width="8" height="220" rx="4" fill="#15908F"/>
+<circle cx="879.3333333333334" cy="64" r="30" fill="#15908F"/><g transform="translate(862.1,46.8) scale(1.438)"><path d="M6 2h9l5 5v15H6z" fill="#fff"/><path d="M9 11h8M9 14.5h8M9 18h5" stroke="#000" stroke-opacity="0.3" stroke-width="1.6"/></g>
+<text font-size="16" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="925.3333333333334" y="60.4">Templat narasi evaluasi OPD</tspan></text>
+<text font-size="13" fill="#555555" text-anchor="start"><tspan x="853.3333333333334" y="125.7">Mengacu laporan evaluasi kerja sama Pemkot</tspan><tspan x="853.3333333333334" y="142.6">Yogyakarta</tspan></text>
+<rect x="853.3333333333334" y="184" width="213.5" height="30" rx="15.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="960.0833333333334" y="202.3">Intermediate dan Advanced</tspan></text>
+<rect x="0.0" y="248" width="395.6666666666667" height="220" rx="14" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<rect x="0.0" y="248" width="8" height="220" rx="4" fill="#0071CE"/>
+<circle cx="52.0" cy="302" r="30" fill="#0071CE"/><g transform="translate(34.8,284.8) scale(1.438)"><rect x="3" y="3" width="18" height="13" rx="1.5" fill="#fff"/><circle cx="12" cy="16" r="3.5" fill="#fff" stroke="#000" stroke-opacity="0.25"/><path d="M10 19l-1 4 3-1.5 3 1.5-1-4" fill="#fff"/><path d="M7 7h10M7 10h7" stroke="#000" stroke-opacity="0.3" stroke-width="1.5"/></g>
+<text font-size="16" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="98.0" y="298.4">Sertifikat dan forum koordinasi</tspan></text>
+<text font-size="13" fill="#555555" text-anchor="start"><tspan x="26.0" y="363.7">Sertifikat peserta dan akses forum koordinasi</tspan><tspan x="26.0" y="380.6">setelah pelatihan</tspan></text>
+<rect x="26.0" y="422" width="108.5" height="30" rx="15.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="80.25" y="440.3">Semua level</tspan></text>
+<rect x="413.6666666666667" y="248" width="395.6666666666667" height="220" rx="14" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<rect x="413.6666666666667" y="248" width="8" height="220" rx="4" fill="#0071CE"/>
+<circle cx="465.6666666666667" cy="302" r="30" fill="#0071CE"/><g transform="translate(448.4,284.8) scale(1.438)"><rect x="2" y="5" width="15" height="14" rx="2" fill="#fff"/><path d="M17 10l5-3v10l-5-3z" fill="#fff"/></g>
+<text font-size="16" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="511.6666666666667" y="298.4">Rekaman dan video tutorial</tspan></text>
+<text font-size="13" fill="#555555" text-anchor="start"><tspan x="439.6666666666667" y="363.7">Rekaman sesi kelas dan video cara memakai templat di</tspan><tspan x="439.6666666666667" y="380.6">Google Drive</tspan></text>
+<rect x="439.6666666666667" y="422" width="108.5" height="30" rx="15.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="493.9166666666667" y="440.3">Semua level</tspan></text>
+<rect x="827.3333333333334" y="248" width="395.6666666666667" height="220" rx="14" fill="#FFFFFF" stroke="#D9D9D9" stroke-width="1.2"/>
+<rect x="827.3333333333334" y="248" width="8" height="220" rx="4" fill="#0071CE"/>
+<circle cx="879.3333333333334" cy="302" r="30" fill="#0071CE"/><g transform="translate(862.1,284.8) scale(1.438)"><path d="M3 5c3-1.5 6-1.5 9 0v15c-3-1.5-6-1.5-9 0z" fill="#fff"/><path d="M12 5c3-1.5 6-1.5 9 0v15c-3-1.5-6-1.5-9 0z" fill="#fff" opacity="0.8"/></g>
+<text font-size="16" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="925.3333333333334" y="298.4">Bahan latihan</tspan></text>
+<text font-size="13" fill="#555555" text-anchor="start"><tspan x="853.3333333333334" y="363.7">Kartu dokumen contoh, sheet latihan validasi, data</tspan><tspan x="853.3333333333334" y="380.6">contoh 3 tahun, laporan contoh</tspan></text>
+<rect x="853.3333333333334" y="422" width="146.0" height="30" rx="15.0" fill="#D7ECEC"/><text font-size="12" fill="#0D5C5B" text-anchor="middle" font-weight="bold"><tspan x="926.3333333333334" y="440.3">Dipakai di kelas</tspan></text>
+</svg>

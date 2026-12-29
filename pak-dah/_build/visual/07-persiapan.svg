@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1223 540" width="1223" height="540" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<rect x="0.0" y="0" width="391.6666666666667" height="460" rx="14" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="40.0" cy="40" r="24" fill="#0D5C5B"/><g transform="translate(26.2,26.2) scale(1.150)"><rect x="3" y="5" width="18" height="16" rx="2" fill="#fff"/><rect x="3" y="5" width="18" height="5" fill="#000" opacity="0.2"/><rect x="7" y="2.5" width="2" height="5" rx="1" fill="#fff"/><rect x="15" y="2.5" width="2" height="5" rx="1" fill="#fff"/></g>
+<text font-size="19" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="76.0" y="45.1">Sebelum kelas</tspan></text>
+<circle cx="30.0" cy="104" r="8" fill="#0071CE"/>
+<text font-size="12" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="48.0" y="102.8">Pemda</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="48.0" y="121.2">Mengirim daftar peserta per OPD dan menunjuk</tspan><tspan x="48.0" y="136.9">koordinator</tspan></text>
+<circle cx="30.0" cy="176" r="8" fill="#15908F"/>
+<text font-size="12" fill="#15908F" text-anchor="start" font-weight="bold"><tspan x="48.0" y="174.8">Peserta</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="48.0" y="193.2">Membawa daftar dan salinan dokumen kerja sama</tspan><tspan x="48.0" y="208.9">OPD-nya</tspan></text>
+<circle cx="30.0" cy="248" r="8" fill="#15908F"/>
+<text font-size="12" fill="#15908F" text-anchor="start" font-weight="bold"><tspan x="48.0" y="246.8">Peserta</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="48.0" y="265.2">Menyiapkan laptop dan akun Google yang aktif</tspan></text>
+<circle cx="30.0" cy="320" r="8" fill="#7B4C9C"/>
+<text font-size="12" fill="#7B4C9C" text-anchor="start" font-weight="bold"><tspan x="48.0" y="318.8">Sanggabiz</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="48.0" y="337.2">Membagikan templat di Google Drive dan mengecek</tspan><tspan x="48.0" y="352.9">akses</tspan></text>
+<circle cx="30.0" cy="392" r="8" fill="#7B4C9C"/>
+<text font-size="12" fill="#7B4C9C" text-anchor="start" font-weight="bold"><tspan x="48.0" y="390.8">Sanggabiz</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="48.0" y="409.2">Mengirim kuis awal 10 soal</tspan></text>
+<line x1="393.6666666666667" y1="230" x2="408.2666666666667" y2="230.0" stroke="#999999" stroke-width="3"/><polygon points="413.6666666666667,230 405.6,233.9 405.6,226.1" fill="#999999"/>
+<rect x="415.6666666666667" y="0" width="391.6666666666667" height="460" rx="14" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="455.6666666666667" cy="40" r="24" fill="#0071CE"/><g transform="translate(441.9,26.2) scale(1.150)"><circle cx="8" cy="7" r="3.5" fill="#fff"/><path d="M1 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5z" fill="#fff"/><circle cx="17" cy="8" r="3" fill="#fff" opacity="0.8"/><path d="M14 14.2c1-.5 2-.7 3-.7 3.4 0 6 2.2 6 5.5h-6.5c0-2-.9-3.6-2.5-4.8z" fill="#fff" opacity="0.8"/></g>
+<text font-size="19" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="491.6666666666667" y="45.1">Selama kelas</tspan></text>
+<circle cx="445.6666666666667" cy="104" r="8" fill="#0071CE"/>
+<text font-size="12" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="463.6666666666667" y="102.8">Pemda</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="463.6666666666667" y="121.2">Ruang dengan proyektor, colokan listrik, dan</tspan><tspan x="463.6666666666667" y="136.9">internet stabil</tspan></text>
+<circle cx="445.6666666666667" cy="176" r="8" fill="#7B4C9C"/>
+<text font-size="12" fill="#7B4C9C" text-anchor="start" font-weight="bold"><tspan x="463.6666666666667" y="174.8">Sanggabiz</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="463.6666666666667" y="193.2">Pemandu, fasilitator pendamping, dan bahan latihan</tspan></text>
+<circle cx="445.6666666666667" cy="248" r="8" fill="#7B4C9C"/>
+<text font-size="12" fill="#7B4C9C" text-anchor="start" font-weight="bold"><tspan x="463.6666666666667" y="246.8">Sanggabiz</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="463.6666666666667" y="265.2">Merekam sesi untuk peserta</tspan></text>
+<circle cx="445.6666666666667" cy="320" r="8" fill="#15908F"/>
+<text font-size="12" fill="#15908F" text-anchor="start" font-weight="bold"><tspan x="463.6666666666667" y="318.8">Peserta</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="463.6666666666667" y="337.2">Mengerjakan semua latihan dengan data OPD sendiri</tspan></text>
+<circle cx="445.6666666666667" cy="392" r="8" fill="#999999"/>
+<text font-size="12" fill="#999999" text-anchor="start" font-weight="bold"><tspan x="463.6666666666667" y="390.8">Bersama</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="463.6666666666667" y="409.2">Kelas daring memakai ruang rapat daring dan grup</tspan><tspan x="463.6666666666667" y="424.9">pesan</tspan></text>
+<line x1="809.3333333333334" y1="230" x2="823.9333333333334" y2="230.0" stroke="#999999" stroke-width="3"/><polygon points="829.3333333333334,230 821.2,233.9 821.2,226.1" fill="#999999"/>
+<rect x="831.3333333333334" y="0" width="391.6666666666667" height="460" rx="14" fill="#F2F8F9" stroke="#D9D9D9" stroke-width="1.2"/>
+<circle cx="871.3333333333334" cy="40" r="24" fill="#15908F"/><g transform="translate(857.5,26.2) scale(1.150)"><path d="M5 22V3h12l-2 4 2 4H7v11z" fill="#fff"/></g>
+<text font-size="19" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="907.3333333333334" y="45.1">Setelah kelas</tspan></text>
+<circle cx="861.3333333333334" cy="104" r="8" fill="#15908F"/>
+<text font-size="12" fill="#15908F" text-anchor="start" font-weight="bold"><tspan x="879.3333333333334" y="102.8">Peserta</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="879.3333333333334" y="121.2">Melengkapi data sesuai rencana dua minggu</tspan></text>
+<circle cx="861.3333333333334" cy="176" r="8" fill="#7B4C9C"/>
+<text font-size="12" fill="#7B4C9C" text-anchor="start" font-weight="bold"><tspan x="879.3333333333334" y="174.8">Sanggabiz</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="879.3333333333334" y="193.2">Membuka forum koordinasi pasca pelatihan</tspan></text>
+<circle cx="861.3333333333334" cy="248" r="8" fill="#7B4C9C"/>
+<text font-size="12" fill="#7B4C9C" text-anchor="start" font-weight="bold"><tspan x="879.3333333333334" y="246.8">Sanggabiz</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="879.3333333333334" y="265.2">Mengunggah rekaman dan video tutorial</tspan></text>
+<circle cx="861.3333333333334" cy="320" r="8" fill="#7B4C9C"/>
+<text font-size="12" fill="#7B4C9C" text-anchor="start" font-weight="bold"><tspan x="879.3333333333334" y="318.8">Sanggabiz</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="879.3333333333334" y="337.2">Mengirim laporan pelaksanaan ke Pemda</tspan></text>
+<circle cx="861.3333333333334" cy="392" r="8" fill="#0071CE"/>
+<text font-size="12" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="879.3333333333334" y="390.8">Pemda</tspan></text>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="879.3333333333334" y="409.2">Membagikan dashboard ke pimpinan dan TKKSD</tspan></text>
+<circle cx="10" cy="495" r="8" fill="#0071CE"/>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="26" y="497.7">Pemda</tspan></text>
+<circle cx="160" cy="495" r="8" fill="#15908F"/>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="176" y="497.7">Peserta</tspan></text>
+<circle cx="310" cy="495" r="8" fill="#7B4C9C"/>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="326" y="497.7">Sanggabiz</tspan></text>
+<circle cx="460" cy="495" r="8" fill="#999999"/>
+<text font-size="13" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="476" y="497.7">Bersama</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="end" font-style="italic"><tspan x="1223" y="496.8">Warna titik menunjukkan penanggung jawab</tspan></text>
+</svg>

@@ -1,0 +1,197 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1223 590" width="1223" height="590" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif">
+<line x1="150.0" y1="26" x2="150.0" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#1D1D1F" text-anchor="start" font-weight="bold"><tspan x="150.0" y="16.4">08.00</tspan></text>
+<line x1="284.125" y1="26" x2="284.125" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#555555" text-anchor="middle"><tspan x="284.125" y="16.4">09.00</tspan></text>
+<line x1="418.25" y1="26" x2="418.25" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#555555" text-anchor="middle"><tspan x="418.25" y="16.4">10.00</tspan></text>
+<line x1="552.375" y1="26" x2="552.375" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#555555" text-anchor="middle"><tspan x="552.375" y="16.4">11.00</tspan></text>
+<line x1="686.5" y1="26" x2="686.5" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#555555" text-anchor="middle"><tspan x="686.5" y="16.4">12.00</tspan></text>
+<line x1="820.625" y1="26" x2="820.625" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#555555" text-anchor="middle"><tspan x="820.625" y="16.4">13.00</tspan></text>
+<line x1="954.75" y1="26" x2="954.75" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#555555" text-anchor="middle"><tspan x="954.75" y="16.4">14.00</tspan></text>
+<line x1="1088.875" y1="26" x2="1088.875" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#555555" text-anchor="middle"><tspan x="1088.875" y="16.4">15.00</tspan></text>
+<line x1="1223.0" y1="26" x2="1223.0" y2="496" stroke="#D9D9D9" stroke-width="1"/>
+<text font-size="11.5" fill="#1D1D1F" text-anchor="end" font-weight="bold"><tspan x="1223.0" y="16.4">16.00</tspan></text>
+<text font-size="13" fill="#15908F" text-anchor="start" font-weight="bold"><tspan x="0" y="53.7">Basic</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="72.8">Hari 1</tspan></text>
+<rect x="151.0" y="36" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="36" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="36" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="36" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="64.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="36" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="36" width="199.1875" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="53.4">Sesi 1</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="68.0">Pentingnya Evaluasi Kerja Sama</tspan></text>
+<rect x="385.71875" y="36" width="31.53125" height="50" rx="5" fill="#15908F"/>
+<rect x="452.78125" y="36" width="232.71875" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="459.78125" y="53.4">Sesi 2</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="459.78125" y="68.0">Identifikasi IKU-A dan IKU-B</tspan></text>
+<rect x="821.625" y="36" width="31.53125" height="50" rx="5" fill="#15908F"/>
+<rect x="855.15625" y="36" width="199.1875" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="862.15625" y="53.4">Sesi 3</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="862.15625" y="68.0">Perbedaan Output dan Outcome</tspan></text>
+<rect x="1089.875" y="36" width="98.59375" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="53.4">Sesi 3</tspan></text>
+<text font-size="13" fill="#15908F" text-anchor="start" font-weight="bold"><tspan x="0" y="111.7">Basic</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="130.8">Hari 2</tspan></text>
+<rect x="151.0" y="94" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="94" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="94" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="94" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="122.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="94" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="94" width="232.71875" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="111.3">Sesi 4</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="126.0">Pengisian Data Kerja Sama di Google Sheet</tspan></text>
+<rect x="452.78125" y="94" width="199.1875" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="459.78125" y="111.3">Sesi 5</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="459.78125" y="126.0">Validasi Data</tspan></text>
+<rect x="653.96875" y="94" width="31.53125" height="50" rx="5" fill="#15908F"/>
+<rect x="821.625" y="94" width="232.71875" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="828.625" y="111.3">Sesi 6</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="828.625" y="126.0">Simulasi Entri Data 1 OPD</tspan></text>
+<rect x="1089.875" y="94" width="98.59375" height="50" rx="5" fill="#15908F"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="111.3">Sesi 7</tspan></text>
+<text font-size="13" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="0" y="169.7">Intermediate</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="188.8">Hari 1</tspan></text>
+<rect x="151.0" y="152" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="152" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="152" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="152" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="180.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="152" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="152" width="232.71875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="169.3">Sesi 1</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="184.0">Menghubungkan Evaluasi ke Perencanaan dan</tspan><tspan x="191.53125" y="195.5">Anggaran</tspan></text>
+<rect x="452.78125" y="152" width="31.53125" height="50" rx="5" fill="#0071CE"/>
+<rect x="486.3125" y="152" width="199.1875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="493.3125" y="169.3">Sesi 2</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="493.3125" y="184.0">Susunan Struktur Laporan</tspan></text>
+<rect x="821.625" y="152" width="31.53125" height="50" rx="5" fill="#0071CE"/>
+<rect x="855.15625" y="152" width="199.1875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="862.15625" y="169.3">Sesi 3</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="862.15625" y="184.0">Apa itu Looker Studio</tspan></text>
+<rect x="1089.875" y="152" width="98.59375" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="169.3">Sesi 3</tspan></text>
+<text font-size="13" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="0" y="227.7">Intermediate</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="246.8">Hari 2</tspan></text>
+<rect x="151.0" y="210" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="210" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="210" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="210" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="238.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="210" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="210" width="232.71875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="227.3">Sesi 4</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="242.0">Pembuatan Dashboard IKU dan Output</tspan></text>
+<rect x="452.78125" y="210" width="232.71875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="459.78125" y="227.3">Sesi 4</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="459.78125" y="242.0">Pembuatan Dashboard IKU dan Output</tspan></text>
+<rect x="821.625" y="210" width="232.71875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="828.625" y="227.3">Sesi 5</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="828.625" y="242.0">Menambahkan Filter dan Kontrol Interaktif</tspan></text>
+<rect x="1089.875" y="210" width="98.59375" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="227.3">Sesi 5</tspan></text>
+<text font-size="13" fill="#0071CE" text-anchor="start" font-weight="bold"><tspan x="0" y="285.7">Intermediate</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="304.8">Hari 3</tspan></text>
+<rect x="151.0" y="268" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="268" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="268" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="268" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="296.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="268" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="268" width="232.71875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="285.4">Sesi 6</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="300.0">Analisis Tren dan Selisih Antar-OPD</tspan></text>
+<rect x="452.78125" y="268" width="31.53125" height="50" rx="5" fill="#0071CE"/>
+<rect x="486.3125" y="268" width="199.1875" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="493.3125" y="285.4">Sesi 7</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="493.3125" y="300.0">Penyusunan Narasi Evaluasi</tspan></text>
+<rect x="821.625" y="268" width="98.59375" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="828.625" y="285.4">Sesi 7</tspan></text>
+<rect x="922.21875" y="268" width="132.125" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="929.21875" y="285.4">Sesi 8</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="929.21875" y="300.0">Presentasi Hasil dan</tspan><tspan x="929.21875" y="311.5">Umpan Balik</tspan></text>
+<rect x="1089.875" y="268" width="98.59375" height="50" rx="5" fill="#0071CE"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="285.4">Sesi 8</tspan></text>
+<text font-size="13" fill="#0B4F8A" text-anchor="start" font-weight="bold"><tspan x="0" y="343.7">Advanced</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="362.8">Hari 1</tspan></text>
+<rect x="151.0" y="326" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="326" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="326" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="326" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="354.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="326" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="326" width="232.71875" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="343.4">Sesi 1</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="358.0">Menganalisis Dampak Kebijakan dari Data</tspan></text>
+<rect x="452.78125" y="326" width="98.59375" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="459.78125" y="343.4">Sesi 1</tspan></text>
+<rect x="553.375" y="326" width="132.125" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="560.375" y="343.4">Sesi 2</tspan></text>
+<rect x="821.625" y="326" width="232.71875" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="828.625" y="343.4">Sesi 2</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="828.625" y="358.0">Teknik Membaca Tren dengan Pivot dan Grafik</tspan><tspan x="828.625" y="369.5">Waktu</tspan></text>
+<rect x="1089.875" y="326" width="98.59375" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="343.4">Sesi 2</tspan></text>
+<text font-size="13" fill="#0B4F8A" text-anchor="start" font-weight="bold"><tspan x="0" y="401.7">Advanced</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="420.8">Hari 2</tspan></text>
+<rect x="151.0" y="384" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="384" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="384" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="384" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="412.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="384" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="384" width="232.71875" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="401.4">Sesi 3</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="416.0">Penyusunan Temuan Evaluasi Lintas Periode</tspan></text>
+<rect x="452.78125" y="384" width="132.125" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="459.78125" y="401.4">Sesi 3</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="459.78125" y="416.0">Penyusunan Temuan</tspan><tspan x="459.78125" y="427.5">Evaluasi Lintas Periode</tspan></text>
+<rect x="586.90625" y="384" width="98.59375" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="593.90625" y="401.4">Sesi 4</tspan></text>
+<rect x="821.625" y="384" width="232.71875" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="828.625" y="401.4">Sesi 4</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="828.625" y="416.0">Penulisan Rekomendasi Berbasis Bukti</tspan></text>
+<rect x="1089.875" y="384" width="98.59375" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="401.4">Sesi 4</tspan></text>
+<text font-size="13" fill="#0B4F8A" text-anchor="start" font-weight="bold"><tspan x="0" y="459.7">Advanced</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="start"><tspan x="0" y="478.8">Hari 3</tspan></text>
+<rect x="151.0" y="442" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="1190.46875" y="442" width="31.53125" height="50" rx="4" fill="#E2A9F1"/>
+<rect x="419.25" y="442" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="687.5" y="442" width="132.125" height="50" rx="4" fill="#D9D9D9"/>
+<text font-size="11" fill="#555555" text-anchor="middle" font-weight="bold"><tspan x="753.5625" y="470.0">Ishoma</tspan></text>
+<rect x="1056.34375" y="442" width="31.53125" height="50" rx="4" fill="#D9D9D9"/>
+<rect x="184.53125" y="442" width="232.71875" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="191.53125" y="459.4">Sesi 5</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="191.53125" y="474.0">Review Studi Kasus OPD Lengkap</tspan></text>
+<rect x="452.78125" y="442" width="31.53125" height="50" rx="5" fill="#0B4F8A"/>
+<rect x="486.3125" y="442" width="199.1875" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="493.3125" y="459.4">Sesi 6</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="493.3125" y="474.0">Menyusun Laporan Evaluasi Menyeluruh</tspan></text>
+<rect x="821.625" y="442" width="132.125" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="828.625" y="459.4">Sesi 6</tspan></text>
+<text font-size="10" fill="#FFFFFF" text-anchor="start"><tspan x="828.625" y="474.0">Menyusun Laporan</tspan><tspan x="828.625" y="485.5">Evaluasi Menyeluruh</tspan></text>
+<rect x="955.75" y="442" width="98.59375" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="962.75" y="459.4">Sesi 7</tspan></text>
+<rect x="1089.875" y="442" width="98.59375" height="50" rx="5" fill="#0B4F8A"/>
+<text font-size="11.5" fill="#FFFFFF" text-anchor="start" font-weight="bold"><tspan x="1096.875" y="459.4">Sesi 7</tspan></text>
+<rect x="0" y="522" width="18" height="18" rx="4" fill="#15908F"/>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="26" y="533.2">Basic</tspan></text>
+<rect x="70.0" y="522" width="18" height="18" rx="4" fill="#0071CE"/>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="96.0" y="533.2">Intermediate</tspan></text>
+<rect x="190.4" y="522" width="18" height="18" rx="4" fill="#0B4F8A"/>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="216.4" y="533.2">Advanced</tspan></text>
+<rect x="282.0" y="522" width="18" height="18" rx="4" fill="#E2A9F1"/>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="308.0" y="533.2">Pembukaan dan penutupan harian</tspan></text>
+<rect x="532.0" y="522" width="18" height="18" rx="4" fill="#D9D9D9"/>
+<text font-size="12.5" fill="#1D1D1F" text-anchor="start"><tspan x="558.0" y="533.2">Rehat dan ishoma</tspan></text>
+<text font-size="12" fill="#555555" text-anchor="end" font-style="italic"><tspan x="1223" y="532.8">Sesi panjang berlanjut setelah rehat</tspan></text>
+</svg>
