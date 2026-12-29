@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v5 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v4 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v6 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v5 tetap disimpan sebagai arsip.
+
+v6 (29 Desember 2026) menjawab masukan Pertamina Foundation dan permintaan pengguna. Rincian ada di bagian 4c.
 
 v5 (29 Desember 2026) dibuat dari salinan v4 yang sudah diubah tim, dikirim pengguna sebagai PDF. Pengguna menemukan dua ketidaksesuaian (kutipan): "Biaya D.1–D.3 berjumlah Rp4.200.000, tetapi subtotal pengantaran tertulis Rp3.200.000" dan "Dasar penyusunan anggaran menyebut satu petugas per kota, sedangkan rincian D.3 menggunakan dua petugas per kota". Rincian ada di bagian 4b.
 
@@ -38,6 +40,34 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 | 5 | Tanggal surat | Bagian 8 |
 | 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
 | 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
+
+## 4c. Masukan Pertamina Foundation dan anggaran v6
+
+Masukan Pertamina Foundation lewat WhatsApp, 29 Desember 2026 pukul 14.04 (kutipan):
+
+> 1. Kerusakan selama proses produksi dan distribusi sampai pigura diterima sekolah dalam kondisi baik menjadi tanggung jawab Sanggabiz, termasuk biaya penggantian dan pengiriman ulang. Mohon dicantumkan pula batas waktu penyelesaian penggantiannya.
+> 2. Terdapat dua desain kolase, masing-masing untuk Balikpapan dan Tuban. Isi kolase digunakan secara seragam untuk seluruh sekolah dalam wilayah yang sama, mengacu pada desain final yang disetujui Pertamina Foundation, dengan label nama sekolah disesuaikan kepada masing-masing penerima.
+> 3. Mohon diperjelas apakah ukuran 60 × 40 cm mengacu pada ukuran cetakan foto atau ukuran keseluruhan berikut pigura. Ukuran cetakan dan ukuran luar pigura agar dicantumkan secara terpisah untuk menghindari perbedaan pemahaman saat produksi.
+
+Permintaan pengguna (kutipan): "Buatkan di harga 16 juta aja, tolong di mark up bagian cetak foto dan pigura".
+
+Jawaban di v6:
+1. Bagian 4.4 baru, Penggantian Pigura yang Rusak. Batas waktu penggantian ditetapkan Claude 7 hari kerja sejak kerusakan ditemukan. Pigura dianggap diterima baik setelah tanda terima ditandatangani. Tim bisa mengubah batas waktunya.
+2. Tabel spesifikasi memuat baris Desain dan Label nama sekolah, ditambah satu kalimat di bagian 3.2. Label nama sekolah ditaruh Claude di kartu judul kolase (bagian depan), bukan di balik pigura. Artinya ada 39 berkas cetak, satu per sekolah. Gambar contoh belum memuat label nama sekolah.
+3. Ukuran cetakan 60 x 40 cm. Ukuran luar pigura 64 x 44 cm dengan list sekitar 2 cm. Angka ukuran luar ini perkiraan Claude dan harus dicek dengan lebar list dari vendor. Garis ukur di gambar pigura diganti menjadi 64 x 44 cm.
+
+Kenaikan harga cetak dan pigura:
+
+| Baris | v5 | v6 |
+|---|---|---|
+| Cetak Balikpapan | 70.000 | 80.000 |
+| Pigura Balikpapan | 175.000 | 195.000 |
+| Cetak Tuban | 60.000 | 70.000 |
+| Pigura Tuban | 150.000 | 170.000 |
+
+Subtotal Rp 14.520.000, fee Rp 1.452.000, total Rp 15.972.000. Total tepat Rp 16.000.000 tidak bisa dicapai dengan fee 10 persen dan harga kelipatan Rp 5.000, jadi dipilih angka terdekat di bawahnya.
+
+Catatan terhadap `../ARAHAN-PRIYO.md` (keuntungan hanya lewat baris fee, tidak diselipkan di harga barang). Tafsiran Claude: kenaikan ini masih bisa dipertanggungjawabkan karena dua hal. Pertama, harga baru masih di bawah estimasi riset di v3 (cetak 90.000 dan 80.000, pigura 225.000 dan 200.000, lihat `01-RISET-HARGA.md`). Kedua, Pertamina Foundation meminta Sanggabiz menanggung penggantian dan pengiriman ulang, jadi selisihnya dipakai sebagai cadangan penggantian. Cadangan ini ditulis terbuka di bagian 5.1. Bila penawaran vendor jauh di bawah harga v6, tim perlu memutuskan apakah harga diturunkan sesuai `../STANDAR-HARGA.md` bagian 2.
 
 ## 4b. Hitungan anggaran v5
 
@@ -143,7 +173,8 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v5
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v6
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v5.js  # v5, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v4.js  # v4, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v3.js  # v3, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v2.js  # v2, arsip

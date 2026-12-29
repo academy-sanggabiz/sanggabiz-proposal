@@ -174,10 +174,10 @@ def kolase(key):
     return c
 
 
-def pigura(art, key):
+def pigura(art, key, fw=46, ukuran=("60 cm", "40 cm")):
     """Gambar tiruan kolase di dalam pigura list aluminium silver dan kaca, tergantung di dinding."""
     art = art.resize((1500, 1000), Image.LANCZOS)
-    fw = 46  # lebar list sekitar 1,8 cm pada skala ini
+    # fw: lebar list dalam px. Kolase 1500 px = 60 cm, jadi 25 px per cm. ukuran: label garis ukur luar pigura.
     BW, BH = 2100, 1500
     bg = Image.new("RGB", (BW, BH))
     bd = ImageDraw.Draw(bg)
@@ -223,12 +223,12 @@ def pigura(art, key):
     bd.line([(ox, yy), (ox + fwid, yy)], fill=(110, 110, 110), width=2)
     for x in (ox, ox + fwid):
         bd.line([(x, yy - 14), (x, yy + 14)], fill=(110, 110, 110), width=2)
-    bd.text((BW // 2, yy + 40), "60 cm", font=fs, fill=(80, 80, 80), anchor="mm")
+    bd.text((BW // 2, yy + 40), ukuran[0], font=fs, fill=(80, 80, 80), anchor="mm")
     xx = ox + fwid + 60
     bd.line([(xx, oy), (xx, oy + fhei)], fill=(110, 110, 110), width=2)
     for y in (oy, oy + fhei):
         bd.line([(xx - 14, y), (xx + 14, y)], fill=(110, 110, 110), width=2)
-    bd.text((xx + 30, oy + fhei // 2), "40 cm", font=fs, fill=(80, 80, 80), anchor="lm")
+    bd.text((xx + 30, oy + fhei // 2), ukuran[1], font=fs, fill=(80, 80, 80), anchor="lm")
     bg.convert("RGB").save(OUT / f"pigura-{key}.jpg", quality=88)
 
 
