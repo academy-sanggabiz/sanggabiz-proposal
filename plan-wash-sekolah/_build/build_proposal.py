@@ -60,7 +60,7 @@ def T(d, W, head, rows, strong=(), right=(), size=8.5):
                 p = c.paragraphs[0] if m == 0 else c.add_paragraph()
                 p.paragraph_format.space_after, p.paragraph_format.line_spacing = Pt(1), 1.05
                 if j in right: p.alignment = AL.RIGHT
-                if len(rows) <= 9 and i < len(rows): p.paragraph_format.keep_with_next = True
+                if head[0] in ("Kesiapan", "Program", "Kapan", "Peran", "Keadaan yang dihadapi sekolah") and i < len(rows): p.paragraph_format.keep_with_next = True
                 runs(p, ln, bold=(i == 0 or st), color="FFFFFF" if i == 0 else None, size=size)
             if i == 0: shade(c, TEAL)
             elif st or j == 0: shade(c, TM)
@@ -107,12 +107,12 @@ def simpan(d, nama):
     f = OUT / f"{nama}.docx"; d.save(f)
     subprocess.run(["soffice", "--headless", "--convert-to", "pdf", "--outdir", str(OUT), str(f)], check=True, capture_output=True)
 
-SS = "Foto: SuSanA Secretariat, CC BY 2.0"
+SS = "Gambar: SuSanA Secretariat, CC BY 2.0"
 
 # ---------- proposal teknis ----------
 def teknis():
     d = baru("Proposal Teknis"); H = d.add_heading
-    sampul(d, "Proposal Teknis", ("ctps.jpg", f"Tempat cuci tangan sekolah yang memakai air hujan dan dapat dijangkau pengguna kursi roda, Tanzania. {SS}"))
+    sampul(d, "Proposal Teknis", ("toilet.jpg", f"Rancangan toilet sekolah yang bisa dipakai semua siswa, Tanzania. {SS}"))
 
     H("1. Surat pengantar", 1)
     P(d, "Yth. Tim Pengadaan Yayasan Plan International Indonesia,")
@@ -168,8 +168,8 @@ def teknis():
          "Jalur landai, lebar pintu, pegangan, dan ruang gerak\nKeamanan, privasi, cahaya, dan udara\nTempat cuci tangan dan air minum untuk semua tinggi badan",
          "Peserta menandai ukuran toilet dengan lakban di lantai, lalu mencoba berputar dengan kursi roda di dalamnya. Setelah itu mereka memperbaiki denah toilet sekolah yang kurang aman.",
          "**Alat:** lakban, meteran, kursi roda\n**Media:** foto fasilitas, denah\n**Hasil:** denah toilet yang sudah diperbaiki"]], size=8)
-    foto(d, [("toilet.jpg", f"Toilet sekolah dengan jalur landai, pintu lebih lebar, dudukan, dan pegangan, Tanzania. {SS}"), ("ramp.jpg", f"Jalur landai berpegangan dengan bidang datar di depan pintu, Tanzania. {SS}")], tinggi=5.6)
-    P(d, "Foto seperti ini dipakai di Modul 1 dan 3. Peserta mencari bagian yang sudah baik dan yang masih bisa ditingkatkan, lalu membandingkannya dengan sekolah masing-masing.")
+    foto(d, [("ramp.jpg", f"Rancangan jalur landai berpegangan dengan bidang datar di depan pintu, Tanzania. {SS}"), ("toilet.jpg", f"Rancangan toilet dengan pintu lebar, lantai rata, dan tandon air hujan berkeran, Tanzania. {SS}")], tinggi=6)
+    P(d, "Rancangan seperti ini dipakai di Modul 3. Peserta mencari unsur yang membuat sarana bisa dipakai semua anak: jalur landai, pintu lebar, pegangan, keran rendah, dan penampung air hujan. Setelah itu mereka memeriksa mana yang sudah ada di sekolahnya.")
     T(d, W, HD, [
         ["**Modul 4**\nKebersihan menstruasi (MHM)\nHari 2, 1 jam 45 menit",
          "Menstruasi sebagai hal yang wajar\nKebutuhan siswa perempuan di sekolah\nPrivasi, air, sabun, tempat sampah tertutup\nMengurangi stigma",
@@ -187,7 +187,6 @@ def teknis():
          "Cara memeriksa bersama siswa\nMembaca nilai per aspek\nMemilih prioritas\nMenulis rencana yang bisa dijalankan",
          "Kelompok mengunjungi sekolah, membagi peran sebagai pemeriksa, pewawancara, dan pencatat, lalu mengisi lembar cek. Esoknya mereka menilai sekolah sendiri dan menulis rencana aksi. Kelompok lain memberi masukan saat pameran.",
          "**Alat:** lembar cek, meteran, papan jalan\n**Media:** lembar rencana aksi\n**Hasil:** satu rencana aksi per sekolah"]], size=8)
-    foto(d, [("group.jpg", f"Cuci tangan bersama di sekolah, Manolo Fortich, Filipina. {SS}"), ("girls.jpg", f"Cuci tangan di toilet siswa perempuan, Shëngjin, Albania. {SS}")], tinggi=5.2)
 
     H("6. Contoh alat yang dibawa pulang", 1).paragraph_format.page_break_before = True
     P(d, "Alat Cek WASH Sekolah membantu sekolah berpindah dari temuan ke tindakan. Lembar cek dicetak untuk dipakai di lapangan. Versi Excel menghitung nilai dan menyusun rekap secara otomatis. Gambar di bawah adalah tampilan alat dengan satu kasus latihan buatan fasilitator.")
@@ -227,7 +226,7 @@ def teknis():
     T(d, [6.5] + [1.5] * 7, ["Kegiatan, minggu mulai"] + K, [
         ["Konsultasi awal dan D1"] + G(0), ["Penyusunan bahan, tinjauan YPII, D2"] + G(0, 1, 2), ["Cetak bahan dan persiapan lokasi"] + G(2),
         ["Pelatihan TTS dan Belu"] + G(3), ["Perbaikan bahan dari dua lokasi"] + G(3), ["Pelatihan Manggarai"] + G(4),
-        ["Rekap rencana aksi dan kuis, D4"] + G(4, 5), ["Draf laporan akhir"] + G(5), ["Laporan akhir setelah masukan YPII, D5"] + G(6)], size=8)
+        ["Rekap rencana aksi dan kuis, D4"] + G(4, 5), ["Draf dan laporan akhir, D5"] + G(5, 6)], size=8)
 
     H("10. Cara mengetahui pelatihan berhasil", 1)
     T(d, [3.6, 6.7, 6.7], ["Kapan", "Yang kami lihat", "Tanda berhasil"], [
@@ -253,7 +252,7 @@ def teknis():
         ["Kelas LingoTalk", "Pengelolaan lebih dari 350 kelas untuk 28 lebih lembaga pemerintah dan nonpemerintah", "Sejak Juli 2023, lebih dari 1.000 peserta"],
         ["Program Prakerja", "Pelatihan layanan pelanggan, akuntansi UMKM, dan kewirausahaan", "2023 dan 2024, sekitar 4.000 peserta"],
         ["Otoritas Jasa Keuangan Yogyakarta", "Pelatihan dengan simulasi dan studi kasus", "April 2025, 50 peserta"]])
-    foto(d, [("techpath-1.jpg", "Diskusi kelas TechPath Bojonegoro. Foto: Sanggabiz"), ("techpath-2.jpg", "Latihan bersama peserta TechPath Bojonegoro. Foto: Sanggabiz")], tinggi=5.4)
+    foto(d, [("techpath-1.jpg", "Diskusi kelas TechPath Bojonegoro. Foto: Sanggabiz"), ("techpath-2.jpg", "Latihan peserta TechPath Bojonegoro. Foto: Sanggabiz")], tinggi=4.2)
     P(d, "Referensi klien: [ISI TIM: nama dan kontak yang sudah memberi izin]")
 
     H("13. Kesesuaian dengan RfP", 1)
@@ -265,7 +264,7 @@ def teknis():
     H("Sumber", 2)
     B(d, ["RfP-IDN/XII/2026/909 dan TOR lampirannya, YPII, 23 Desember 2026.",
           "Angka 79 persen: studi Plan Indonesia dan SMERU Research Institute 2018, dikutip dalam siaran pers Plan Indonesia tentang Buku Panduan STBM di Sekolah/Madrasah, 13 September 2022.",
-          "Foto fasilitas: SuSanA Secretariat melalui Wikimedia Commons, lisensi CC BY 2.0, dipotong menyesuaikan halaman. Foto-foto itu contoh dari negara lain dan tidak menggambarkan sekolah sasaran AIR SETARA."])
+          "Gambar rancangan fasilitas: SuSanA Secretariat melalui Wikimedia Commons, lisensi CC BY 2.0, dipotong menyesuaikan halaman. Gambar itu contoh dari Tanzania dan tidak menggambarkan sekolah sasaran AIR SETARA."])
     simpan(d, "v1 Proposal Teknis WASH in Schools - Sanggabiz")
 
 # ---------- anggaran ----------

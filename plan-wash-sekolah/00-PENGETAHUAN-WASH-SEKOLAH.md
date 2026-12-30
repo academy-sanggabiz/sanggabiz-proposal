@@ -208,7 +208,7 @@ Dasar hitungan:
 
 > kalau ada tulisan belum di uji coba ya jangan di tulis
 
-Komentar itu semula tentang dokumen lain. Pengguna kemudian menulis bahwa yang dimaksud adalah pekerjaan WASH. Penerapannya: foto fasilitas nyata dan tangkapan layar alat yang benar-benar bisa dibuka, bukan ilustrasi buatan sendiri. Hal yang belum diuji dicatat di berkas ini (bagian 10 butir 7), tidak di proposal.
+Komentar itu semula tentang dokumen lain. Pengguna kemudian menulis bahwa yang dimaksud adalah pekerjaan WASH. Penerapannya: gambar rancangan fasilitas yang sudah ada dan tangkapan layar alat yang benar-benar bisa dibuka, bukan ilustrasi buatan sendiri. Hal yang belum diuji dicatat di berkas ini (bagian 10 butir 7), tidak di proposal.
 
 ## 13. Riwayat
 
@@ -226,4 +226,4 @@ Komentar itu semula tentang dokumen lain. Pengguna kemudian menulis bahwa yang d
 6. [CARI] Sasaran AIR SETARA: https://www.antaranews.com/berita/5789753/danantara-indonesia-trust-luncurkan-program-air-bersih-hingga-beasiswa
 7. [CARI] WASH dan renovasi sekolah: https://www.unicef.org/indonesia/id/media/25121/file/ringkasan-kebijakan-wash-program-renovasi-sekolah.pdf
 8. [CARI] Buku saku disabilitas DKI: https://dcktrp.jakarta.go.id/web-dcktrp-be/storage/ppid/informasi_publik/Buku%20Saku%20Disabilitas%20(Final).pdf
-9. Foto fasilitas: Wikimedia Commons, SuSanA Secretariat, CC BY 2.0. Rincian per foto di `_build/assets/SUMBER-FOTO.md`.
+9. Gambar rancangan fasilitas: Wikimedia Commons, SuSanA Secretariat, CC BY 2.0. Rincian per gambar di `_build/assets/SUMBER-FOTO.md`.
