@@ -1,6 +1,8 @@
 # Catatan tim: proposal artefak PIED 2026
 
-Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v9 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v8 tetap disimpan sebagai arsip.
+Mulai dari sini bila mau memakai atau merevisi proposal. Proposal terbaru: `proposal/v10 Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`. v1 sampai v9 tetap disimpan sebagai arsip.
+
+v10 (30 Desember 2026) dibuat dari catatan tim. Rincian ada di bagian 4g.
 
 v9 (29 Desember 2026) dibuat atas permintaan (kutipan): "Bagian anggaran Untuk mark up harga cetak dan pigura in total untuk spare kerusakan @5 pcs/kota.tolong buatkan naikin aja harganya jadi maks 17.500.000". Rincian ada di bagian 4f.
 
@@ -46,6 +48,36 @@ Sumber data kegiatan: Laporan Pelaksanaan Kegiatan PIED Kota Balikpapan (13 Nove
 | 5 | Tanggal surat | Bagian 8 |
 | 6 | Logo resmi Pertamina Foundation (dan logo lain bila diminta) untuk mengganti kotak "LOGO PERTAMINA FOUNDATION" di desain | Desain kolase |
 | 7 | Foto asli resolusi penuh dari folder dokumentasi (bit.ly/DokumentasiPIEDBalikpapan dan bit.ly/DokumentasiPIEDTuban) untuk berkas cetak 300 dpi | Tahap 1 |
+
+## 4g. Catatan tim 30 Desember 2026 dan v10
+
+Catatan tim (kutipan):
+
+> - ukuran portrait 40x60
+> - untuk desain eye catching, foto utama (foto bersama) ukurannya besar (majority dari bingkai) >> foto gede di atas (3/4 figura)
+> - di desain tersebut ada foto lain untuk mempercantik (foto pejabat, kegiatan, anaknya) >> foto kecil, jumlahnya dipangkas
+> - judul kegiatan ditambahkan (dibawah), logo pertamina (kanan atas)
+> - di bawahnya ada deskripsi kegiatan (caption untuk kegiatan mengenai figura tersebut) >> latar belakang bisa putih (1/3 bawah)
+> - desain dikirim senin pekan depan
+> - BAST udah ada ttd dari kita sebelum dikasi ke kurir
+> - nyari kurir di tuban dan balikpapan untuk harga pengantaran figura
+> - surat permohonan izin/pemberitahuan untuk pemberian figura dari PF
+> - anggaran D bisa coba di anggaran 2 jutaan in total
+
+Yang dikerjakan:
+1. **Desain portrait** di `_build/build_kolase_portrait.py`. Foto bersama dari atas sampai 60 persen tinggi, enam foto kecil di garis batas (2 pejabat, 2 kegiatan, 2 anak), lalu latar putih berisi judul, kota dan tanggal, deskripsi kegiatan, dan label nama sekolah. Foto bersama dan enam foto kecil bersama-sama mengisi sekitar dua pertiga sampai tiga perempat tinggi, dan latar putih mengisi sepertiga bawah.
+   - Foto bersama Balikpapan memakai `foto-balikpapan/balikpapan-034.jpg` (lebar 1500 px) karena `b338.jpg` hanya 383 px. Foto bersama melebar, jadi sisi kiri dan kanannya terpotong di bingkai tegak.
+   - Logo Pertamina belum ada di repo. Desain memakai kotak penanda sampai berkas resmi disimpan sebagai `_build/assets/logo-pertamina.png`.
+   - Deskripsi kegiatan memakai angka kehadiran dari laporan kegiatan (Balikpapan 54 guru dari 24 sekolah, Tuban 29 guru dari 20 sekolah).
+   - Pilihan pejabat: Balikpapan Ketua Tim Kurikulum Disdikbud dan Manager Comrel Pertamina Patra Niaga, Tuban Bupati dan Perwakilan Fuel Terminal Manager. Tim bisa menggantinya.
+   - `--cetak --semua` membuat 39 berkas cetak 300 dpi, satu per sekolah, di `_build/out/cetak/` (tidak di-commit).
+2. **Ukuran:** cetakan 40 x 60 cm tegak, dalam pigura 40 x 60 cm, luar 48 x 68 cm.
+3. **Jadwal:** desain dikirim Senin, 4 Januari 2027 (ditulis di bagian 4.1).
+4. **Kurir:** lihat `01-RISET-HARGA.md` bagian kurir. Dipakai Balikpapan Rp 50.000 dan Tuban Rp 60.000 per sekolah [E], jumlah Rp 2.160.000.
+5. **BAST** di `dokumen/Draf BAST Pigura PIED 2026.docx`, satu halaman per sekolah, dicetak rangkap dua dan ditandatangani Sanggabiz sebelum diserahkan ke kurir.
+6. **Surat pemberitahuan** di `dokumen/Draf Surat Pemberitahuan Pertamina Foundation.docx`, untuk diperiksa dan ditandatangani Pertamina Foundation. Tembusan ke dua dinas pendidikan bisa dihapus.
+
+Anggaran v10: harga cetak dan pigura sama dengan v9. Kelompok D diganti kurir per sekolah, Rp 2.160.000. Subtotal Rp 13.460.000, fee Rp 1.346.000, total Rp 14.806.000.
 
 ## 4f. Anggaran v9, cadangan pigura rusak
 
@@ -229,7 +261,10 @@ python3 -I pied-pertamina/_build/build_kolase.py
 python3 -I pied-pertamina/_build/build_kolase_polaroid.py
 python3 -I pied-pertamina/_build/build_alur.py
 python3 -I pied-pertamina/_build/build_alur.py --compro
-NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v9
+python3 -I pied-pertamina/_build/build_kolase_portrait.py              # desain portrait v10
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js     # v10
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v9.js  # v9, arsip
+NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_dokumen_serah_terima.js  # draf BAST dan surat
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v8.js  # v8, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v7.js  # v7, arsip
 NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal_v6.js  # v6, arsip

@@ -1,9 +1,9 @@
-// Membuat proposal docx artefak PIED, v9. Jalankan dari akar repo:
+// Membuat proposal docx artefak PIED, v10. Jalankan dari akar repo:
 //   python3 -I pied-pertamina/_build/build_kolase_polaroid.py && python3 -I pied-pertamina/_build/build_alur.py --compro
 //   NODE_PATH=$(npm root -g) node pied-pertamina/_build/build_proposal.js
 // Bentuk halaman mengikuti "v3 Proposal EO Workshop Pembelajaran Berdiferensiasi - SLB dan SD Balikpapan"
 // (sampul biru tua penuh, Montserrat, judul bab bergaris kuning, satu bab per halaman, tabel anggaran
-// berkolom Kode, Uraian, Volume, Frekuensi, Harga, Jumlah). Arsip: build_proposal_v1.js, build_proposal_v2.js, build_proposal_v3.js, build_proposal_v4.js, build_proposal_v5.js, build_proposal_v6.js, build_proposal_v7.js, build_proposal_v8.js.
+// berkolom Kode, Uraian, Volume, Frekuensi, Harga, Jumlah). Arsip: build_proposal_v1.js, build_proposal_v2.js, build_proposal_v3.js, build_proposal_v4.js, build_proposal_v5.js, build_proposal_v6.js, build_proposal_v7.js, build_proposal_v8.js, build_proposal_v9.js.
 // v3: daftar 39 sekolah dari Lampiran I Pertamina Foundation, desain kolase polaroid, isi tiap subbab diringkas.
 // v4: anggaran disesuaikan dengan batas Rp 250.000 per pigura dan total paling banyak Rp 15.000.000 termasuk fee.
 // v5: mengikuti salinan v4 yang diubah tim (desain, pigura Balikpapan, baris pengantaran, catatan pajak), dengan penjumlahan kelompok D diperbaiki dan petugas satu orang per kota.
@@ -11,6 +11,7 @@
 // v7: pengantaran lima hari kerja di setiap kota, masing-masing oleh tim sendiri. Total tetap.
 // v8: harga cetak dan pigura kembali ke v5, satu petugas lokal bermobil per kota selama lima hari, pigura dalam 60 x 40 cm dan luar 68 x 48 cm.
 // v9: harga cetak dan pigura dinaikkan untuk cadangan pigura rusak, total paling banyak Rp 17.500.000.
+// v10: arahan tim 30 Desember 2026. Portrait 40 x 60 cm (luar 48 x 68 cm), desain foto bersama besar, kurir lokal dengan BAST, surat pemberitahuan dari Pertamina Foundation, pengantaran sekitar Rp 2 juta.
 const fs = require("fs");
 const path = require("path");
 const {
@@ -18,7 +19,7 @@ const {
   AlignmentType, BorderStyle, WidthType, ShadingType, HeightRule, LevelFormat, VerticalAlign,
 } = require("docx");
 
-const VERSI = "v9";
+const VERSI = "v10";
 const OUT = path.join(__dirname, "..", "proposal", `${VERSI} Proposal Desain Cetak dan Distribusi Artefak PIED 2026 - Balikpapan dan Tuban.docx`);
 const A = (f) => path.join(__dirname, "assets", f);
 const O = (f) => path.join(__dirname, "out", f);
@@ -117,18 +118,18 @@ const N_BPP = BALIKPAPAN.length, N_TBN = TUBAN.length, N_ALL = N_BPP + N_TBN;
 const ANGGARAN = [
   { kode: "A", group: "Desain Kolase" },
   ["Desain kolase per kota dan label nama sekolah, dua kali revisi", 2, "desain", 1, "paket", 300000],
-  ["Cetak uji warna 60 x 40 cm", 2, "lembar", 1, "kali", 70000],
+  ["Cetak uji warna 40 x 60 cm", 2, "lembar", 1, "kali", 70000],
   { kode: "B", group: `Cetak dan Pigura, Kota Balikpapan (${N_BPP} sekolah)` },
-  ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_BPP, "lembar", 1, "kali", 80000, "cetak"],
+  ["Cetak foto 40 x 60 cm, kertas doff kualitas lab", N_BPP, "lembar", 1, "kali", 80000, "cetak"],
   ["Pigura aluminium silver berkaca dan gantungan, pasang cetakan", N_BPP, "unit", 1, "kali", 205000, "pigura"],
   ["Kemasan pelindung sudut dan plastik gelembung", N_BPP, "unit", 1, "kali", 10000, "kemasan"],
   { kode: "C", group: `Cetak dan Pigura, Kabupaten Tuban (${N_TBN} sekolah)` },
-  ["Cetak foto 60 x 40 cm, kertas doff kualitas lab", N_TBN, "lembar", 1, "kali", 70000, "cetak"],
+  ["Cetak foto 40 x 60 cm, kertas doff kualitas lab", N_TBN, "lembar", 1, "kali", 70000, "cetak"],
   ["Pigura aluminium silver berkaca dan gantungan, pasang cetakan", N_TBN, "unit", 1, "kali", 170000, "pigura"],
   ["Kemasan pelindung sudut dan plastik gelembung", N_TBN, "unit", 1, "kali", 10000, "kemasan"],
   { kode: "D", group: "Pengantaran dan Serah Terima" },
-  ["Petugas lokal dengan mobil sendiri, termasuk bensin dan parkir, Kota Balikpapan", 1, "orang", 5, "hari", 480000],
-  ["Petugas lokal dengan mobil sendiri, termasuk bensin dan parkir, Kabupaten Tuban", 1, "orang", 5, "hari", 430000],
+  ["Kurir mobil ke sekolah, membawa kembali BAST dan foto serah terima, Kota Balikpapan", N_BPP, "sekolah", 1, "kali", 50000],
+  ["Kurir mobil ke sekolah, membawa kembali BAST dan foto serah terima, Kabupaten Tuban", N_TBN, "sekolah", 1, "kali", 60000],
 ];
 const angka = (v) => String(v).replace(".", ",");
 let SUBTOTAL = 0;
@@ -204,7 +205,7 @@ const sampul = [
     width: { size: W, type: WidthType.DXA }, columnWidths: [3212, 3213, 3213],
     rows: [new TableRow({ children: [
       [`${N_ALL} sekolah`, `${N_BPP} di Kota Balikpapan dan ${N_TBN} di Kabupaten Tuban`],
-      ["60 x 40 cm", "Ukuran cetakan foto, dalam pigura aluminium silver berkaca"],
+      ["40 x 60 cm", "Ukuran cetakan foto tegak, dalam pigura aluminium silver berkaca"],
       ["Sampai serah terima", "Desain, cetak, pigura, pengantaran, dan laporan"],
     ].map(([a, b], i) => new TableCell({
       width: { size: 3212 + (i ? 1 : 0), type: WidthType.DXA },
@@ -226,19 +227,19 @@ const bab1 = [
   h2("1.2 Lingkup Pekerjaan Sanggabiz"),
   bullet(`Desain dua kolase, satu untuk Kota Balikpapan dan satu untuk Kabupaten Tuban.`),
   bullet(`Cetak foto dan pemasangan pigura untuk ${N_ALL} sekolah.`),
-  bullet(`Pengantaran dan serah terima pigura ke setiap sekolah.`),
-  bullet(`Laporan distribusi berisi foto serah terima dan tanda terima.`),
+  bullet(`Pengantaran pigura ke setiap sekolah melalui kurir lokal, dengan BAST yang sudah ditandatangani Sanggabiz.`),
+  bullet(`Laporan distribusi berisi foto serah terima dan BAST.`),
   h2("1.3 Tujuan"),
   p(`**Tujuan umum.** Menyerahkan satu kolase dokumentasi PIED 2026 berpigura kepada setiap sekolah sasaran di Kota Balikpapan dan Kabupaten Tuban.`),
   p(`**Tujuan khusus.**`, { after: 60 }),
   bullet(`${N_ALL} pigura tiba utuh dan diterima kepala sekolah atau wakilnya.`),
-  bullet(`Setiap serah terima punya foto dan tanda terima berstempel sekolah.`),
+  bullet(`Setiap serah terima punya foto dan BAST yang ditandatangani dan distempel sekolah.`),
   bullet(`Laporan distribusi selesai paling lambat empat minggu setelah proposal disetujui.`),
   h2("1.4 Indikator Keberhasilan"),
   table([2300, 3400, 3938], ["Indikator", "Target", "Cara mengukur"], [
     ["Persetujuan desain", "2 desain disetujui", "Persetujuan tertulis Pertamina Foundation"],
     ["Kondisi pigura", `${N_ALL} pigura utuh saat diserahkan`, "Foto serah terima"],
-    ["Penerimaan", `${N_ALL} sekolah menerima`, "Tanda terima berstempel sekolah"],
+    ["Penerimaan", `${N_ALL} sekolah menerima`, "BAST berstempel sekolah"],
     ["Ketepatan waktu", "Selesai dalam empat minggu", "Tanggal penyerahan laporan"],
   ]),
   h2("1.5 Tentang Sanggabiz"),
@@ -263,28 +264,26 @@ const bab2 = [
   h1("2. Artefak dan Sekolah Penerima"),
   h2("2.1 Spesifikasi Artefak"),
   table([2300, W - 2300], ["Bagian", "Spesifikasi"], [
-    ["Ukuran cetakan", "60 x 40 cm, posisi mendatar"],
-    ["Ukuran dalam pigura", "60 x 40 cm, sama dengan ukuran cetakan. Tepi cetakan sekitar 0,5 cm tertutup list, jadi desain memberi ruang aman di tepi"],
-    ["Ukuran luar pigura", "68 x 48 cm, lebar list 4 cm"],
-    ["Desain", "Dua desain, satu untuk Kota Balikpapan dan satu untuk Kabupaten Tuban. Isi kolase sama untuk semua sekolah di kota yang sama, mengikuti desain final yang disetujui Pertamina Foundation"],
-    ["Isi kolase", "23 foto kegiatan, termasuk sambutan dan foto bersama, serta 7 foto anak penerima Beasiswa Sobat Istimewa"],
-    ["Label nama sekolah", "Dicetak pada kartu judul kolase dan disesuaikan untuk setiap sekolah penerima"],
+    ["Ukuran cetakan", "40 x 60 cm, posisi tegak (portrait)"],
+    ["Ukuran dalam pigura", "40 x 60 cm, sama dengan ukuran cetakan. Tepi cetakan sekitar 0,5 cm tertutup list, jadi desain memberi ruang aman di tepi"],
+    ["Ukuran luar pigura", "48 x 68 cm, lebar list 4 cm"],
+    ["Desain", "Dua desain, satu untuk Kota Balikpapan dan satu untuk Kabupaten Tuban. Isi desain sama untuk semua sekolah di kota yang sama, mengikuti desain final yang disetujui Pertamina Foundation"],
+    ["Isi desain", "Foto bersama berukuran besar di bagian atas, logo Pertamina di kanan atas, enam foto pendukung (pejabat, kegiatan, dan anak penerima beasiswa), lalu judul kegiatan dan deskripsi kegiatan di latar putih bagian bawah"],
+    ["Label nama sekolah", "Dicetak di bagian paling bawah desain dan disesuaikan untuk setiap sekolah penerima"],
     ["Cetak", "Kertas foto doff kualitas lab, 300 dpi"],
     ["Pigura", "List aluminium silver dengan kaca bening"],
     ["Bagian belakang", "Papan penutup dan gantungan"],
     ["Kemasan", "Pelindung sudut dan plastik gelembung"],
   ], { bold: [true, false] }),
   spacer(160),
-  centerImg(O("pigura-polaroid-tuban.jpg"), 315, 230, "jpg"),
-  caption("Gambar 1. Kolase PIED Kabupaten Tuban, cetakan 60 x 40 cm di dalam pigura"),
   new Table({
     width: { size: W, type: WidthType.DXA }, columnWidths: [W / 2, W / 2],
-    rows: [new TableRow({ children: ["kolase-polaroid-balikpapan.jpg", "kolase-polaroid-tuban.jpg"].map((f) => new TableCell({
+    rows: [new TableRow({ children: ["pigura-portrait-balikpapan.jpg", "pigura-portrait-tuban.jpg"].map((f) => new TableCell({
       width: { size: W / 2, type: WidthType.DXA }, borders: noBorders, margins: { left: 60, right: 60 },
-      children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [img(O(f), 255, 170, "jpg")] })],
+      children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [img(O(f), 225, 273, "jpg")] })],
     })) })],
   }),
-  caption("Gambar 2. Desain kolase Kota Balikpapan (kiri) dan Kabupaten Tuban (kanan)"),
+  caption("Gambar 1. Desain Kota Balikpapan (kiri) dan Kabupaten Tuban (kanan), cetakan 40 x 60 cm di dalam pigura"),
   new Paragraph({ heading: "Heading2", children: [new TextRun("2.2 Sekolah Penerima")], pageBreakBefore: true, keepNext: true }),
   p(`Satu pigura untuk setiap sekolah, ${N_ALL} pigura seluruhnya. Daftar mengikuti Lampiran I Daftar Sekolah Sasaran PIED 2026 dari Pertamina Foundation.`, { keepNext: true }),
   tabelSekolah(),
@@ -297,16 +296,16 @@ const bab3 = [
   table([2300, W - 2300], ["Hal", "Keterangan"], [
     ["Fokus", "Artefak dokumentasi PIED 2026 untuk sekolah sasaran"],
     ["Sekolah", `${N_ALL} sekolah: ${N_BPP} di Kota Balikpapan dan ${N_TBN} di Kabupaten Tuban`],
-    ["Artefak", "Cetakan kolase 60 x 40 cm dalam pigura aluminium silver berkaca, ukuran luar 68 x 48 cm"],
-    ["Hasil", `${N_ALL} pigura diterima sekolah, foto serah terima, tanda terima, dan laporan distribusi`],
+    ["Artefak", "Cetakan 40 x 60 cm dalam pigura aluminium silver berkaca, ukuran luar 48 x 68 cm"],
+    ["Hasil", `${N_ALL} pigura diterima sekolah, foto serah terima, BAST, dan laporan distribusi`],
   ]),
   h2("3.2 Alur Pekerjaan"),
   centerImg(O("alur-kerja-compro.png"), 500, 187),
   caption("Gambar 3. Empat tahap pekerjaan"),
   p(`**Desain.** Dua desain dikirim dalam bentuk PDF dengan dua kali kesempatan revisi. Desain final yang disetujui Pertamina Foundation dipakai untuk semua sekolah di kota tersebut. Yang berbeda hanya label nama sekolah.`),
   p(`**Cetak dan pigura.** Setelah desain disetujui, kolase dicetak dan dipasang pada pigura, lalu diperiksa satu per satu.`),
-  p(`**Distribusi.** Jadwal serah terima disepakati dengan setiap sekolah, lalu pigura diantar.`),
-  p(`**Laporan.** Daftar ${N_ALL} sekolah, tanggal serah terima, nama penerima, foto, dan tanda terima.`),
+  p(`**Distribusi.** Pigura diantar kurir lokal bersama BAST yang sudah ditandatangani Sanggabiz dan surat pemberitahuan dari Pertamina Foundation.`),
+  p(`**Laporan.** Daftar ${N_ALL} sekolah, tanggal serah terima, nama penerima, foto, dan BAST.`),
   h2("3.3 Pemeriksaan Mutu"),
   table([2300, 4300, 3038], ["Aspek", "Yang diperiksa", "Waktu"], [
     ["Desain", "Isi kolase dan ejaan label", "Minggu 1"],
@@ -321,29 +320,30 @@ const bab4 = [
   h2("4.1 Waktu Pelaksanaan"),
   p(`Pekerjaan selesai dalam empat minggu sejak proposal disetujui.`),
   table([2300, 2000, W - 4300], ["Tahap", "Waktu", "Keterangan"], [
-    ["Desain dan persetujuan", "Minggu 1", "Dua desain kolase dikirim untuk disetujui"],
+    ["Desain dan persetujuan", "Minggu 1", "Dua desain dikirim Senin, 4 Januari 2027, untuk disetujui"],
     ["Cetak dan pigura", "Minggu 2", `${N_ALL} pigura dicetak, dipasang, dan diperiksa`],
     ["Distribusi", "Minggu 3", `Pengantaran ke ${N_BPP} sekolah di Balikpapan dan ${N_TBN} sekolah di Tuban`],
     ["Laporan", "Minggu 4", "Laporan distribusi diserahkan kepada Pertamina Foundation"],
   ], { bold: [true, false, false] }),
-  h2("4.2 Pembagian Hari Pengantaran"),
-  p(`Pengantaran di kedua kota berjalan bersamaan. Setiap kota punya tim sendiri.`),
-  table([2600, 2400, 2000, W - 7000], ["Kota", "Tim", "Hari", "Sekolah"], [
-    ["Kota Balikpapan", "1 petugas lokal bermobil", "5 hari kerja", `${N_BPP} sekolah, 3 sampai 4 sekolah per hari`],
-    ["Kabupaten Tuban", "1 petugas lokal bermobil", "5 hari kerja", `${N_TBN} sekolah, 4 sampai 5 sekolah per hari`],
-  ], { bold: [true, false, false, false] }),
-  h2("4.3 Urutan Serah Terima di Setiap Sekolah"),
-  table([1500, 1500, W - 3000], ["Urutan", "Durasi", "Kegiatan"], [
-    ["1", "5 menit", "Tiba dan melapor ke tata usaha"],
-    ["2", "10 menit", "Membuka kemasan dan memeriksa pigura bersama pihak sekolah"],
-    ["3", "10 menit", "Serah terima kepada kepala sekolah atau wakilnya, tanda tangan dan stempel"],
-    ["4", "5 menit", "Foto serah terima"],
-  ], { align: [AlignmentType.CENTER, AlignmentType.CENTER, null] }),
-  h2("4.4 Penggantian Pigura yang Rusak"),
+  h2("4.2 Pengantaran oleh Kurir"),
+  p(`Pigura diantar kurir lokal di setiap kota dengan mobil tertutup selama 5 hari kerja. Pengantaran ke ${N_BPP} sekolah di Kota Balikpapan dan ${N_TBN} sekolah di Kabupaten Tuban berjalan bersamaan.`),
+  h2("4.3 Serah Terima dan BAST"),
+  table([1300, W - 1300], ["Urutan", "Kegiatan"], [
+    ["1", "Sebelum pigura diserahkan ke kurir, BAST rangkap dua untuk setiap sekolah sudah ditandatangani Sanggabiz"],
+    ["2", "Kurir menyerahkan pigura, BAST, dan surat pemberitahuan kepada kepala sekolah atau wakilnya"],
+    ["3", "Pihak sekolah memeriksa kondisi pigura"],
+    ["4", "Sekolah menandatangani dan menstempel BAST. Satu rangkap untuk sekolah, satu dibawa kembali kurir"],
+    ["5", "Kurir memotret serah terima dan mengirim foto serta BAST ke Sanggabiz pada hari yang sama"],
+  ], { align: [AlignmentType.CENTER, null] }),
+  h2("4.4 Surat Pemberitahuan dari Pertamina Foundation"),
+  bullet(`Pertamina Foundation menerbitkan surat pemberitahuan pemberian pigura kepada setiap sekolah penerima, dan bila diperlukan permohonan izin kepada dinas pendidikan setempat.`),
+  bullet(`Sanggabiz menyiapkan draf surat dan daftar sekolah untuk ditandatangani Pertamina Foundation.`),
+  bullet(`Surat dikirim ke sekolah sebelum pengantaran, dan salinannya dibawa kurir bersama pigura.`),
+  h2("4.5 Penggantian Pigura yang Rusak"),
   bullet(`Kerusakan selama produksi dan pengantaran, sampai pigura diterima sekolah dalam kondisi baik, menjadi tanggung jawab Sanggabiz.`),
   bullet(`Biaya cetak ulang, pigura pengganti, dan pengiriman ulang ditanggung Sanggabiz, tanpa tambahan biaya bagi Pertamina Foundation.`),
   bullet(`Pigura pengganti diterima sekolah paling lambat 7 hari kerja sejak kerusakan ditemukan.`),
-  bullet(`Pigura dianggap diterima dalam kondisi baik setelah sekolah menandatangani tanda terima.`),
+  bullet(`Pigura dianggap diterima dalam kondisi baik setelah sekolah menandatangani BAST.`),
 ];
 
 // ---------- 5. Anggaran ----------
@@ -353,7 +353,7 @@ const bab5 = [
   bullet(`Cetak, pigura, dan kemasan dihitung satu set per sekolah: ${N_BPP} untuk Balikpapan dan ${N_TBN} untuk Tuban.`),
   bullet(`Harga cetak dan pigura sudah termasuk cadangan untuk mengganti pigura yang rusak sebelum diterima sekolah.`),
   bullet(`Desain dihitung dua, satu per kota.`),
-  bullet(`Pengantaran dihitung lima hari kerja di setiap kota. Setiap kota punya tim sendiri, yaitu satu petugas lokal yang membawa mobil sendiri. Tarif harian sudah termasuk bensin dan parkir.`),
+  bullet(`Pengantaran dihitung per sekolah memakai kurir lokal dengan mobil, termasuk membawa kembali BAST dan foto serah terima.`),
   bullet(`Fee manajemen 10 persen dari subtotal, mencakup koordinasi jadwal dengan sekolah dan laporan distribusi.`),
   h2("5.2 Ringkasan Anggaran"),
   table([4200, 2900, W - 7100], ["Komponen", "Jumlah (Rp)", "Rata-rata per pigura (Rp)"], [

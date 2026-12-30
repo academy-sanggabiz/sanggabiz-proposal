@@ -229,6 +229,8 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 18 Desember 2026 | Pigura list aluminium silver 60 x 40 cm, kaca, papan belakang, gantungan | Pembanding bingkai 40 x 60 berkaca Rp 64.300 - 196.900, paket cetak dan frame di Tuban Rp 161.530 [P]. Dipakai Balikpapan Rp 225.000, Tuban Rp 200.000 [E] | Informa (Ruparupa, Tokopedia), BigGo, MSPRINTING Tuban | Termasuk memasang cetakan. Tunggu tiga penawaran per kota | Artefak PIED |
 | 18 Desember 2026 | Sewa mobil dengan sopir | Balikpapan Rp 650.000 - 750.000 per hari belum BBM [P]. Dipakai Balikpapan Rp 750.000, Tuban Rp 600.000 [E] | Astra Otoshop, GridOto | Distribusi pigura ke sekolah | Artefak PIED |
 | 18 Desember 2026 | Desain kolase dokumentasi per kota | Rp 1.500.000 per desain, dua kali revisi [E] | Belum ada acuan | Kolase 60 x 40 cm, tujuh foto | Artefak PIED |
+| 29 Desember 2026 | Pigura 40 x 60 cm list aluminium silver dan kaca | Rp 240.000 per unit belum ongkir. Belum jelas termasuk cetak atau tidak | Disampaikan pengguna di chat, vendor belum disebut | Harga asli menurut tim | Artefak PIED |
+| 30 Desember 2026 | Kurir mobil dalam kota untuk satu pigura berkaca | GrabExpress Instant Car mulai Rp 20.000 [P]. Mobil ekonomi Deliveree Rp 3.000 - 6.000 per km, minimum Rp 22.000, Jabodetabek [P]. Dipakai Balikpapan Rp 50.000, Tuban Rp 60.000 per sekolah [E] | grab.com, deliveree.com | Tarif kota Balikpapan dan Tuban tidak dipublikasikan. Cek di aplikasi atau minta penawaran kurir lokal | Artefak PIED |
 
 ## 9. Sumber
 

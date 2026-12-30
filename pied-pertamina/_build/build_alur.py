@@ -25,10 +25,10 @@ if COMPRO:
     NAVY, BLUE, CYAN, LIGHT = (11, 57, 109), (11, 57, 109), (255, 192, 12), (238, 243, 249)
 
 TAHAP = [
-    ("1", "Desain", "Minggu 1", [["Pilih foto terbaik", "tiap kota"], ["Susun kolase", "60 x 40 cm"], ["Persetujuan Pertamina", "Foundation"]], "2 desain kolase"),
-    ("2", "Cetak dan pigura", "Minggu 2", [["Cetak uji warna"], ["Cetak foto", "60 x 40 cm"], ["Pasang pigura dan", "periksa satu per satu"]], "39 pigura siap gantung"),
-    ("3", "Distribusi", "Minggu 3", [["Atur jadwal dengan", "tiap sekolah"], ["Antar pigura", "ke sekolah"], ["Serah terima kepada", "kepala sekolah"]], "39 sekolah menerima"),
-    ("4", "Laporan", "Minggu 4", [["Foto serah terima", "di tiap sekolah"], ["Tanda terima", "berstempel sekolah"], ["Laporan kepada", "Pertamina Foundation"]], "1 laporan distribusi"),
+    ("1", "Desain", "Minggu 1", [["Pilih foto terbaik", "tiap kota"], ["Susun desain", "40 x 60 cm"], ["Persetujuan Pertamina", "Foundation"]], "2 desain kolase"),
+    ("2", "Cetak dan pigura", "Minggu 2", [["Cetak uji warna"], ["Cetak foto", "40 x 60 cm"], ["Pasang pigura dan", "periksa satu per satu"]], "39 pigura siap gantung"),
+    ("3", "Distribusi", "Minggu 3", [["BAST ditandatangani", "Sanggabiz"], ["Kurir antar pigura", "ke sekolah"], ["Sekolah tanda tangan", "dan stempel BAST"]], "39 sekolah menerima"),
+    ("4", "Laporan", "Minggu 4", [["Foto serah terima", "di tiap sekolah"], ["BAST berstempel", "sekolah"], ["Laporan kepada", "Pertamina Foundation"]], "1 laporan distribusi"),
 ]
 
 W, H = 2400, 900

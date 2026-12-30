@@ -60,6 +60,32 @@ Paket Tuban Rp 161.530 adalah satu-satunya angka lokal. Angka kami Rp 280.000 un
 
 Tidak ada angka Tuban di sumber publik. Rp 600.000 per hari untuk Tuban adalah estimasi [E] dari pembanding Serpong (Rp 650.000 sampai 750.000 dengan sopir) yang disesuaikan ke kota kabupaten.
 
+## Kurir pengantaran pigura (30 Desember 2026)
+
+Arahan tim: pigura diantar kurir ke tiap sekolah, membawa BAST yang sudah ditandatangani Sanggabiz. Anggaran pengantaran sekitar Rp 2 juta untuk kedua kota.
+
+| Angka | Keterangan | Sumber |
+|---|---|---|
+| Mulai Rp 20.000 | GrabExpress Instant Car, tarif awal, tanpa rincian per km | grab.com halaman GrabExpress [P] |
+| Rp 3.000 - 6.000 per km, minimum Rp 22.000 | Mobil ekonomi Deliveree, Jabodetabek | deliveree.com [P] |
+| Rp 3.200 - 4.800 per km | Truk Deliveree, Kalimantan | deliveree.com [P] |
+| Rp 12.000 buka pintu, Rp 4.000 per km | Taksi Balikpapan, pembanding jarak | gobytaxi.com [P] |
+
+Tidak ada tarif kurir mobil dalam kota yang dipublikasikan untuk Balikpapan atau Tuban. Lalamove meminta harga dicek di aplikasi. Layanan mobilnya juga belum pasti tersedia di Tuban.
+
+Dipakai [E]: Balikpapan Rp 50.000 per sekolah (sekitar 10 km dari vendor), Tuban Rp 60.000 per sekolah karena sekolah tersebar di beberapa kecamatan. Jumlahnya 18 x 50.000 + 21 x 60.000 = Rp 2.160.000.
+
+Yang perlu ditanyakan ke kurir lokal:
+1. Harga borongan satu rute untuk 18 atau 21 sekolah dalam satu sampai dua hari, dibandingkan dengan harga per sekolah.
+2. Kesediaan menunggu sekolah menandatangani dan menstempel BAST, lalu memotret serah terima.
+3. Kendaraan tertutup supaya pigura berkaca tidak terkena hujan.
+
+Sumber tambahan:
+- GrabExpress: https://www.grab.com/id/express/
+- Deliveree: https://www.deliveree.com/id/en/?p=96382
+- Lalamove harga: https://www.lalamove.com/en-id/pricing
+- Taksi Balikpapan: https://www.gobytaxi.com/asia/indonesia/balikpapan
+
 ## Hal yang perlu ditanyakan ke vendor
 1. Harga pigura list aluminium silver 60 x 40 cm dengan kaca 2 mm, papan belakang, dan gantungan kawat, untuk 18 unit (Balikpapan) atau 21 unit (Tuban), termasuk memasang cetakan.
 2. Harga cetak 60 x 40 cm kertas doff atau luster dari berkas 300 dpi, dan apakah toko pigura bisa sekaligus mencetak.
