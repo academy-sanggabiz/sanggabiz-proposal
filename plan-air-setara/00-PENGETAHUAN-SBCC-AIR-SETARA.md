@@ -23,14 +23,39 @@ Kirim ke `Yayasan.Procurement@plan-international.org` dengan subjek `Proposal Rf
 | Berkas | Isi |
 |---|---|
 | `sumber/` | PDF RfP, teksnya, dan salinan pengumuman web |
-| `proposal/` | v1 proposal teknis dan v1 proposal finansial (docx dan PDF) |
-| `_build/` | Skrip pembuat proposal dan contoh lembar KIE |
+| `proposal/` | **v2 proposal teknis (PPT dan PDF, 26 slide) adalah yang dipakai.** v1 proposal teknis (Word) disimpan sebagai arsip. Proposal finansial masih v1 |
+| `alat-studi/` | Alat kerja yang ditampilkan di proposal: kuesioner rumah tangga, formulir uji materi, panduan FGD dan lembar persetujuan, buku kerja analisis (data simulasi) |
+| `_build/` | Skrip v1 (`build.py`) dan v2 (`v2/`), foto, tangkapan layar, contoh lembar balik |
 
 Membangun ulang:
 
 ```
-cd plan-air-setara/_build && python3 build.py
+cd plan-air-setara/_build && python3 build.py      # v1 dan proposal finansial
+bash plan-air-setara/_build/v2/bangun.sh            # v2, dari akar repo
 ```
+
+Cara memperbarui v2:
+1. Teks slide ada di `_build/v2/build_deck.py`, teks sampul di `_build/v2/sampul.json`.
+2. Contoh lembar balik ada di `kie.html` dan `kie_kader.html`, dijadikan gambar dengan `node render.js`.
+3. Alat studi dibuat dengan `buat_form.py`, `buat_form_uji.py`, `buat_panduan.py`, `buat_analisis.py`. Tiap skrip meminta nama berkas keluaran.
+4. Layar ponsel diambil dari formulir yang benar-benar berjalan di ODK Web Forms (paket npm `@getodk/web-forms`). XLSForm diubah dengan `pyxform`, lalu diisi otomatis dengan skrip di `_build/v2/alat/`. Belum dicoba di KoboToolbox sungguhan. Unggah sekali sebelum proposal dikirim, karena slide 13 menyebut KoboToolbox.
+
+Lisensi foto (Wikimedia Commons). Sebut nama pembuatnya setiap kali foto dipakai:
+
+| Foto di `_build/v2/foto/` | Pembuat | Lisensi | Lokasi asli |
+|---|---|---|---|
+| `tts-lanskap.jpg` | ErwinFCG | CC BY-SA 4.0 | Timor Tengah Selatan |
+| `warga-timor-berdiskusi.jpg` | Frieds Koa | CC BY-SA 4.0 | Timor Tengah Selatan, upacara adat Suku Koa, bukan FGD |
+| `belu-kebun.jpg` | Fulgens duan | CC BY-SA 4.0 | Belu |
+| `manggarai-wae-rebo.jpg` | Fitri Mayeni | CC BY-SA 4.0 | Wae Rebo, Manggarai |
+| `cuci-tangan-ember.jpg` | Mayordeeliteman | CC BY-SA 4.0 | Nigeria |
+| `cuci-tangan-sabun.jpg` | Serenity | CC BY-SA 3.0 | Tidak disebut |
+| `bilas-tangan.jpg` | Justmee3001 | CC BY-SA 4.0 | Nigeria |
+| `membuat-tippy-tap-uganda.jpg` | Emmanuel Sabote | CC0 | Uganda |
+| `ilustrasi-keran-jeriken-tanzania.jpg` | SuSanA Secretariat | CC BY 2.0 | Tanzania |
+| `techpath-1.jpg` sampai `techpath-3.jpg` | Sanggabiz, dari company profile | Milik sendiri | Bojonegoro |
+
+Lisensi BY-SA meminta karya turunannya memakai lisensi yang sama. Contoh lembar balik aman untuk proposal, tetapi materi final untuk Plan harus memakai foto sendiri.
 
 ## 3. Ringkasan RfP [RFP]
 
@@ -284,12 +309,15 @@ Kepada: `Yayasan.Procurement@plan-international.org`
 3. Proposal teknis tidak memuat harga.
 4. CV dan legalitas terlampir.
 5. Angka wilayah di bab latar sudah dicek ke sumber asli, atau dihapus.
+6. Janji baru di v2 disetujui ketua tim: kunjungan ulang 1 dari 10 rumah, dua pembaca transkrip, ambang 8 dari 10 orang saat uji materi, laporan setiap Jumat. Semuanya [E] dan belum punya baris biaya sendiri.
+7. Tahun di slide 2 sampai 8 mengikuti rujukan standar, tidak diubah.
 
 ## 14. Riwayat
 
 | Tanggal | Perubahan |
 |---|---|
 | 30 Desember 2026 | Berkas dibuat. RfP diunduh dan dibaca penuh. Proposal teknis dan finansial v1 disusun |
+| 30 Desember 2026 | Proposal teknis v2 berbentuk PPT. Arahan tim: lebih dalam tanpa menambah teks, tangkapan layar nyata, gambar dari internet, tanpa tulisan "belum diuji coba". Alat studi dibuat sungguhan di `alat-studi/` |
 
 ## 15. Sumber
 
