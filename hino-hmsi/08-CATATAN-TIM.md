@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal: `proposal/v1 ...pptx` dan PDF. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v2 ...pptx` dan PDF. Versi v1 disimpan, skripnya `_build/build_deck_v1.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -12,10 +12,12 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 
 ## Daftar isian sebelum dikirim
 
-1. Nama dan pengalaman trainer utama serta asisten (slide 19, stabilo kuning).
+1. Nama dan pengalaman trainer utama serta asisten (slide 21, stabilo kuning).
 2. Termin pembayaran dan masa berlaku penawaran. Belum ditulis di proposal.
 3. Tanggal pelaksanaan. TNA tidak menyebutnya.
-4. Bila dikirim Januari 2027, ganti bulan di sampul dan tahun di kepala halaman.
+4. Bagikan demo dashboard dari halamannya di claude.ai supaya bisa dibuka tanpa akun Sanggabiz, lalu coba tautannya di jendela privat. Selama belum dibagikan, tautan di slide 19 hanya terbuka untuk pemilik akun.
+5. Pastikan alat AI yang dipakai trainer dan yang diizinkan HMSI.
+6. Bila dikirim Januari 2027, ganti bulan di sampul dan tahun di kepala halaman.
 
 ## Asumsi yang perlu dicek ke HMSI
 
@@ -28,6 +30,23 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 7. Sesi akhir dibuat tatap muka. TNA hanya menulis satu sesi final review dan handover.
 8. Perjanjian kerahasiaan dan cara akses data saat pendampingan online belum dibahas.
 9. HMSI belum menyebut pagu.
+
+## Perubahan v2, masukan Muchson 30 Desember 2026
+
+Kutipan chat, tidak diubah:
+
+> udah lumayan lu, tambahkan link nyata dashboard yang kita kembangkan mungkin, semacam di amarta tapi semua datanya dummy
+> bisa gak otak atik dashboard amarta dan buat dumy nya ? atau semacam pakek data amarta tapi nama perushaan di samartkana, dan nama orang jangan di tampilkan di hide gitu.
+> karena udah bisa power querty, saran ku ada AI di dalamnya lu, jadi pelngembangan dashboard dll itu pakek ai agent yang ngerancang langsung dashboardnya
+> tambahkan bau2 AI ya, ai di setiap langkah kalau emang masuk akal
+
+Yang dikerjakan:
+
+1. Demo interaktif: https://claude.ai/artifact/R2b3dNVtDzBVPsuTLXgrkE. Susunannya mengikuti dashboard Amartha (kartu angka, grafik, daftar dengan pencarian dan status), isinya inventory. Tidak ada data Amartha yang dipakai, karena data itu tentang peserta beasiswa dan tidak cocok untuk contoh inventory.
+2. Bagian AI di demo adalah simulasi dari aturan hitung, bukan AI sungguhan. Ini ditulis di halaman demo dan di slide 19.
+3. Slide 12 berisi peran AI di enam langkah dan pemeriksaan oleh tim. Silabus, live project, dan pendampingan ikut disesuaikan.
+4. TNA tidak meminta AI. Hasil akhir tetap di Excel dan tetap bisa di-refresh tanpa AI.
+5. Anggaran tidak berubah. Akun AI peserta ditulis sebagai kebutuhan dari HMSI. Bila Sanggabiz yang menyediakan, biayanya belum masuk.
 
 ## Hitungan internal
 
@@ -52,14 +71,14 @@ Baris [E] perlu dicek dengan calon trainer sebelum dikirim. Risiko biaya terbesa
 
 1. Alur program mengikuti ADDIE. Materi disusun dari kebutuhan akhir (dashboard) ke belakang. Istilah ini tidak ditulis di dokumen klien.
 2. Visual dibuat sebagai bentuk asli PowerPoint supaya bisa diedit, bukan SVG, karena `tools/gabung_proposal.py` belum membawa SVG.
-3. Contoh dashboard adalah gambar rancangan dengan angka rekaan, belum berupa workbook Excel. Angkanya dibuat saling cocok antar panel.
+3. Contoh dashboard di v2 adalah demo web di `demo-dashboard/index.html`, belum berupa workbook Excel. Gambar rancangan v1 tetap ada di `_build/assets/`.
 4. Contoh modul delapan bagian (`ATURAN-PROPOSAL.md` bagian 3 butir 7) belum dibuat.
 5. Ukuran huruf judul sampul diperkecil karena judul klien panjang.
 
 ## Membuat ulang
 
 ```
-python3 hino-hmsi/_build/render_dashboard.py
+node hino-hmsi/_build/render_demo.js
 python3 hino-hmsi/_build/build_deck.py
 ```
 

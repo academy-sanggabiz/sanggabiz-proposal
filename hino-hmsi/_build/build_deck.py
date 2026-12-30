@@ -26,12 +26,13 @@ TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-ru
 ASSET = os.path.join(ROOT, "hino-hmsi", "_build", "assets")
 ISI = os.path.join(ROOT, "hino-hmsi", "_build", "isi-sementara.pptx")
 OUT = os.path.join(ROOT, "hino-hmsi", "proposal",
-                   "v1 Proposal Inventory Data Automation - PT HMSI.pptx")
+                   "v2 Proposal Inventory Data Automation - PT HMSI.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
 R_RUNDOWN, R_MODUL, R_DIDAPAT, R_ASET, R_BIAYA = REF[0], REF[1], REF[4], REF[5], REF[6]
 N_REF = len(REF)
+DEMO = "https://claude.ai/artifact/R2b3dNVtDzBVPsuTLXgrkE"
 CHROME = 15
 
 
@@ -418,7 +419,26 @@ for i, (a, b, c) in enumerate(KEL):
 catatan(s, 5.85, "Berkas terbuka. ",
         "Workbook, query, dan dokumentasi diserahkan dalam bentuk yang bisa diedit, sehingga tim HMSI dapat mengembangkannya sendiri.")
 
-# ---------------- 12-15. training
+# ---------------- 12. peran AI
+s = halaman("AI MEMBANTU DI SETIAP LANGKAH", "AI mempercepat pekerjaan menyusun dan merapikan. Tim HMSI tetap memeriksa angka dan mengambil keputusan.")
+tabel(s, 0.67, 1.85, [2.1, 5.5, 4.4], ["Langkah", "Yang dibantu AI", "Yang diperiksa tim"], [
+    ["Persiapan", "Membaca contoh report, menandai kolom yang tidak konsisten, dan menyusun draf kamus data",
+     "PIC data membetulkan arti kolom dan kode"],
+    ["Mengolah data", "Menyarankan langkah Power Query dan menjelaskan arti pesan kesalahan dengan bahasa biasa",
+     "Peserta mencocokkan jumlah baris dan total"],
+    ["Menghitung KPI", "Menulis draf rumus dari definisi yang sudah disetujui",
+     "Process owner memeriksa rumus dengan contoh hitungan"],
+    ["Merancang dashboard", "AI agent menyusun draf dashboard dari permintaan tertulis: susunan, grafik, dan penyaring",
+     "Tim memilih rancangan dan memperbaikinya di Excel"],
+    ["Menguji", "Membandingkan total antar report dan menunjukkan baris yang selisih",
+     "Key User menelusuri penyebabnya di ERP"],
+    ["Memakai dan merawat", "Menyusun draf ringkasan bulanan dan panduan pengguna",
+     "Key User menyetujui sebelum dibagikan"]], 0.56, 11)
+catatan(s, 5.75, "Data HMSI tetap terjaga. ",
+        "Kami memakai alat AI yang diizinkan HMSI. Bila belum ada izin, latihan memakai data contoh atau data yang sudah disamarkan. "
+        "Dashboard tetap berjalan di Excel dan tetap bisa di-refresh tanpa AI.", 0.75)
+
+# ---------------- 13-16. training
 rundown("SILABUS HARI 1: MERAPIKAN DAN MENGGABUNGKAN DATA",
         "Training untuk seluruh peserta, 08.00 - 17.00 WIB, di kantor HMSI",
         "Peserta mengolah beberapa file ERP dari nol, lalu melihat datanya ikut berubah saat file bulan baru ditambahkan.",
@@ -428,27 +448,27 @@ rundown("SILABUS HARI 1: MERAPIKAN DAN MENGGABUNGKAN DATA",
         [("08.00 - 08.30", "Pembukaan", "Tujuan program, hasil asesmen awal, dan pembagian kelompok."),
          ("08.30 - 10.00", "Modul 1. Mengambil data ERP", "Peserta menghubungkan Excel ke folder dan membaca beberapa report."),
          ("10.00 - 10.15", "Rehat", ""),
-         ("10.15 - 12.00", "Modul 1. Merapikan data", "Memperbaiki tanggal, kode part, kolom kosong, dan data ganda."),
+         ("10.15 - 12.00", "Modul 1. Merapikan data", "Memperbaiki tanggal, kode part, dan data ganda, dengan saran dari AI."),
          ("12.00 - 13.00", "Istirahat, salat, dan makan siang", ""),
          ("13.00 - 15.00", "Modul 2. Menggabungkan data", "Menumpuk file bulanan dan mencocokkan transaksi dengan master."),
          ("15.00 - 15.15", "Rehat", ""),
-         ("15.15 - 16.30", "Modul 2. Uji Refresh All", "File bulan baru ditambahkan, peserta memeriksa hasilnya."),
+         ("15.15 - 16.30", "Modul 2. Uji Refresh All", "File bulan baru ditambahkan. AI membantu mencari baris yang selisih."),
          ("16.30 - 17.00", "Kuis singkat dan rangkuman", "Tiap peserta mencatat satu report kerjanya yang bisa diotomasi.")])
 modul("SILABUS TRAINING: MODUL 1 DAN 2", [
     ("Modul 1", "Mengambil dan merapikan data ERP", "Hari 1, 08.30 - 12.00 WIB",
      ["Menghubungkan Excel ke file dan folder ERP", "Merapikan format tanggal, angka, dan kode",
-      "Membaca urutan langkah yang tersimpan di Power Query"],
+      "Menulis pertanyaan yang jelas ke AI dan memeriksa jawabannya"],
      ["Trainer menunjukkan satu report ERP yang belum rapi, peserta menebak apa yang akan salah bila langsung dihitung.",
       "Peserta memasukkan report itu ke Power Query dan mengikuti langkah demi langkah.",
-      "Peserta merapikan report kedua yang susunannya berbeda, tanpa panduan.",
+      "Peserta merapikan report kedua. Bila buntu, peserta bertanya ke AI dan menguji sarannya.",
       "Teman sebangku saling memeriksa jumlah baris dan total."],
-     "Laptop dengan Excel, contoh file ERP, master list", "Demonstrasi langsung, modul cetak",
+     "Laptop dengan Excel, alat AI, contoh file ERP, master list", "Demonstrasi langsung, modul cetak",
      "Setiap peserta punya query yang merapikan dua report ERP."),
     ("Modul 2", "Menggabungkan beberapa report", "Hari 1, 13.00 - 16.30 WIB",
      ["Append: menumpuk file dengan susunan sama", "Merge: mencocokkan transaksi dengan master part dan depo",
       "Mengenali data ganda dan data yang tidak punya pasangan"],
      ["Peserta menggabungkan file stok beberapa bulan menjadi satu tabel.",
-      "Peserta mencocokkan stok dengan master part, lalu mencari kode yang tidak ditemukan.",
+      "Peserta mencocokkan stok dengan master part. AI membantu mengelompokkan kode yang tidak ditemukan.",
       "Trainer memberi file bulan baru. Peserta menaruhnya di folder dan menjalankan Refresh All.",
       "Kelompok membandingkan total sebelum dan sesudah refresh."],
      "Laptop, file stok beberapa bulan, master part, master depo", "Latihan sendiri, diskusi kelompok",
@@ -456,7 +476,7 @@ modul("SILABUS TRAINING: MODUL 1 DAN 2", [
 ])
 rundown("SILABUS HARI 2: MENYUSUN DASHBOARD YANG BISA DI-REFRESH",
         "Training untuk seluruh peserta, 08.00 - 17.00 WIB, di kantor HMSI",
-        "Tabel yang sudah rapi dihubungkan, dihitung, lalu ditampilkan sebagai dashboard sederhana oleh tiap kelompok.",
+        "Tabel yang sudah rapi dihubungkan dan dihitung. Tiap kelompok lalu merancang dashboard sederhana bersama AI agent.",
         [("4", "DASHBOARD", "Satu dashboard sederhana dari setiap kelompok."),
          ("4 - 6", "TIM INTI", "Tiap kelompok menunjuk wakil untuk live project."),
          ("Kuis", "AWAL DAN AKHIR", "Soal setara, untuk melihat perubahan tiap orang.")],
@@ -465,9 +485,9 @@ rundown("SILABUS HARI 2: MENYUSUN DASHBOARD YANG BISA DI-REFRESH",
          ("10.00 - 10.15", "Rehat", ""),
          ("10.15 - 12.00", "Modul 3. Data model", "Menghubungkan tabel stok, transaksi, part, dan depo."),
          ("12.00 - 13.00", "Istirahat, salat, dan makan siang", ""),
-         ("13.00 - 15.00", "Modul 4. Perhitungan dan PivotTable", "Menghitung KPI inventory dari data model."),
+         ("13.00 - 15.00", "Modul 4. Perhitungan dan PivotTable", "Menghitung KPI dari data model. AI menulis draf rumus, peserta mengujinya."),
          ("15.00 - 15.15", "Rehat", ""),
-         ("15.15 - 16.30", "Modul 4. Dashboard kelompok", "Tiap kelompok menyusun tampilan sesuai topiknya."),
+         ("15.15 - 16.30", "Modul 4. Dashboard bersama AI agent", "Kelompok menulis permintaan, agent membuat draf, kelompok memperbaikinya."),
          ("16.30 - 17.00", "Presentasi, kuis akhir, dan tim inti", "Kelompok menunjukkan hasil dan menunjuk wakilnya.")])
 modul("SILABUS TRAINING: MODUL 3 DAN 4", [
     ("Modul 3", "Query yang bisa dipakai ulang dan data model", "Hari 2, 08.30 - 12.00 WIB",
@@ -480,30 +500,30 @@ modul("SILABUS TRAINING: MODUL 3 DAN 4", [
      "Laptop, data hasil Hari 1, kertas plano, spidol", "Demonstrasi, latihan kelompok",
      "Data model yang menghubungkan stok, transaksi, part, dan depo."),
     ("Modul 4", "Perhitungan KPI dan dashboard", "Hari 2, 13.00 - 16.30 WIB",
-     ["Menghitung KPI di data model sesuai definisi HMSI", "PivotTable, grafik, dan tombol penyaring",
+     ["Menghitung KPI di data model sesuai definisi HMSI", "Merancang PivotTable, grafik, dan penyaring bersama AI agent",
       "Memeriksa angka sebelum dipakai"],
      ["Peserta menghitung stok, umur stok, dan stock month dari data yang sama.",
-      "Tiap kelompok memilih angka penting untuk topiknya dan menyusun dashboard sederhana.",
+      "Kelompok menulis kebutuhan dashboardnya. AI agent membuat draf, lalu kelompok membangunnya di Excel.",
       "Kelompok lain mencoba memakai dashboard itu dan memberi masukan.",
       "Kelompok mencocokkan total dashboard dengan report asalnya."],
-     "Laptop, daftar definisi KPI, lembar cek angka", "Praktik kelompok, presentasi singkat",
+     "Laptop, alat AI, daftar definisi KPI, lembar cek angka", "Praktik kelompok, presentasi singkat",
      "Satu dashboard sederhana per kelompok yang bisa di-refresh."),
 ])
 
-# ---------------- 16. live project
+# ---------------- 17. live project
 s = halaman("SILABUS LIVE PROJECT: HARI 3 SAMPAI 5",
             "Tim inti 4 - 6 orang bekerja bersama trainer dengan data ERP HMSI, 08.00 - 17.00 WIB.")
 LIVE = [("Hari 3. Memetakan data", "Trainer dan PIC data membuka setiap report ERP satu per satu.\n"
-         "Tim menandai kolom yang dipakai, kode kunci, dan data yang belum tersedia.\n"
-         "Tim menggambar susunan dashboard, lalu process owner memeriksa rumus KPI.",
+         "AI menyusun draf kamus data, tim menandai kolom yang dipakai dan data yang belum tersedia.\n"
+         "AI agent membuat dua atau tiga rancangan dashboard. Tim memilih, process owner memeriksa rumus KPI.",
          "Laptop, report ERP, master list, daftar definisi KPI, kertas plano",
          "Peta data dari sumber ke dashboard, daftar kekurangan data, dan rancangan dashboard"),
-        ("Hari 4. Menggabungkan data", "Tim inti membuat query untuk tiap sumber data, didampingi trainer dan asisten.\n"
+        ("Hari 4. Menggabungkan data", "Tim inti membuat query untuk tiap sumber data, dibantu trainer dan AI.\n"
          "Tabel dihubungkan di data model dan rumus KPI dipasang.\n"
          "Tiap kali satu sumber selesai, totalnya langsung dicocokkan dengan ERP.",
          "Laptop, folder bersama, lembar pencocokan angka",
          "Data seluruh sumber yang tersedia sudah terhubung dalam satu workbook"),
-        ("Hari 5. Menyusun dan menguji", "Tim menyusun tampilan master dan memasang penyaring depo serta periode.\n"
+        ("Hari 5. Menyusun dan menguji", "Tim membangun rancangan pilihan di Excel, dengan penyaring depo dan periode.\n"
          "File periode lain dimasukkan untuk menguji Refresh All.\n"
          "Tim menunjukkan prototype kepada Project Owner dan mencatat daftar perbaikan.",
          "Laptop, proyektor, daftar isu",
@@ -521,13 +541,13 @@ for i, (_, b, _, _) in enumerate(LIVE):
 catatan(s, 5.92, "Tentang prototype Hari 5. ",
         "Modul yang datanya siap tampil lebih dulu. Delapan modul lengkap ditargetkan pada minggu kedua pendampingan.")
 
-# ---------------- 17. pendampingan
+# ---------------- 18. pendampingan
 s = halaman("PENDAMPINGAN 1 BULAN SETELAH TRAINING",
             "Peserta kembali ke pekerjaan rutin. Kami mendampingi tim inti sampai dashboard siap dipakai.")
 MG = [("Query dan KPI", "Perbaikan query, pemetaan data, dan rumus KPI dari daftar Hari 5", "Query berjalan dengan data terbaru"),
       ("Integrasi", "Semua modul digabung ke dalam satu dashboard master", "8 modul terintegrasi"),
-      ("Validasi", "Uji terima oleh wakil peserta, pencocokan dengan ERP, uji file periode baru", "Hasil dashboard disetujui"),
-      ("Serah terima", "Dokumentasi, alih pengetahuan ke Key User, dan presentasi akhir", "Dashboard siap operasional")]
+      ("Validasi", "Uji terima, pencocokan dengan ERP dibantu AI, dan uji file periode baru", "Hasil dashboard disetujui"),
+      ("Serah terima", "Panduan dari draf AI yang sudah diperiksa, alih pengetahuan, dan presentasi akhir", "Dashboard siap operasional")]
 for i, (a, b, c) in enumerate(MG):
     x = 0.67 + i * 3.06
     kotak(s, x, 1.88, 2.82, 0.7, [(f"Minggu {i + 1}", 10.5, "FFFFFF", False), (a, 14, "FFFFFF", True)], "145B78", anchor=MSO_ANCHOR.MIDDLE)
@@ -544,20 +564,31 @@ for i, (a, b) in enumerate([("8 sesi konsultasi online", "Dua kali seminggu, 1 -
     kotak(s, 0.67 + i * 4.06, 5.02, 3.88, 1.12, [(a, 12, "13314F", True), (b, 10.5, "222222", False)], "F2F8F9", "C9D3D8")
 text(s, 0.67, 6.3, 12.0, 0.25, "Kemajuan tiap modul dicatat di daftar isu bersama, sehingga HMSI bisa melihat apa yang sudah selesai dan apa yang masih dikerjakan.", 10.5, "555555")
 
-# ---------------- 18. contoh aset
-s = halaman("CONTOH HASIL: MASTER INVENTORY DASHBOARD",
-            "Rancangan tampilan dengan data rekaan Sanggabiz. Susunan akhir mengikuti data dan definisi KPI HMSI.")
-s.shapes.add_picture(os.path.join(ASSET, "contoh-dashboard.png"), Inches(0.67), Inches(1.85), Inches(9.1))
-for i, (a, b) in enumerate([("Apa ini", "Satu layar yang merangkum delapan modul inventory untuk seluruh depo."),
-                            ("Cara memakainya", "Taruh file ERP terbaru di folder, klik Refresh All, lalu pilih depo dan periode."),
-                            ("Yang bisa langsung dilihat", "Depo dengan stok terlalu lama, part yang jarang bergerak, dan PO yang terlambat."),
-                            ("Dibuat di", "Microsoft Excel Desktop: Power Query, Data Model, dan PivotTable.")]):
-    kotak(s, 9.97, 1.85 + i * 1.19, 2.7, 1.1, [(a, 11.5, "15908F", True), (b, 10.5, "222222", False)], "F2F8F9", "C9D3D8")
+# ---------------- 19-20. contoh aset: demo yang bisa dibuka
+s = halaman("COBA SENDIRI: DEMO MASTER INVENTORY DASHBOARD",
+            "Demo interaktif buatan Sanggabiz. Semua nama dan angka rekaan, dan bagian AI di dalamnya simulasi.")
+PIC = s.shapes.add_picture(os.path.join(ASSET, "demo-atas.png"), Inches(0.67), Inches(1.85), height=Inches(4.7))
+gx = 0.67 + PIC.width / 914400 + 0.2
+kotak(s, gx, 1.85, 12.67 - gx, 1.12, [("Buka demo di sini", 14, "13314F", True), (DEMO.replace("https://", ""), 10.5, "13314F", False)],
+      "BDE9EF", "34BDCF", anchor=MSO_ANCHOR.MIDDLE, pad=0.18)
+for i, (a, b) in enumerate([("Klik Refresh All", "Data Desember masuk dan semua modul dihitung ulang."),
+                            ("Tanya asisten AI", "Misalnya, stok mana yang bisa dipindah antar depo."),
+                            ("Minta tampilan baru", "AI agent menyusun grafik baru dari permintaan yang dipilih.")]):
+    kotak(s, gx, 3.09 + i * 1.17, 12.67 - gx, 1.12, [(a, 12.5, "15908F", True), (b, 11, "222222", False)],
+          "F2F8F9", "C9D3D8", anchor=MSO_ANCHOR.MIDDLE, pad=0.18)
+s = halaman("DEMO: MODUL DASHBOARD DAN TAMPILAN BARU", "Baris pertama ditambahkan AI agent simulasi. Dua baris berikutnya modul tetap. Stock on Hand dan Fill Rate ada di bagian atas demo. Data rekaan.")
+PIC = s.shapes.add_picture(os.path.join(ASSET, "demo-modul.png"), Inches(0.67), Inches(1.85), height=Inches(4.7))
+gx = 0.67 + PIC.width / 914400 + 0.2
+for i, (a, b) in enumerate([("Yang langsung terlihat", "Depo dengan stok terlalu lama, part yang jarang bergerak, dan PO yang terlambat."),
+                            ("Saring sesuai kebutuhan", "Pilih depo atau kategori part, seluruh angka ikut berubah."),
+                            ("Untuk project HMSI", "Dibangun di Microsoft Excel Desktop dengan data HMSI. Susunan akhir mengikuti definisi KPI yang disetujui.")]):
+    kotak(s, gx, 1.85 + i * 1.6, 12.67 - gx, 1.5, [(a, 12.5, "15908F", True), (b, 11, "222222", False)],
+          "F2F8F9", "C9D3D8", anchor=MSO_ANCHOR.MIDDLE, pad=0.18)
 
-# ---------------- 19. yang didapat
+# ---------------- 21. yang didapat
 cards("YANG DIDAPAT PT HMSI", "Semua berkas kerja diserahkan dalam bentuk yang bisa diedit.",
       [("Untuk seluruh peserta", ["Asesmen awal untuk melihat kebutuhan tiap orang", "Modul cetak dan file latihan dua hari",
-                                  "Query dan dashboard buatan sendiri", "Sertifikat elektronik"]),
+                                  "Query dan dashboard buatan sendiri", "Contoh permintaan ke AI untuk pekerjaan inventory", "Sertifikat elektronik"]),
        ("Untuk tim Inventory", ["Workbook Power Query untuk semua sumber data yang disepakati", "Master Inventory Dashboard, delapan modul",
                                 "Data model dan dataset siap pakai", "Alih pengetahuan ke minimal 4 Key User"]),
        ("Dokumen serah terima", ["Peta data dan kamus data", "Definisi KPI dan rumus yang disetujui process owner",
@@ -565,7 +596,7 @@ cards("YANG DIDAPAT PT HMSI", "Semua berkas kerja diserahkan dalam bentuk yang b
       ["Tim pelaksana. ", "Satu trainer utama, satu asisten trainer, dan satu manajer proyek. "
        "[ISI TIM: nama dan pengalaman trainer utama serta asisten di Power Query dan data inventory]"])
 
-# ---------------- 20. ukuran keberhasilan
+# ---------------- 22. ukuran keberhasilan
 s = halaman("CARA KITA MELIHAT KEBERHASILAN",
             "Ukuran dan kriteria penerimaan mengikuti TNA HMSI bagian 11 dan 13. Target final disepakati setelah waktu kerja dan kualitas data awal diketahui.")
 tabel(s, 0.67, 1.85, [2.3, 2.35, 3.1], ["Yang dilihat", "Tanda berhasil", "Cara memeriksa"], [
@@ -586,7 +617,7 @@ catatan(s, 5.75, "Batas yang perlu diketahui. ",
         "Hasil tiap modul bergantung pada ketersediaan dan konsistensi data sumber. Bila ada kolom yang belum tersedia, "
         "kami mencatatnya di Hari 3 dan membahas pilihannya dengan process owner.", 0.75)
 
-# ---------------- 21. anggaran
+# ---------------- 23. anggaran
 GRUP = [
     ("Persiapan", [("Manajer proyek: koordinasi, jadwal, dan pelaporan", 0.75, "orang-bulan", 8_000_000),
                    ("Pemeriksaan contoh data ERP dan definisi KPI", 2, "orang-hari", 2_000_000),
@@ -642,11 +673,11 @@ set_text(find(s, "TextBox 20"), ["Sudah termasuk",
                                  "• Transport tim ke kantor HMSI"])
 set_text(find(s, "TextBox 22"), ["Disediakan HMSI",
                                  "• Ruang, proyektor, internet, dan konsumsi",
-                                 "• Laptop peserta dengan Excel Desktop"])
+                                 "• Laptop dengan Excel Desktop dan akun AI yang diizinkan"])
 set_text(find(s, "TextBox 24"), "Asumsi: tim dari sekitar Jakarta dan Tangerang, tanpa biaya menginap. "
          "Penambahan modul di luar delapan modul TNA dihitung terpisah.")
 
-# ---------------- 22. langkah berikutnya
+# ---------------- 24. langkah berikutnya
 cards("LANGKAH BERIKUTNYA", "Agar tiga hari live project dipakai untuk membangun, data perlu siap sebelum Hari 1.",
       [("Yang kami perlukan dari HMSI", ["Daftar report ERP dan contoh filenya, idealnya 3 - 6 bulan, dengan data sensitif disamarkan",
                                          "Definisi resmi aging, excess, slow moving, stock month, fill rate, dan availability",
@@ -658,7 +689,7 @@ cards("LANGKAH BERIKUTNYA", "Agar tiga hari live project dipakai untuk membangun
        ("Yang kita jaga bersama", ["Format report ERP tetap, atau perubahan diberitahukan",
                                    "Kode part, depo, dan gudang sama di semua report",
                                    "Versi Excel mendukung Power Query dan Data Model",
-                                   "Akses data mengikuti kebijakan HMSI"])],
+                                   "Akses data dan alat AI mengikuti kebijakan HMSI"])],
       ["Tanggal pelaksanaan ", "belum ditentukan. Bila penawaran ini disetujui, kami mengusulkan rapat awal untuk "
        "memilih tanggal dan memeriksa ketersediaan data."])
 
@@ -673,7 +704,7 @@ n = gabung(ISI, OUT, 0, {
     "PROPOSAL TEAM BUILDING": "PROPOSAL PELATIHAN DAN LIVE PROJECT",
     "Dari Hafal Menjadi Kebiasaan": "Inventory Data Automation & Dashboard Development",
     "Internalisasi Visi, Misi, dan Core Values Resinda Group di Resinda Hotel Karawang":
-        "Dari file ERP yang terpisah menjadi satu Master Inventory Dashboard untuk seluruh depo",
+        "Dari file ERP yang terpisah menjadi satu Master Inventory Dashboard, dirancang bersama AI agent",
     "26 - 27 Januari 2027   ·   Sekitar 200 peserta": "2 hari training  ·  3 hari live project  ·  1 bulan pendampingan",
     "Untuk: Resinda Group": "Untuk: PT Hino Motors Sales Indonesia",
 })
@@ -686,6 +717,15 @@ for el in akhir_prs.slides[0]._element.iter(qn("p:sp")):
         rpr.set("sz", str(int(int(rpr.get("sz")) * f)))
     for sp in el.iter(qn("a:spcPts")) if f else ():
         sp.set("val", str(int(int(sp.get("val")) * f)))
+# tautan demo dipasang setelah penggabungan
+for sl in akhir_prs.slides:
+    for sh in sl.shapes:
+        if sh.has_text_frame and DEMO[8:] in sh.text_frame.text:
+            sh.click_action.hyperlink.address = DEMO
+            for p in sh.text_frame.paragraphs:
+                for r in p.runs:
+                    if DEMO[8:] in r.text:
+                        r.hyperlink.address = DEMO
 akhir_prs.save(OUT)
 os.remove(ISI)
 print("tersimpan:", OUT, "slide", n, "langsung", rp(total), "total", rp(akhir))

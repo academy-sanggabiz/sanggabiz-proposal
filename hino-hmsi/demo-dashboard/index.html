@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Demo Master Inventory Dashboard</title>
+<meta name="claude:search" content="Demo dashboard inventory suku cadang dengan data rekaan. Pengunjung menyaring depo dan kategori, menekan Refresh All untuk memuat file bulan baru, bertanya ke asisten AI simulasi, dan menambah tampilan lewat AI agent simulasi. Tampilan terang dengan warna navy dan teal. Nama lain: inventory dashboard, stock control tower.">
+<meta name="viewport" content="width=device-width">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--navy:#13314F;--teal:#009491;--soft:#E3F2F1;--vio:#8B5CF6;--line:#D5DFE3;--ink:#1B2A33;--mut:#526570}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#EFF4F5;color:var(--ink);font:15px/1.5 Inter,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Arial,sans-serif;color:var(--navy);margin:0;line-height:1.2}
+header{background:var(--navy);color:#fff}
+.w{max-width:1280px;margin:auto;padding:0 20px}
+header .w{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;padding-block:18px}
+header h1{color:#fff;font-size:24px}header p{margin:3px 0 0;font-size:14px;color:#D3E3EA}
+button,select,input{font:600 14px Inter,Arial,sans-serif;min-height:44px;border-radius:8px;border:1px solid var(--line);padding:0 14px;background:#fff;color:var(--ink)}
+button{cursor:pointer}button:hover{border-color:var(--teal)}:focus-visible{outline:3px solid #34BDCF;outline-offset:2px}
+button.p{background:var(--teal);border-color:var(--teal);color:#fff;background:#007C7A}button:disabled{opacity:.6;cursor:wait}
+.note{background:#FFF3C9;color:#493700;font-size:14px;padding:8px 0}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:16px}
+.bar label{font-size:14px;color:var(--mut)}.bar span{margin-left:auto;font-size:14px;color:var(--mut)}
+.g{display:grid;gap:14px;grid-template-columns:repeat(12,minmax(0,1fr));margin-bottom:14px}
+.c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:16px;grid-column:span 4}
+.c.k{grid-column:span 3}.c.x6{grid-column:span 6}.c.x7{grid-column:span 7}.c.x5{grid-column:span 5}.c.x12{grid-column:span 12}
+.k b{display:block;font:800 29px/1.2 Montserrat,Arial;color:var(--navy);margin-top:4px}.k small{color:var(--mut);font-size:13px}
+.c h2{font-size:16px}.c>p{margin:2px 0 12px;font-size:13px;color:var(--mut)}
+.r{display:grid;grid-template-columns:112px 1fr 66px;gap:8px;align-items:center;min-height:30px;font-size:14px}
+.r i{display:block;height:16px;background:var(--teal);border-radius:0 4px 4px 0;min-width:2px}.r b{text-align:right;font-weight:600}
+.st{display:flex;gap:2px;height:34px;margin-bottom:10px}.st i{min-width:3px}
+.lg{display:grid;gap:5px;font-size:14px}.lg div{display:flex;gap:8px;align-items:center}.lg b{margin-left:auto}
+.sw{width:12px;height:12px;border-radius:3px;display:inline-block;flex:none}
+.co{display:flex;justify-content:space-around;align-items:flex-end;height:150px;border-bottom:1px solid #B9C7CD}
+.co div{display:flex;gap:2px;align-items:flex-end}.co i{width:clamp(9px,1.6vw,20px);border-radius:4px 4px 0 0}
+.cl{display:flex;justify-content:space-around;font-size:13px;margin:4px 0 8px}.ld{display:flex;flex-wrap:wrap;gap:14px;font-size:13px}.ld .sw{margin-right:6px;vertical-align:-1px}
+.ai{background:var(--navy);border-color:var(--navy);color:#fff}.ai h2{color:#fff;font-size:18px}.ai>p{color:#CBDDE5}
+.ai ul{margin:0 0 14px;padding-left:18px}.ai li{margin-bottom:7px}
+.qs{display:flex;flex-wrap:wrap;gap:8px}.qs button{background:#214766;border-color:#4A7391;color:#fff;text-align:left}
+.an{background:#fff;color:var(--ink);border-radius:8px;padding:12px 14px;margin-top:12px;min-height:66px}
+.ag .qs button{background:#F4EFFE;border-color:#CDBBF8;color:#3B2475}
+ol.lgk{list-style:none;padding:0;margin:12px 0 0;font-size:14px}ol.lgk li{padding:6px 0;border-bottom:1px solid var(--line)}
+.sc{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:9px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}
+th button{border:0;background:none;padding:0;min-height:32px;color:var(--navy);font-weight:700}.n{text-align:right}
+.b{font-size:13px;font-weight:600;padding:2px 9px;border-radius:99px;background:#E4EAED}.b.Kritis{background:#FBDFDF;color:#8C1D1D}.b.Sehat{background:#DDF2E3;color:#15592B}.b.Excess{background:#FFF0C2;color:#5E4600}.b.Slow{background:#FFE1C7;color:#713700}.b.Non{background:#E3DDEF;color:#3D2A66}
+.pg{display:flex;gap:10px;align-items:center;justify-content:flex-end;padding-top:12px;font-size:14px}
+#log{grid-column:span 12}#log ol{margin:8px 0 0;padding-left:20px}
+#tip{position:fixed;pointer-events:none;background:#0C1F33;color:#fff;font-size:13px;padding:6px 10px;border-radius:6px;max-width:260px;display:none;z-index:9}
+footer{padding:10px 0 34px;color:var(--mut);font-size:14px}
+@media(max-width:900px){.c,.c.x6,.c.x7,.c.x5{grid-column:span 12}.c.k{grid-column:span 6}.bar span{margin:0;width:100%}}
+@media(max-width:480px){.k b{font-size:22px}.r{grid-template-columns:92px 1fr 58px}}
+</style></head><body>
+<header><div class="w"><div><h1>Master Inventory Dashboard</h1><p>PT Contoh Otomotif, 5 depo suku cadang. <span id="per"></span></p></div>
+<div><button class="p" id="ref">Refresh All</button></div></div></header>
+<div class="note"><div class="w">Demo buatan Sanggabiz. Semua nama perusahaan, part, dan angka adalah rekaan. Bagian AI di halaman ini simulasi, jawabannya dihitung dari data demo.</div></div>
+<main class="w">
+<div class="bar"><label for="fd">Depo</label><select id="fd"></select><label for="fk">Kategori</label><select id="fk"></select><span id="jm"></span></div>
+<div class="g"><div class="c" id="log" hidden></div></div>
+<div class="g" id="kpi"></div>
+<div class="g">
+<section class="c ai x7"><h2>Asisten AI membaca data untuk Anda</h2><p>Ringkasan berubah mengikuti saringan depo, kategori, dan data terbaru.</p><ul id="ins"></ul><div class="qs" id="qs"></div><div class="an" id="an" aria-live="polite">Pilih salah satu pertanyaan di atas.</div></section>
+<section class="c ag x5"><h2>AI agent merancang tampilan baru</h2><p>Pilih permintaan. Agent menyusun rumus, menggambar, lalu mencocokkan totalnya.</p><div class="qs" id="as"></div><ol class="lgk" id="al"></ol></section></div>
+<div class="g" id="baru"></div>
+<div class="g" id="mod"></div>
+<div class="g"><section class="c x12"><h2>Daftar stok per part</h2><p>Klik judul kolom untuk mengurutkan. Status Kritis berarti stok kurang dari 1 bulan permintaan.</p>
+<div class="bar" style="padding-top:0"><input id="q" type="search" placeholder="Cari nama atau kode part" aria-label="Cari part"><select id="fs" aria-label="Status"></select></div>
+<div class="sc"><table><thead><tr id="th"></tr></thead><tbody id="tb"></tbody></table></div><div class="pg"><button id="pv">Sebelumnya</button><span id="pi"></span><button id="nx">Berikutnya</button></div></section></div>
+<footer>Definisi di demo ini: Kritis kurang dari 1 bulan, Excess 4 sampai 6 bulan, Slow moving lebih dari 6 bulan, Non-moving tanpa pengeluaran 3 bulan. Pada project nyata, definisi mengikuti ketentuan perusahaan.</footer>
+</main><div id="tip"></div>
+<script>{
+const $=i=>document.getElementById(i),sum=(a,f)=>a.reduce((s,x)=>s+f(x),0),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const nf=(v,d=0)=>v.toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d}),rp=v=>v>=1e9?'Rp '+nf(v/1e9,1)+' M':'Rp '+nf(v/1e6,v<1e7?1:0)+' jt';
+let sd=20261230;const rnd=()=>{sd=(sd*1664525+1013904223)%4294967296;return sd/4294967296},rr=(a,b)=>a+rnd()*(b-a);
+const BL=['Jul','Agu','Sep','Okt','Nov','Des'],DEPO=[['Depo Barat',1.5],['Depo Utara',1.1],['Depo Tengah',.8],['Depo Timur',.6],['Depo Selatan',.4]];
+const KAT={Filter:['Filter oli','Filter solar','Filter udara','Filter kabin'],Rem:['Kampas rem depan','Kampas rem belakang','Tromol rem','Selang rem','Master rem'],Mesin:['Gasket kepala silinder','Ring piston','Pompa oli','Pompa air','Injektor','Tali kipas'],Kopling:['Plat kopling','Matahari kopling','Bearing kopling'],Kelistrikan:['Alternator','Motor starter','Lampu depan','Sensor suhu','Relay'],Kaki:['Shock absorber','Per daun','Tie rod','Bushing','Bearing roda']};
+const PART=[];for(const k in KAT)KAT[k].forEach((n,i)=>PART.push({kode:k.slice(0,2).toUpperCase()+'-'+(1010+i*37),nama:n,kat:k==='Kaki'?'Kaki-kaki':k,harga:Math.round(rr(k==='Filter'?80:250,k==='Filter'?350:3800))*1000,base:rr(k==='Filter'?120:15,k==='Filter'?300:90)}));
+// simulasi stok FIFO per depo dan part, supaya umur stok, mutasi, dan saldo saling cocok
+const R=[];for(const [depo,sk] of DEPO)for(const p of PART){const t=rnd(),mati=t>.94,tgt=mati?3:t>.84?rr(6,10):t>.7?rr(4,6):t<.12?rr(.3,.9):rr(1.4,3.6),d=Math.max(2,p.base*sk);
+ let L=[];const S0=Math.round(d*tgt);for(let j=0,s=S0,o=mati?9:0;s>0&&j<14;j++){const q=j===13?s:Math.min(s,Math.ceil(d*rr(.7,1.1)));L.unshift({q,a:o+j});s-=q}
+ const H=BL.map((b,m)=>{L.forEach(l=>l.a++);const aw=sum(L,l=>l.q),order=mati&&m>1?0:Math.round(d*rr(.75,1.25)),masuk=mati?0:Math.max(0,Math.round(d*tgt+order-aw+d*rr(-.25,.25)));
+  const kirim=Math.min(order,aw+Math.round(masuk*.12));if(masuk)L.push({q:masuk,a:0});let s=kirim;while(s>0&&L.length){const q=Math.min(s,L[0].q);L[0].q-=q;s-=q;if(!L[0].q)L.shift()}
+  const ag=[0,0,0,0];L.forEach(l=>ag[l.a<3?0:l.a<6?1:l.a<12?2:3]+=l.q);return{masuk,keluar:kirim,order,akhir:sum(L,l=>l.q),ag}});
+ R.push({depo,p,H})}
+const PO=[];for(let i=0;i<120;i++){const r=R[Math.floor(rnd()*R.length)];PO.push({r,m:Math.floor(rr(3,7)),t:Math.ceil(rr(1,28)),q:Math.round(r.p.base*rr(.3,1.2))})}
+let M=4,sort='nilai',up=false,pg=0,extra=[];
+const F=()=>R.filter(r=>(!$('fd').value||r.depo===$('fd').value)&&(!$('fk').value||r.p.kat===$('fk').value));
+const stat=r=>{const h=r.H[M],u=(r.H[M].keluar+r.H[M-1].keluar+r.H[M-2].keluar)/3,o=(r.H[M].order+r.H[M-1].order+r.H[M-2].order)/3,c=o?h.akhir/o:99;return{r,h,o,c,nilai:h.akhir*r.p.harga,st:!u?'Non-moving':c<1?'Kritis':c>6?'Slow moving':c>4?'Excess':'Sehat',fr:h.order?h.keluar/h.order*100:null,kode:r.p.kode,nama:r.p.nama,depo:r.depo,stok:h.akhir}};
+const grp=(a,k,f)=>{const o={};a.forEach(x=>o[k(x)]=(o[k(x)]||0)+f(x));return Object.entries(o)};
+const bars=(a,f)=>{const m=Math.max(...a.map(x=>x[1]),.001);return a.map(([n,v])=>`<div class="r" data-t="${esc(n)}: ${f(v)}"><span>${esc(n)}</span><i style="width:${v/m*100}%"></i><b>${f(v)}</b></div>`).join('')||'<p>Tidak ada data pada saringan ini.</p>'};
+const card=(t,d,h,x='')=>`<section class="c ${x}"><h2>${t}</h2><p>${d}</p>${h}</section>`;
+const cover=a=>{const d=sum(a,x=>x.o*x.r.p.harga);return d?sum(a,x=>x.nilai)/d:0},fill=(a,m=M)=>{const o=sum(a,x=>x.r.H[m].order);return o?sum(a,x=>x.r.H[m].keluar)/o*100:0};
+const poS=()=>{const a={a:0,b:0,c:0,v:0};PO.filter(o=>(!$('fd').value||o.r.depo===$('fd').value)&&(!$('fk').value||o.r.p.kat===$('fk').value)&&o.m>=M-1&&o.m<=M+1&&(o.m>M||o.m===M&&o.t>=20||o.q%4===0)).forEach(o=>{o.m<M?a.c++:o.m===M?a.c+=o.t<20:0;if(o.m===M&&o.t>=20)a.b++;if(o.m>M)a.a++;a.v+=o.q*o.r.p.harga});a.n=a.a+a.b+a.c;return a};
+const Q=[['Part mana yang harus dipesan dulu?',a=>{const k=a.filter(x=>x.st==='Kritis').sort((x,y)=>y.o*y.r.p.harga-x.o*x.r.p.harga).slice(0,3);return k.length?'Tiga teratas menurut nilai permintaan: '+k.map(x=>`<b>${x.nama}</b> di ${x.depo}, sisa ${nf(x.c,1)} bulan, usul pesan ${nf(Math.ceil(x.o*2-x.stok))} pcs`).join('. ')+'. Usulan memakai target stok 2 bulan.':'Tidak ada part berstatus Kritis pada saringan ini.'}],
+['Stok mana yang bisa dipindah antar depo?',()=>{const all=R.map(stat).filter(x=>!$('fk').value||x.r.p.kat===$('fk').value),o=[];all.filter(x=>x.st==='Kritis').forEach(k=>{const s=all.filter(y=>y.kode===k.kode&&y.depo!==k.depo&&y.c>4&&y.o).sort((a,b)=>b.c-a.c)[0];if(s){const q=Math.floor(Math.min(s.stok-s.o*3,k.o*2-k.stok));if(q>0)o.push([q*k.r.p.harga,`<b>${k.nama}</b>, ${nf(q)} pcs dari ${s.depo} ke ${k.depo}`])}});o.sort((a,b)=>b[0]-a[0]);return o.length?o.slice(0,3).map(x=>x[1]).join('. ')+'. Depo asal tetap menyimpan 3 bulan stok.':'Belum ada pasangan depo berlebih dan depo kurang untuk part yang sama.'}],
+['Depo mana yang perlu perhatian?',()=>{const b=DEPO.map(([d])=>{const a=R.filter(r=>r.depo===d&&(!$('fk').value||r.p.kat===$('fk').value)).map(stat);return[d,fill(a),a.filter(x=>x.st==='Kritis').length,cover(a)]}).sort((x,y)=>x[1]-y[1])[0];return `<b>${b[0]}</b> punya fill rate terendah, ${nf(b[1],1)}%. Ada ${b[2]} part Kritis di sana, walau stoknya rata-rata cukup untuk ${nf(b[3],1)} bulan. Periksa pembagian stok per part, bukan hanya totalnya.`}],
+['Uang tertahan di stok mana?',a=>{const k=a.filter(x=>/moving/.test(x.st)).sort((x,y)=>y.nilai-x.nilai),t=sum(k,x=>x.nilai);return k.length?`${rp(t)} ada di ${k.length} baris stok Slow moving dan Non-moving. Terbesar: `+k.slice(0,3).map(x=>`<b>${x.nama}</b> di ${x.depo}, ${rp(x.nilai)}`).join('. ')+'.':'Tidak ada stok Slow moving atau Non-moving pada saringan ini.'}]];
+const A=[['Tampilkan permintaan part Kritis per kategori','Nilai permintaan per bulan pada part berstatus Kritis',a=>grp(a.filter(x=>x.st==='Kritis'),x=>x.r.p.kat,x=>x.o*x.r.p.harga).sort((x,y)=>y[1]-x[1]),rp],
+['Bandingkan fill rate antar depo','Fill rate bulan terakhir, persen',a=>DEPO.map(d=>[d[0],fill(a.filter(x=>x.depo===d[0]))]).filter(x=>x[1]),v=>nf(v,1)+'%'],
+['Cari 5 part dengan nilai stok terbesar','Gabungan depo yang dipilih',a=>grp(a,x=>x.nama,x=>x.nilai).sort((x,y)=>y[1]-x[1]).slice(0,5),rp]];
+function draw(){const a=F().map(stat),V=sum(a,x=>x.nilai),p=poS(),kr=a.filter(x=>x.st==='Kritis').length;
+$('per').textContent='Data sampai '+BL[M]+' 2026.';$('jm').textContent=nf(a.length)+' baris stok sesuai saringan';
+const f1=fill(a),df=f1-fill(a,M-1);
+$('kpi').innerHTML=[['Stock on Hand',rp(V),nf(sum(a,x=>x.stok))+' pcs'],['Stock Month',nf(cover(a),1)+' bulan','stok dibagi permintaan 3 bulan'],['Fill Rate',nf(f1,1)+'%',(df>=0?'naik ':'turun ')+nf(Math.abs(df),1)+' poin dari '+BL[M-1]],['Perlu perhatian',kr+' part','stok kurang dari 1 bulan']].map(k=>`<div class="c k"><small>${k[0]}</small><b>${k[1]}</b><small>${k[2]}</small></div>`).join('');
+const ag=[0,1,2,3].map(i=>sum(a,x=>x.h.ag[i]*x.r.p.harga)),W=['#9ED8D4','#4DB3AF','#15807F','#0B4650'],N=['0 - 90 hari','91 - 180 hari','181 - 365 hari','Lebih dari 365 hari'];
+const ms=BL.slice(0,M+1).map((b,m)=>[b,sum(a,x=>x.r.H[m].masuk*x.r.p.harga),sum(a,x=>x.r.H[m].keluar*x.r.p.harga)]),mx=Math.max(...ms.flatMap(x=>x.slice(1)),1);
+$('mod').innerHTML=card('Stock Aging','Nilai stok menurut umur',`<div class="st">${ag.map((v,i)=>`<i style="flex:${v};background:${W[i]}" data-t="${N[i]}: ${rp(v)}"></i>`).join('')}</div><div class="lg">${ag.map((v,i)=>`<div><span class="sw" style="background:${W[i]}"></span>${N[i]}<b>${rp(v)}</b></div>`).join('')}</div>`)
++card('Stock Movement','Nilai barang masuk dan keluar per bulan',`<div class="co">${ms.map(x=>`<div data-t="${x[0]}: masuk ${rp(x[1])}, keluar ${rp(x[2])}"><i style="height:${x[1]/mx*140}px;background:var(--teal)"></i><i style="height:${x[2]/mx*140}px;background:var(--vio)"></i></div>`).join('')}</div><div class="cl">${ms.map(x=>`<span>${x[0]}</span>`).join('')}</div><div class="ld"><span><i class="sw" style="background:var(--teal)"></i>Masuk</span><span><i class="sw" style="background:var(--vio)"></i>Keluar</span></div>`)
++card('Stock Distribution','Nilai stok per depo',bars(grp(a,x=>x.depo,x=>x.nilai),rp))
++card('Excess dan Slow Moving','Nilai stok menurut status',bars(['Excess','Slow moving','Non-moving'].map(s=>[s,sum(a.filter(x=>x.st===s),x=>x.nilai)]),rp))
++card('Stock Month per depo','Berapa bulan stok bisa menutup permintaan',bars(DEPO.map(d=>[d[0],cover(a.filter(x=>x.depo===d[0]))]).filter(x=>x[1]),v=>nf(v,1)+' bln'))
++card('PO Outstanding',`${p.n} PO terbuka, nilai ${rp(p.v)}`,`<div class="lg" style="gap:14px;padding-top:6px"><div><span style="color:#0a7d0a">●</span>Sesuai jadwal<b>${p.a}</b></div><div><span style="color:#b87900">▲</span>Jatuh tempo akhir bulan<b>${p.b}</b></div><div><span style="color:#c22f2f">■</span>Terlambat<b>${p.c}</b></div></div>`);
+const sl=sum(a.filter(x=>/moving/.test(x.st)),x=>x.nilai);
+$('ins').innerHTML=[`Fill rate ${nf(f1,1)}%, ${Math.abs(df)<.05?'sama dengan':(df>0?'naik ':'turun ')+nf(Math.abs(df),1)+' poin dibanding'} ${BL[M-1]}.`,kr?`${kr} part berisiko habis dalam sebulan. Kategori terbanyak: ${grp(a.filter(x=>x.st==='Kritis'),x=>x.r.p.kat,()=>1).sort((x,y)=>y[1]-x[1])[0][0]}.`:'Tidak ada part yang berisiko habis dalam sebulan.',`${V?nf(sl/V*100,0):0}% nilai stok (${rp(sl)}) bergerak lambat atau tidak bergerak.`,`${p.c} dari ${p.n} PO terbuka sudah lewat jatuh tempo.`].map(t=>`<li>${t}</li>`).join('');
+$('baru').innerHTML=extra.map(i=>card(A[i][0].replace(/^(Tampilkan|Bandingkan|Cari) /,'').replace(/^./,c=>c.toUpperCase()),A[i][1]+'. Dibuat oleh AI agent (simulasi).',bars(A[i][2](a),A[i][3]))).join('');tabel(a)}
+const C=[['kode','Kode'],['nama','Part'],['depo','Depo'],['stok','Stok',1],['nilai','Nilai',1],['c','Stock month',1],['fr','Fill rate',1],['st','Status']];
+function tabel(a=F().map(stat)){const q=$('q').value.toLowerCase(),s=$('fs').value;a=a.filter(x=>(!q||(x.nama+x.kode).toLowerCase().includes(q))&&(!s||x.st===s)).sort((x,y)=>{const u=x[sort]??-1,v=y[sort]??-1;return(u>v?1:u<v?-1:0)*(up?1:-1)});const n=Math.max(1,Math.ceil(a.length/12));pg=Math.min(pg,n-1);
+$('th').innerHTML=C.map(c=>`<th class="${c[2]?'n':''}" aria-sort="${sort===c[0]?up?'ascending':'descending':'none'}"><button data-s="${c[0]}">${c[1]}${sort===c[0]?up?' ▲':' ▼':''}</button></th>`).join('');
+$('tb').innerHTML=a.slice(pg*12,pg*12+12).map(x=>`<tr><td>${x.kode}</td><td>${x.nama}</td><td>${x.depo}</td><td class="n">${nf(x.stok)}</td><td class="n">${rp(x.nilai)}</td><td class="n">${x.c===99?'tanpa permintaan':nf(x.c,1)}</td><td class="n">${x.fr===null?'-':nf(x.fr,0)+'%'}</td><td><span class="b ${x.st.split(/[ -]/)[0]}">${x.st}</span></td></tr>`).join('')||'<tr><td colspan="8">Tidak ada part yang cocok.</td></tr>';
+$('pi').textContent=`Halaman ${pg+1} dari ${n}`;$('pv').disabled=!pg;$('nx').disabled=pg>=n-1}
+const wait=ms=>new Promise(r=>setTimeout(r,ms));
+$('fd').innerHTML='<option value="">Semua depo</option>'+DEPO.map(d=>`<option>${d[0]}</option>`).join('');$('fk').innerHTML='<option value="">Semua kategori</option>'+[...new Set(PART.map(p=>p.kat))].map(k=>`<option>${k}</option>`).join('');$('fs').innerHTML='<option value="">Semua status</option>'+['Kritis','Sehat','Excess','Slow moving','Non-moving'].map(k=>`<option>${k}</option>`).join('');
+$('qs').innerHTML=Q.map((q,i)=>`<button data-q="${i}">${q[0]}</button>`).join('');$('as').innerHTML=A.map((q,i)=>`<button data-a="${i}">${q[0]}</button>`).join('');
+const reset=()=>{$('an').textContent='Pilih salah satu pertanyaan di atas.';pg=0;draw()};
+$('fd').onchange=$('fk').onchange=reset;$('q').oninput=$('fs').onchange=()=>{pg=0;tabel()};$('pv').onclick=()=>{pg--;tabel()};$('nx').onclick=()=>{pg++;tabel()};
+$('th').onclick=e=>{const s=e.target.dataset.s;if(s){up=sort===s?!up:false;sort=s;tabel()}};
+$('qs').onclick=e=>{const i=e.target.dataset.q;if(i)$('an').innerHTML=Q[i][1](F().map(stat))};
+$('as').onclick=async e=>{const i=+e.target.dataset.a;if(!e.target.dataset.a||extra.includes(i))return;const bs=[...$('as').children];bs.forEach(b=>b.disabled=true);$('al').innerHTML='';for(const t of ['Membaca kolom yang tersedia: part, depo, stok, permintaan','Menyusun rumus dari definisi KPI','Menggambar tampilan','Mencocokkan jumlah baris dengan data sumber: '+F().length+' baris, sesuai']){$('al').insertAdjacentHTML('beforeend',`<li>${t}</li>`);await wait(450)}extra.push(i);draw();$('al').insertAdjacentHTML('beforeend','<li><b>Selesai. Tampilan baru ada di bawah, menunggu persetujuan tim.</b></li>');bs.forEach((b,j)=>b.disabled=extra.includes(j))};
+$('ref').onclick=async()=>{const b=$('ref'),l=$('log');if(M===5){M=4;l.hidden=true;b.textContent='Refresh All';return reset()}b.disabled=true;l.hidden=false;l.innerHTML='<h2>Refresh All berjalan</h2><ol></ol>';for(const t of ['File Desember ditemukan di folder Stock_On_Hand, Stock_Movement, dan Purchase_Order','Format tanggal dan kode part dirapikan',R.length+' baris stok digabung dengan master part dan depo','Delapan modul dihitung ulang']){l.lastChild.insertAdjacentHTML('beforeend',`<li>${t}</li>`);await wait(450)}M=5;reset();l.firstChild.textContent='Data Desember sudah masuk ke semua modul';b.disabled=false;b.textContent='Ulangi demo dari November'};
+document.onpointermove=e=>{const t=e.target.closest?.('[data-t]'),p=$('tip');p.style.display=t?'block':'none';if(t){p.textContent=t.dataset.t;p.style.left=Math.min(e.clientX+12,innerWidth-270)+'px';p.style.top=e.clientY+14+'px'}};
+draw()}</script></body></html>
