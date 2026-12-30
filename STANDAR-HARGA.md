@@ -62,7 +62,7 @@ Dasar angka keuntungan:
 3. Pak Priyo, 17 Oktober 2026: fee 10 persen tetap penting untuk profesionalisme, dan tidak mengambil keuntungan justru terlihat aneh [PP]. Angka 10 persen sejalan dengan butir 1 dan 2.
 
 Pajak:
-1. PPN: tarif 12 persen dengan dasar pengenaan 11/12 dari harga, sehingga tarif efektif 11 persen (PMK 131 Tahun 2024) [P]. Status PKP Sanggabiz: `[ISI TIM: konfirmasi status PKP]`. Bila bukan PKP, hapus faktor 1,11.
+1. PPN: tarif 12 persen dengan dasar pengenaan 11/12 dari harga, sehingga tarif efektif 11 persen (PMK 131 Tahun 2024) [P]. Status PKP Sanggabiz: bukan PKP, menurut pengguna akun academy pada 30 Desember 2026. Faktor 1,11 tidak dipakai selama status ini berlaku.
 2. PPh Pasal 23 sebesar 2 persen atas jasa dipotong oleh klien dari pembayaran [P]. Ini tidak menambah harga. Kas yang diterima menjadi 98 persen dari nilai jasa sebelum PPN, dan bukti potong dipakai sebagai kredit pajak.
 3. Honor narasumber individu dikenai PPh Pasal 21 yang dipotong dari honor, 5 persen untuk penerima ber-NPWP menurut penjelasan DJP yang dikutip DDTC [P]. Honor dihitung bruto kecuali ada kesepakatan nett.
 
@@ -232,6 +232,7 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 21 Desember 2026 | Kereta Yogyakarta - Jakarta pulang pergi, menginap 1 malam | 1.000.000 per orang, 600.000 per kamar [E] | Estimasi | Manajer proyek | Modernpreneur v12 |
 | 21 Desember 2026 | Honor narasumber kelas berbayar bagi hasil | 1.000.000 per jam mengajar, standar bagian 4A | Bagian 4A | Kelas online 1,5 jam, kelas offline 6 jam | Modernpreneur v12 |
 | 21 Desember 2026 | Jasa pengelolaan penyelenggara, tarif paruh waktu dan tenaga lepas | Admin paruh waktu 1.000.000 per 3 minggu atau 1.500.000 per bulan, desain promosi 750.000 - 1.000.000 per paket, pengelolaan iklan 500.000 per kelas online atau 1.500.000 per bulan, operator Zoom 500.000 per sesi, koordinator acara 3.000.000 per acara, desain buku kerja dan alat kerja 2.500.000 [E] | Estimasi | Kelas online 60 dan 40 peserta, kelas offline 30 peserta | Modernpreneur v13 |
+| 30 Desember 2026 | Trainer dan pendamping project Excel Power Query | Trainer 1.000.000 per jam mengajar atau 2.000.000 per hari project, asisten 1.000.000 per hari, sesi online 1.000.000 per sesi [E], belum ada penawaran | Bagian 4A dan log 16 Desember 2026 | Training 2 hari, live project 3 hari, pendampingan 1 bulan, Tangerang | PT HMSI |
 
 ## 9. Sumber
 
