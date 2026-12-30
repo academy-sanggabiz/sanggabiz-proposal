@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Desain artefak PIED portrait 40 x 60 cm per kota, sesuai arahan tim 30 Desember 2026:
-foto bersama besar di atas, enam foto kecil (pejabat, kegiatan, anak) di garis batas,
+foto bersama mengisi dua pertiga atas, enam foto kecil (pejabat, kegiatan, anak) tepat di bawahnya,
 tempat logo Pertamina di kanan atas, lalu latar putih di bawah berisi judul kegiatan,
 deskripsi kegiatan, dan label nama sekolah penerima.
 
@@ -9,9 +9,8 @@ Jalankan dari akar repo:
   python3 -I pied-pertamina/_build/build_kolase_portrait.py --cetak --semua
       # 4724 x 7087 px (300 dpi), satu berkas per sekolah di out/cetak/ (tidak di-commit)
 
-Logo Pertamina belum ada di repo. Simpan berkas resmi dari Pertamina Foundation sebagai
-assets/logo-pertamina.png (latar transparan), lalu jalankan ulang. Selama berkas itu belum ada,
-kotak penanda dipakai sebagai gantinya.
+Logo Pertamina di assets/logo-pertamina.png, dikirim pengguna 30 Desember 2026. Bila berkas itu
+tidak ada, kotak penanda dipakai sebagai gantinya.
 """
 import re
 import sys
@@ -36,7 +35,7 @@ MERAH = (214, 32, 60)
 PUTIH = (255, 255, 255)
 ABU = (70, 74, 84)
 
-FOTO_BAWAH = 1800  # foto bersama dari atas sampai sini, latar putih di bawahnya
+FOTO_BAWAH = 2000  # foto bersama mengisi dua pertiga atas, latar putih sepertiga bawah
 
 
 def s(v):
@@ -115,7 +114,7 @@ def isi(foto, w, h, fy):
 
 def kartu(foto, cap, fy):
     """Foto kecil berbingkai putih dengan keterangan di bawahnya."""
-    w, ph, pad, capH = s(290), s(250), s(14), s(92)
+    w, ph, pad, capH = s(290), s(200), s(14), s(80)
     card = Image.new("RGBA", (w, pad + ph + capH), PUTIH + (255,))
     card.paste(isi(foto, w - 2 * pad, ph, fy), (pad, pad))
     d = ImageDraw.Draw(card)
@@ -142,9 +141,9 @@ def logo(kanvas):
     x1, y1 = W - s(70), s(70)
     if f.exists():
         lg = Image.open(f).convert("RGBA")
-        lg.thumbnail((s(380), s(170)), Image.LANCZOS)
-        box = Image.new("RGBA", (lg.width + s(40), lg.height + s(30)), PUTIH + (235,))
-        box.alpha_composite(lg, (s(20), s(15)))
+        lg.thumbnail((s(440), s(140)), Image.LANCZOS)
+        box = Image.new("RGBA", (lg.width + s(56), lg.height + s(44)), PUTIH + (240,))
+        box.alpha_composite(lg, (s(28), s(22)))
         kanvas.alpha_composite(box, (x1 - box.width, y1))
         return
     # penanda sementara
@@ -177,29 +176,29 @@ def desain(key, nama_sekolah):
     x0 = (W - (n * cw + (n - 1) * gap)) // 2
     rots = [-2.0, 1.5, -1.0, 2.0, -1.5, 1.0]
     for i, (foto, cap, fy) in enumerate(k["kecil"]):
-        tempel(kanvas, kartu(foto, cap, fy), x0 + i * (cw + gap) - s(6), s(FOTO_BAWAH - 210) + (s(12) if i % 2 else 0), rots[i])
+        tempel(kanvas, kartu(foto, cap, fy), x0 + i * (cw + gap) - s(6), s(FOTO_BAWAH - 130) + (s(10) if i % 2 else 0), rots[i])
 
     d = ImageDraw.Draw(kanvas)
     mx = s(110)
-    y = s(FOTO_BAWAH + 330)
+    y = s(FOTO_BAWAH + 255)
     d.text((W // 2, y), "PROGRAM SOBAT ISTIMEWA", font=font("ExtraBold", 34), fill=MERAH, anchor="mm")
     y += s(62)
-    ft = font("ExtraBold", 66)
-    for ln in wrap(d, "Pertamina Inclusive Educators Development (PIED) 2026", ft, W - 2 * mx):
+    ft = font("ExtraBold", 60)
+    for ln in ("Pertamina Inclusive Educators", "Development (PIED) 2026"):
         d.text((W // 2, y), ln, font=ft, fill=BIRU, anchor="mm")
-        y += s(80)
+        y += s(72)
     d.text((W // 2, y + s(4)), f"{k['kota']}, {k['tanggal']}", font=font("SemiBold", 34), fill=ABU, anchor="mm")
     y += s(50)
     d.line([(W // 2 - s(90), y), (W // 2 + s(90), y)], fill=(245, 190, 30), width=s(6))
     y += s(46)
-    fd = font("Medium", 34)
+    fd = font("Medium", 31)
     for ln in wrap(d, k["deskripsi"], fd, W - 2 * mx - s(40)):
         d.text((W // 2, y), ln, font=fd, fill=(45, 48, 56), anchor="mm")
-        y += s(50)
+        y += s(44)
 
     # label nama sekolah penerima
     bh = s(118)
-    by = H - s(95) - bh
+    by = H - s(80) - bh
     d.rounded_rectangle([mx, by, W - mx, by + bh], radius=s(20), fill=BIRU)
     d.text((W // 2, by + s(36)), "Untuk", font=font("Medium", 26), fill=(220, 230, 245), anchor="mm")
     fn = font("ExtraBold", 40)

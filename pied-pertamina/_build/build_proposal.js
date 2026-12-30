@@ -268,7 +268,7 @@ const bab2 = [
     ["Ukuran dalam pigura", "40 x 60 cm, sama dengan ukuran cetakan. Tepi cetakan sekitar 0,5 cm tertutup list, jadi desain memberi ruang aman di tepi"],
     ["Ukuran luar pigura", "48 x 68 cm, lebar list 4 cm"],
     ["Desain", "Dua desain, satu untuk Kota Balikpapan dan satu untuk Kabupaten Tuban. Isi desain sama untuk semua sekolah di kota yang sama, mengikuti desain final yang disetujui Pertamina Foundation"],
-    ["Isi desain", "Foto bersama berukuran besar di bagian atas, logo Pertamina di kanan atas, enam foto pendukung (pejabat, kegiatan, dan anak penerima beasiswa), lalu judul kegiatan dan deskripsi kegiatan di latar putih bagian bawah"],
+    ["Isi desain", "Foto bersama mengisi dua pertiga bagian atas, dengan logo Pertamina di kanan atas. Tepat di bawahnya enam foto pendukung (pejabat, kegiatan, dan anak penerima beasiswa). Sepertiga bagian bawah berlatar putih, berisi judul kegiatan, deskripsi kegiatan, dan nama sekolah"],
     ["Label nama sekolah", "Dicetak di bagian paling bawah desain dan disesuaikan untuk setiap sekolah penerima"],
     ["Cetak", "Kertas foto doff kualitas lab, 300 dpi"],
     ["Pigura", "List aluminium silver dengan kaca bening"],

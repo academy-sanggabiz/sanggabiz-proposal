@@ -77,6 +77,8 @@ Yang dikerjakan:
 5. **BAST** di `dokumen/Draf BAST Pigura PIED 2026.docx`, satu halaman per sekolah, dicetak rangkap dua dan ditandatangani Sanggabiz sebelum diserahkan ke kurir.
 6. **Surat pemberitahuan** di `dokumen/Draf Surat Pemberitahuan Pertamina Foundation.docx`, untuk diperiksa dan ditandatangani Pertamina Foundation. Tembusan ke dua dinas pendidikan bisa dihapus.
 
+Revisi desain 30 Desember 2026 (kutipan): "ini logo pertamina ya, buat yang bagian foto utama 2/3 bagian, terus dibawahnya dikit foto foto yang kecil-kecil, terus baru judul, caption, nama sekolah 1/3 bagian kertas, yang logonya di taroh kanan atas". Foto bersama sekarang mengisi dua pertiga atas (sampai 2000 dari 3000 px). Enam foto kecil berada tepat di garis batas. Judul, deskripsi, dan nama sekolah ada di sepertiga bawah. Logo resmi disimpan di `_build/assets/logo-pertamina.png`. Gambar di proposal v10 diperbarui tanpa membuat versi baru, karena isi proposal tidak berubah.
+
 Anggaran v10: harga cetak dan pigura sama dengan v9. Kelompok D diganti kurir per sekolah, Rp 2.160.000. Subtotal Rp 13.460.000, fee Rp 1.346.000, total Rp 14.806.000.
 
 ## 4f. Anggaran v9, cadangan pigura rusak
