@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1600,height:1130},deviceScaleFactor:1.5});for(const n of['kie','kie_kader']){await p.goto('file://'+__dirname+'/'+n+'.html');await p.waitForTimeout(500);await p.screenshot({path:__dirname+'/layar/'+n+'.jpg',type:'jpeg',quality:90})}await b.close()})()
