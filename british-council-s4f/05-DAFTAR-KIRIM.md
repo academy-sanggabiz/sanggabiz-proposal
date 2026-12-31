@@ -14,7 +14,7 @@ Target: Selasa, 5 Januari 2027. Batas akhir: Rabu, 6 Januari 2027, 23.59 WIB.
 9. Direktur membaca, lalu menandatangani Annex 1 bagian 12.
 
 ## Lampiran surel
-- [ ] `v2 Annex 1`, Word dan PDF bertanda tangan
+- [ ] `v3 Annex 1`, Word dan PDF bertanda tangan
 - [ ] `v2 Annex 2`, Excel
 - [ ] Akta, SK Kemenkumham, NIB
 - [ ] Halaman depan rekening atas nama PT Sangga Pelatihan Anda
@@ -24,9 +24,11 @@ Target: Selasa, 5 Januari 2027. Batas akhir: Rabu, 6 Januari 2027, 23.59 WIB.
 
 Surat dukungan organisasi disabilitas tidak dilampirkan. Surat itu tidak wajib. Templatnya disimpan di `lamaran/cadangan/` dan hanya dipakai bila ada organisasi yang setuju dan menandatanganinya. Bila itu terjadi sebelum dikirim, nama mitranya dimasukkan lagi ke Annex 1.
 
-Annex 1 dan Annex 2 tanpa "v2" adalah versi lama yang masih menyebut mitra. Jangan dikirim.
+Yang dikirim adalah `v3 Annex 1` dan `v2 Annex 2`. `v3 Annex 1` berisi jawaban yang sama dengan v2, tetapi tampilannya dirapikan. Annex 1 dan Annex 2 tanpa nomor masih menyebut mitra. Jangan dikirim.
 
-Sebelum dikirim, cari "ISI TIM" di semua berkas. Hasilnya harus nol. Hapus juga "v2" dan "draf" dari nama berkas.
+Semua isian tim ditulis di v3. Batas kata tidak lagi tercetak di formulir, jadi pastikan jawaban fasilitator tetap paling banyak 200 kata.
+
+Sebelum dikirim, cari "ISI TIM" di semua berkas. Hasilnya harus nol. Hapus juga "v2", "v3", dan "draf" dari nama berkas.
 
 ## Draf surel
 Kepada: society.indonesia@britishcouncil.org
