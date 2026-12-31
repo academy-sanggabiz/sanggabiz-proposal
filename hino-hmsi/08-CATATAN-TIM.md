@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v8 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v7 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v7.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v9 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v8 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v8.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -12,7 +12,7 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 
 ## Daftar isian sebelum dikirim
 
-1. Konfirmasi kesediaan Muchson dan Yoga sebagai pengajar, serta peran Amanatul dan Dwi Andi sebagai pendukung (slide 17).
+1. Konfirmasi kesediaan Muchson dan Yoga sebagai pengajar, serta peran Amanatul dan Dwi Andi sebagai pendukung (slide 18).
 2. Termin pembayaran dan masa berlaku penawaran. Belum ditulis di proposal.
 3. Tanggal pelaksanaan. TNA tidak menyebutnya.
 4. Bagikan demo dashboard dari halamannya di claude.ai supaya bisa dibuka tanpa akun Sanggabiz, lalu coba tautannya di jendela privat. Selama belum dibagikan, tautan di slide 19 hanya terbuka untuk pemilik akun.
@@ -119,6 +119,16 @@ Kutipan chat, tidak diubah: "Halaman 4-5 dicut aja, terus itu yang bagian framew
 1. Slide "Why We Exist" dan "Impact Progress" dibuang. Jumlah slide menjadi 21, dan semua nomor setelah slide 3 maju dua.
 2. Empat tahap di slide Framework (sekarang slide 4) disusun ulang menjadi baris sejajar yang bisa diedit. Lingkaran Cambridge tetap gambar dari rujukan.
 3. Berlaku untuk proposal HMSI saja. Rujukan standar slide 1 sampai 8 belum diubah.
+
+## Perubahan v9, arahan pengguna 31 Desember 2026
+
+Kutipan chat, tidak diubah: "coba bentuk designnya kamu buat seperti yang kamu kerjakan di PT Atrindo Asia Global terbaru, untuk susunan desain isinya yang menarik dan cantik + terbaca dengan rapi dan jelas,"
+
+1. Acuannya proposal Atrindo v5 di cabang `claude/confident-tesla-uzbk1c`. Yang ditiru: ikon di bulatan warna, kartu berwarna, balok waktu, dan garis alur. Isinya tetap milik HMSI.
+2. Jumlah slide 23. Tambahannya jadwal training 2 hari (slide 11) dan ringkasan investasi (slide 21). Tabel rincian per baris tetap ada di slide 22 sesuai arahan Pak Priyo.
+3. Harga dan cakupan tidak berubah. Jam jadwal diambil dari rundown v5.
+4. Foto trainer beresolusi rendah (170 sampai 230 piksel). Ganti dengan foto asli bila ada.
+5. Ikon dari Lucide, lisensi ISC, bebas dipakai komersial. Berkasnya di `_build/assets/ikon/`, diubah ke PNG dengan `_build/render_ikon.js`.
 
 ## Hitungan internal
 
