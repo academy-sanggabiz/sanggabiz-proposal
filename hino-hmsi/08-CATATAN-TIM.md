@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v5 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v4 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v4.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v6 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v5 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v5.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -12,7 +12,7 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 
 ## Daftar isian sebelum dikirim
 
-1. Konfirmasi kesediaan Muchson dan Yoga sebagai pengajar, serta peran Amanatul dan Dwi Andi sebagai pendukung (slide 21 dan 22).
+1. Konfirmasi kesediaan Muchson dan Yoga sebagai pengajar, serta peran Amanatul dan Dwi Andi sebagai pendukung (slide 19).
 2. Termin pembayaran dan masa berlaku penawaran. Belum ditulis di proposal.
 3. Tanggal pelaksanaan. TNA tidak menyebutnya.
 4. Bagikan demo dashboard dari halamannya di claude.ai supaya bisa dibuka tanpa akun Sanggabiz, lalu coba tautannya di jendela privat. Selama belum dibagikan, tautan di slide 19 hanya terbuka untuk pemilik akun.
@@ -95,6 +95,14 @@ Tafsiran Claude: total dibuat di bawah Rp 70.000.000 dengan susunan harga v1, ca
 4. Profil diperbarui dari gambar "Founding Team" yang dikirim pengguna. Amanatul dan Dwi Andi menjadi tim pendukung. Peran mereka usulan Claude. Waktu Amanatul masuk ke baris perbaikan query dan dashboard.
 5. Perjalanan antarkota dan penginapan tidak termasuk. CV Yoga beralamat di Yogyakarta, jadi biaya ini kemungkinan ada. Perkiraan memakai log harga 21 Desember 2026 (kereta Rp 1.000.000 pulang pergi, kamar Rp 600.000 per malam) [E]: satu orang untuk lima hari kerja berturut-turut dengan 5 malam sekitar Rp 4.000.000, ditambah sesi akhir 1 malam sekitar Rp 1.600.000.
 6. Nama di gambar tertulis "Attoyib", di CV dan PDF "Attoyibi". Dipakai versi CV.
+
+## Perubahan v6, arahan pengguna 31 Desember 2026
+
+Kutipan chat, tidak diubah: "Coba buat supaya ga sewordy itu banget dong utamanya setelah pengenalan Sanggabiz"
+
+1. Slide 9 sampai akhir ditulis ulang menjadi frasa pendek. Jumlah kata di bagian itu turun dari sekitar 3.100 menjadi 1.300, dihitung dari teks PDF.
+2. Jumlah slide dari 26 menjadi 23. Silabus tiap hari menjadi satu slide, dan profil tim menjadi satu slide.
+3. Harga dan cakupan sama dengan v5. Rundown lengkap, rincian modul, dan profil panjang tetap ada di v5 bila klien memintanya.
 
 ## Hitungan internal
 
