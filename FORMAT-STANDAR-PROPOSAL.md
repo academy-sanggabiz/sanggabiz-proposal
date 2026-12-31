@@ -74,6 +74,7 @@ Cara menerapkan (tafsiran Claude, koreksi bila keliru):
 3. Isi khusus klien mulai slide 9. Urutan yang dipakai di Resinda: yang kami pahami, alur program, silabus per hari, rincian modul, gambaran kegiatan bergambar, yang didapat klien, contoh bawaan peserta, anggaran, langkah berikutnya.
 4. Cara membuat: susun slide isi 16:9 (13,33 x 7,5 inci), lalu gabungkan dengan `python3 tools/gabung_proposal.py ISI.pptx KELUARAN.pptx --lewati 0 --sampul sampul.json`. Jangan menggambar ulang slide 1 sampai 8.
 5. Slide 6 memuat kerangka Define, Design, Deliver, Discuss. `ATURAN-PROPOSAL.md` bagian 1 butir 2 melarang kerangka itu. Untuk proposal PPT, arahan 23 Desember 2026 di atas yang diikuti sampai tim memutuskan lain.
+6. Body slide isi memakai minimal 24 pt pada ukuran slide 20 x 11,25 inci, sama dengan body slide "Our Training Specialities" (arahan tim, 31 Desember 2026, proposal Atrindo). Pada slide 13,33 x 7,5 inci sebelum digabung, ukurannya 16 pt. Contoh: `atrindo/_build/build_deck.py`.
 
 ## Gaya silabus yang sudah ada
 Arahan tim, 26 November 2026: **setiap kali diminta membuat silabus, tanyakan dulu gaya mana yang dipakai.** Jangan memilih sendiri. Pilihan saat ini:

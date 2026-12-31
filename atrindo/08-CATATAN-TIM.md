@@ -1,6 +1,6 @@
 # Catatan tim: PT Atrindo Asia Global, pelatihan manajer
 
-Dibuat 31 Desember 2026. Proposal: `proposal/v5 ...pptx` dan PDF, 21 slide. v1 sampai v4 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py` sampai `build_deck_v4.py`. Slide 1 sampai 6 dari rujukan standar, isi mulai slide 7. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
+Dibuat 31 Desember 2026. Proposal: `proposal/v6 ...pptx` dan PDF, 21 slide. v1 sampai v5 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py` sampai `build_deck_v5.py`. Slide 1 sampai 6 dari rujukan standar, isi mulai slide 7. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
 
 ## Permintaan klien (ditulis apa adanya)
 
@@ -35,7 +35,13 @@ Slide "What Our Experts Have Done" dan "Why We Exist" dibuang. Isi lain sama den
 
 Nomor halaman dibaca menurut v3. Slide "Why We Exist" dan "Impact Progress" dibuang, dan "What Our Experts Have Done" yang dibuang di v4 dikembalikan. Slide Framework disusun ulang karena keterangannya tidak sejajar di berkas rujukan. Rujukan standar belum diubah.
 
-## Harga v2 sampai v5
+## Arahan revisi v6 (31 Desember 2026, ditulis apa adanya)
+
+> perbaiki ukuran keterbacaan font di page 7 ke bawah utamanya bagian body dengan disesuaikan seperti ukuran font di page 5
+
+Body slide 7 sampai 21 menjadi 24 pt atau lebih, sama dengan body slide 5. Tata letak disusun ulang supaya muat. Pada jadwal 3 hari, Business Knowledge menjadi 09.30 - 10.30 dan studi kasus KPI 10.45 - 12.00.
+
+## Harga v2 sampai v6
 
 | | 2 hari | 3 hari |
 |---|---|---|

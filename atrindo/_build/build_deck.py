@@ -26,7 +26,7 @@ from gabung_proposal import gabung  # noqa: E402
 
 TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-rujukan.pptx")
 ASSET = os.path.join(ROOT, "atrindo", "_build", "assets")
-OUT = os.path.join(ROOT, "atrindo", "proposal", "v5 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
+OUT = os.path.join(ROOT, "atrindo", "proposal", "v6 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -221,9 +221,26 @@ def kotak(slide, x, y, w, h, isi, garis=None, bentuk=MSO_SHAPE.ROUNDED_RECTANGLE
     return sh
 
 
+BODY = 16  # menjadi 24 pt setelah digabung, sama dengan body slide "Our Training Specialities"
+
+
+def teks(s, x, y, w, h, t, size=BODY, color="222222", bold=False, font="Inter", align=PP_ALIGN.CENTER, putar=False):
+    """Teks rata tengah vertikal tanpa jarak tepi. putar: dibaca dari bawah ke atas."""
+    text(s, x, y, w, h, t, size, color, bold, font, align)
+    tf = s.shapes[-1].text_frame
+    tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+    tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+    if putar:
+        tf._txBody.find(qn("a:bodyPr")).set("vert", "vert270")
+
+
 def kosong(judul, sub_):
     s = new_slide(R_DIDAPAT, upto=CHROME)
     header(s, judul, sub_)
+    move(find(s, "TextBox 4"), y=0.96)
+    move(find(s, "TextBox 5"), y=1.4, h=0.33)
+    for r in find(s, "TextBox 5")._element.iter(qn("a:rPr")):
+        r.set("sz", str(BODY * 100))
     return s
 
 
@@ -235,21 +252,21 @@ def ikon(s, nama, x, y, d, warna, bentuk=MSO_SHAPE.OVAL):
     s.shapes.add_picture(os.path.join(ASSET, "ikon", nama + ".png"), Inches(x + m), Inches(y + m), Inches(d - 2 * m))
 
 
-def foto(s, nama, x, y, w, h):
-    """Foto dipotong di tengah supaya pas di bingkai."""
+def foto(s, nama, x, y, w, h, atas=0.5):
+    """Foto dipotong supaya pas di bingkai. atas: bagian potongan vertikal yang diambil dari sisi atas."""
     p = s.shapes.add_picture(os.path.join(ASSET, nama), Inches(x), Inches(y))
     r, t = p.width / p.height, w / h
     if r > t:
         p.crop_left = p.crop_right = (1 - t / r) / 2
     else:
-        p.crop_top = p.crop_bottom = (1 - r / t) / 2
+        p.crop_top, p.crop_bottom = (1 - r / t) * atas, (1 - r / t) * (1 - atas)
     p.left, p.top, p.width, p.height = Inches(x), Inches(y), Inches(w), Inches(h)
     return p
 
 
-def pita(s, y, h, t, size=13):
+def pita(s, y, h, t, size=BODY, tebal=True):
     kotak(s, 0.67, y, 12.0, h, "FBF3FE", "E2A9F1", sudut=0.2)
-    text(s, 0.8, y + h / 2 - 0.19, 11.74, 0.36, t, size, NAVY, True)
+    teks(s, 0.8, y, 11.74, h, t, size, NAVY, tebal)
 
 
 M = "Montserrat"
@@ -257,20 +274,20 @@ TOPIK = [("Business Knowledge", "chart-line", TEAL), ("Future Market", "telescop
          ("Sales Management", "target", BIRU), ("Risk Management", "shield-alert", BIRU),
          ("People Management", "users", NAVY), ("Growth Mindset", "sprout", UNGU), ("Leadership", "compass", UNGU)]
 
-# ---------------- 9. kebutuhan
+# ---------------- 7. kebutuhan
 s = kosong("KEBUTUHAN PELATIHAN", "In-house training untuk level manajer PT Atrindo Asia Global")
-foto(s, "da-dialog.jpg", 0.67, 1.9, 5.6, 3.95)
+foto(s, "da-dialog.jpg", 0.67, 1.9, 5.3, 3.95)
 for k, (ic, a, b, w) in enumerate([("users", "5 - 7", "peserta level manajer", TEAL),
                                    ("book-open", "7", "topik sesuai kebutuhan Atrindo", BIRU),
                                    ("calendar-days", "2 / 3", "hari tatap muka di Wisma Pede, Tebet", UNGU)]):
     y = 1.9 + k * 1.35
-    kotak(s, 6.5, y, 6.17, 1.25, "F2F8F9", "CFE0E3", sudut=0.12)
-    ikon(s, ic, 6.7, y + 0.2, 0.85, w)
-    text(s, 7.7, y + 0.27, 1.75, 0.7, a, 32, w, True, M)
-    text(s, 9.5, y + 0.33, 3.05, 0.65, b, 14, "333333", align=KIRI)
-pita(s, 6.06, 0.56, "Hasil akhir: setiap manajer memiliki action plan 90 hari untuk divisinya", 15)
+    kotak(s, 6.17, y, 6.5, 1.25, "F2F8F9", "CFE0E3", sudut=0.12)
+    ikon(s, ic, 6.35, y + 0.2, 0.85, w)
+    teks(s, 7.35, y, 1.7, 1.25, a, 34, w, True, M)
+    teks(s, 9.2, y, 3.35, 1.25, b, 18, align=KIRI)
+pita(s, 6.02, 0.62, "Hasil akhir: setiap manajer memiliki action plan 90 hari untuk divisinya", 18)
 
-# ---------------- 10. kerangka
+# ---------------- 8. kerangka
 s = kosong("KERANGKA R.E.A.L™", "Dasar setiap pelatihan yang dibawakan Dwi Andi Rohmatika")
 for k, (h, nama, ic, arti, warna, tp) in enumerate([
         ("R", "Rhythm", "repeat", "Membangun pola kerja yang konsisten", TEAL, [0, 1]),
@@ -278,32 +295,30 @@ for k, (h, nama, ic, arti, warna, tp) in enumerate([
         ("A", "Alignment", "handshake", "Menyelaraskan orang, target, dan fungsi", NAVY, [4]),
         ("L", "Leadership", "flag", "Memimpin dengan arah yang jelas dan akuntabel", UNGU, [5, 6])]):
     x = 0.67 + k * 3.04
-    kotak(s, x, 1.9, 2.88, 4.7, warna, sudut=0.05)
-    text(s, x + 0.2, 1.95, 1.4, 1.3, h, 66, "FFFFFF", True, M, KIRI)
-    ikon(s, ic, x + 2.0, 2.2, 0.62, None)
-    text(s, x + 0.2, 3.2, 2.5, 0.45, nama, 20, "FFFFFF", True, M, KIRI)
-    text(s, x + 0.2, 3.65, 2.5, 0.75, arti, 13, "FFFFFF", align=KIRI)
-    kotak(s, x + 0.13, 4.5, 2.62, 1.97, "FFFFFF", sudut=0.06)
+    kotak(s, x, 1.88, 2.88, 4.78, warna, sudut=0.05)
+    teks(s, x + 0.18, 1.92, 1.2, 0.95, h, 54, "FFFFFF", True, M, KIRI)
+    ikon(s, ic, x + 2.0, 2.1, 0.62, None)
+    teks(s, x + 0.18, 2.87, 2.6, 0.4, nama, 21, "FFFFFF", True, M, KIRI)
+    teks(s, x + 0.18, 3.28, 2.62, 0.9, arti, BODY, "FFFFFF", align=KIRI)
+    kotak(s, x + 0.12, 4.32, 2.64, 2.2, "FFFFFF", sudut=0.06)
     for m, i in enumerate(tp):
-        y = 4.5 + (0.28 if len(tp) == 2 else 0.7) + m * 0.86
-        ikon(s, TOPIK[i][1], x + 0.24, y, 0.56, warna)
-        text(s, x + 0.86, y + 0.1, 1.9, 0.36, TOPIK[i][0], 11.5, NAVY, True, align=KIRI)
+        y = 4.42 + (0 if len(tp) == 2 else 0.5) + m * 1.0
+        ikon(s, TOPIK[i][1], x + 0.22, y + 0.2, 0.6, warna)
+        teks(s, x + 0.95, y, 1.75, 1.0, TOPIK[i][0], BODY, NAVY, True, align=KIRI)
 
-# ---------------- 11. perjalanan belajar
+# ---------------- 9. alur materi
 s = kosong("ALUR MATERI", "Output setiap topik menjadi bahan penyusunan action plan")
-kotak(s, 1.4, 3.42, 10.6, 0.08, "CFE0E3", bentuk=MSO_SHAPE.RECTANGLE)
-HASIL = ["KPI divisi", "Peluang pasar", "Sales pipeline", "Risk register", "Peran tim", "Perbaikan", "Pengembangan diri"]
-for k, (nama, ic, w) in enumerate(TOPIK + [("Action Plan 90 Hari", "route", "E0A100")]):
-    x = 0.67 + k * 1.5
-    ikon(s, ic, x + 0.22, 2.93, 1.06, w)
-    text(s, x, 2.4, 1.5, 0.4, str(k + 1) if k < 7 else "Output", 18, w, True, M)
-    text(s, x + 0.05, 4.12, 1.4, 0.6, nama, 13, NAVY, True)
-    if k < 7:
-        kotak(s, x + 0.08, 4.85, 1.34, 0.62, "F2F8F9", "CFE0E3", sudut=0.2)
-        text(s, x + 0.08, 4.9 if len(HASIL[k]) > 14 else 4.98, 1.34, 0.5, HASIL[k], 11, "333333")
-pita(s, 5.95, 0.56, "Metode: pemaparan singkat, studi kasus, diskusi, dan praktik", 14)
+HASIL = ["KPI divisi", "Peluang pasar", "Sales pipeline", "Risk register", "Peran tim", "Rencana perbaikan", "Pengembangan diri", "Hasil akhir"]
+for k, (nama, ic, w) in enumerate(TOPIK + [("Action Plan\n90 Hari", "route", "C98F00")]):
+    x, y = 0.67 + (k % 4) * 3.04, 1.9 + (k // 4) * 2.03
+    kotak(s, x, y, 2.88, 1.9, "F2F8F9", "CFE0E3", sudut=0.07)
+    ikon(s, ic, x + 0.15, y + 0.2, 0.8, w)
+    teks(s, x + 1.08, y + 0.1, 1.75, 1.0, (f"{k + 1}. " if k < 7 else "") + nama, 17, NAVY, True, align=KIRI)
+    kotak(s, x + 0.12, y + 1.23, 2.64, 0.54, w, sudut=0.25)
+    teks(s, x + 0.12, y + 1.23, 2.64, 0.54, HASIL[k], BODY, "FFFFFF", True)
+pita(s, 6.06, 0.58, "Metode: pemaparan singkat, studi kasus, diskusi, dan praktik")
 
-# ---------------- 12-13. jadwal
+# ---------------- 10-11. jadwal
 REHAT, SIANG = ("", "coffee", None), ("Ishoma", "utensils", None)
 
 
@@ -312,57 +327,57 @@ def j(t):
 
 
 def jadwal(judul, hari):
-    s = kosong(judul, "09.00 - 17.00 WIB, kantor pusat Atrindo, Wisma Pede, Tebet")
-    x0, per = 2.03, 1.33
+    s = kosong(judul, "Kantor pusat Atrindo, Wisma Pede, Tebet (WIB)")
+    x0, per = 2.06, 1.32
     n = len(hari)
     for h in range(9, 18):
-        text(s, x0 + (h - 9) * per - 0.4, 1.83, 0.8, 0.28, f"{h:02d}.00", 10.5, "777777")
-        kotak(s, x0 + (h - 9) * per - 0.005, 2.12, 0.01, 4.45, "DDE7E9", bentuk=MSO_SHAPE.RECTANGLE)
-    tinggi = 4.45 / n - 0.13
+        teks(s, x0 + (h - 9) * per - 0.4, 1.8, 0.8, 0.3, f"{h:02d}.00", BODY, "555555")
+        kotak(s, x0 + (h - 9) * per - 0.005, 2.12, 0.01, 4.55, "DDE7E9", bentuk=MSO_SHAPE.RECTANGLE)
+    tinggi = 4.55 / n - 0.1
     for k, (nama, tema, blok) in enumerate(hari):
-        y = 2.17 + k * (tinggi + 0.13)
-        kotak(s, 0.67, y, 1.27, tinggi, NAVY, sudut=0.08)
-        text(s, 0.67, y + tinggi / 2 - 0.42, 1.27, 0.4, nama, 17, "FFFFFF", True, M)
-        text(s, 0.67, y + tinggi / 2, 1.27, 0.5, tema, 10, "D7ECEC")
-        for a, b, isi in blok:
-            nm, ic, w = isi
+        y = 2.16 + k * (tinggi + 0.1)
+        kotak(s, 0.67, y, 1.32, tinggi, NAVY, sudut=0.08)
+        teks(s, 0.67, y + tinggi / 2 - 0.55, 1.32, 0.4, nama, 19, "FFFFFF", True, M)
+        teks(s, 0.67, y + tinggi / 2 - 0.12, 1.32, 0.6, tema, BODY, "D7ECEC")
+        for a, b, (nm, ic, w) in blok:
             x, lebar = x0 + (j(a) - 9) * per + 0.02, (j(b) - j(a)) * per - 0.04
-            kotak(s, x, y, lebar, tinggi, w or "EEF2F3", sudut=0.06 if lebar > 0.6 else 0.12)
-            if not w:
-                if lebar > 0.6:
-                    text(s, x - 0.05, y + tinggi / 2 - 0.15, lebar + 0.1, 0.3, nm, 10.5, "777777")
+            kotak(s, x, y, lebar, tinggi, w or "EEF2F3", sudut=0.06 if lebar > 0.7 else 0.1)
+            if lebar < 0.7:
+                if nm:
+                    teks(s, x, y, lebar, tinggi, nm, BODY, "FFFFFF", True, putar=True)
                 continue
-            d = 0.5 if n == 2 else 0.36
-            if lebar < 0.8:
-                d = 0.34
-            atas = y + tinggi / 2 - (0.72 if n == 2 else 0.58)
+            if not w:
+                teks(s, x, y, lebar, tinggi, nm, BODY, "555555")
+                continue
+            d = 0.56 if n == 2 else 0.4
+            atas = y + (tinggi - d - 0.62) / 2
             ikon(s, ic, x + lebar / 2 - d / 2, atas, d, None)
-            text(s, x - 0.06, atas + d + 0.03, lebar + 0.12, 0.6, nm, 12 if lebar > 1 else 9.5, "FFFFFF", True)
-    return s
+            teks(s, x, atas + d + 0.04, lebar, 0.58, nm.replace("Future Market", "Future\nMarket"), BODY, "FFFFFF", True)
 
 
-BUKA, KUIS = ("Pre-test", "presentation", "6B7F8C"), ("Post-test", "award", "6B7F8C")
-CATAT, RENC = ("Review", "pen-line", "6B7F8C"), ("Action Plan 90 Hari", "route", "C98F00")
+ABU = "6B7F8C"
+BUKA, KUIS, ULAS = ("Pre-test", "presentation", ABU), ("Post-test", "award", ABU), ("Review", "pen-line", ABU)
+RENC = ("Action Plan", "route", "C98F00")
 T = TOPIK
 jadwal("JADWAL PELATIHAN: 2 HARI", [
     ("Hari 1", "Rhythm\nExecution", [
         ("09.00", "09.30", BUKA), ("09.30", "10.45", T[0]), ("10.45", "11.00", REHAT), ("11.00", "12.15", T[1]), ("12.15", "13.15", SIANG),
-        ("13.15", "14.45", T[2]), ("14.45", "15.00", REHAT), ("15.00", "16.30", T[3]), ("16.30", "17.00", CATAT)]),
+        ("13.15", "14.45", T[2]), ("14.45", "15.00", REHAT), ("15.00", "16.30", T[3]), ("16.30", "17.00", ULAS)]),
     ("Hari 2", "Alignment\nLeadership", [
-        ("09.00", "09.30", ("Review", "repeat", "6B7F8C")), ("09.30", "11.00", T[4]), ("11.00", "11.15", REHAT), ("11.15", "12.15", T[5]), ("12.15", "13.15", SIANG),
+        ("09.00", "09.30", ULAS), ("09.30", "11.00", T[4]), ("11.00", "11.15", REHAT), ("11.15", "12.15", T[5]), ("12.15", "13.15", SIANG),
         ("13.15", "14.45", T[6]), ("14.45", "15.00", REHAT), ("15.00", "16.30", RENC), ("16.30", "17.00", KUIS)])])
 jadwal("JADWAL PELATIHAN: 3 HARI", [
     ("Hari 1", "Rhythm", [
-        ("09.00", "09.30", BUKA), ("09.30", "10.45", T[0]), ("10.45", "11.00", REHAT), ("11.00", "12.00", ("Studi kasus KPI", "clipboard-list", TEAL)), ("12.00", "13.00", SIANG),
-        ("13.00", "14.45", T[1]), ("14.45", "15.00", REHAT), ("15.00", "16.30", ("Studi kasus pasar", "map", TEAL)), ("16.30", "17.00", CATAT)]),
+        ("09.00", "09.30", BUKA), ("09.30", "10.30", T[0]), ("10.30", "10.45", REHAT), ("10.45", "12.00", ("Studi kasus\nKPI", "clipboard-list", TEAL)), ("12.00", "13.00", SIANG),
+        ("13.00", "14.45", T[1]), ("14.45", "15.00", REHAT), ("15.00", "16.30", ("Studi kasus\npasar", "map", TEAL)), ("16.30", "17.00", ULAS)]),
     ("Hari 2", "Execution\nAlignment", [
-        ("09.00", "10.30", T[2]), ("10.30", "10.45", REHAT), ("10.45", "12.00", ("Role play sales meeting", "messages-square", BIRU)), ("12.00", "13.00", SIANG),
-        ("13.00", "14.45", T[3]), ("14.45", "15.00", REHAT), ("15.00", "16.30", T[4]), ("16.30", "17.00", CATAT)]),
+        ("09.00", "10.30", T[2]), ("10.30", "10.45", REHAT), ("10.45", "12.00", ("Role play\nsales", "messages-square", BIRU)), ("12.00", "13.00", SIANG),
+        ("13.00", "14.45", T[3]), ("14.45", "15.00", REHAT), ("15.00", "16.30", T[4]), ("16.30", "17.00", ULAS)]),
     ("Hari 3", "Alignment\nLeadership", [
         ("09.00", "10.30", ("Role play feedback", "message-circle", NAVY)), ("10.30", "10.45", REHAT), ("10.45", "12.00", T[5]), ("12.00", "13.00", SIANG),
         ("13.00", "14.45", T[6]), ("14.45", "15.00", REHAT), ("15.00", "16.30", RENC), ("16.30", "17.00", KUIS)])])
 
-# ---------------- 14-17. modul
+# ---------------- 12-15. silabus
 MODUL = [
     ("MODUL 1", 0, "Memahami angka bisnis untuk mengambil keputusan",
      [("search", "Membaca laporan keuangan sederhana"), ("list-checks", "Menentukan KPI utama divisi"), ("calendar-clock", "Menyusun agenda rapat evaluasi rutin")],
@@ -378,12 +393,12 @@ MODUL = [
      "Risk register"),
     ("MODUL 5", 4, "Mengelola kinerja dan mengembangkan tim",
      [("pen-line", "Menyusun pembagian peran dan tanggung jawab"), ("message-circle", "Praktik memberi feedback"), ("users", "Role play coaching anggota tim")],
-     "Pembagian peran dan tanggung jawab tim"),
+     "Pembagian peran dan tanggung jawab"),
     ("MODUL 6", 5, "Membangun budaya belajar di dalam tim",
      [("lightbulb", "Mengenali fixed mindset dan growth mindset"), ("search", "Mengevaluasi target yang belum tercapai"), ("rocket", "Menentukan langkah perbaikan")],
      "Rencana perbaikan"),
     ("MODUL 7", 6, "Mengambil keputusan dan memimpin tim",
-     [("compass", "Mengenali gaya kepemimpinan masing-masing"), ("timer", "Simulasi pengambilan keputusan"), ("messages-square", "Diskusi dan feedback antarpeserta")],
+     [("compass", "Mengenali gaya kepemimpinan pribadi"), ("timer", "Simulasi pengambilan keputusan"), ("messages-square", "Diskusi dan feedback antarpeserta")],
      "Rencana pengembangan diri"),
     ("PENUTUP", None, "Menerapkan hasil pelatihan di divisi masing-masing",
      [("clipboard-list", "Menyusun prioritas 30, 60, dan 90 hari"), ("presentation", "Presentasi action plan setiap peserta"), ("handshake", "Masukan dari trainer dan peserta lain")],
@@ -392,80 +407,80 @@ MODUL = [
 for i, judul_ in enumerate(["SILABUS: RHYTHM", "SILABUS: EXECUTION",
                             "SILABUS: ALIGNMENT DAN LEADERSHIP", "SILABUS: LEADERSHIP DAN ACTION PLAN"]):
     s = kosong(judul_, "Tujuan, aktivitas, dan output setiap modul")
-    for k, (lab, t, tanya, langkah, hasil) in enumerate(MODUL[i * 2:i * 2 + 2]):
+    for k, (lab, t, tujuan, langkah, hasil) in enumerate(MODUL[i * 2:i * 2 + 2]):
         nama, ic, w = TOPIK[t] if t is not None else ("Action Plan 90 Hari", "route", "C98F00")
         x = 0.67 + k * 6.09
-        kotak(s, x, 1.85, 5.91, 4.78, "FFFFFF", "CFE0E3", sudut=0.04)
-        kotak(s, x, 1.85, 5.91, 1.5, w, sudut=0.1)
-        ikon(s, ic, x + 0.28, 2.16, 0.88, None)
-        text(s, x + 1.35, 1.95, 4.4, 0.3, lab, 11, "FFFFFF", True, M, KIRI)
-        text(s, x + 1.35, 2.2, 4.45, 0.48, nama, 21, "FFFFFF", True, M, KIRI)
-        text(s, x + 1.35, 2.72, 4.45, 0.5, tanya, 12.5, "FFFFFF", align=KIRI)
+        kotak(s, x, 1.88, 5.91, 4.78, "FFFFFF", "CFE0E3", sudut=0.04)
+        kotak(s, x, 1.88, 5.91, 1.62, w, sudut=0.1)
+        ikon(s, ic, x + 0.25, 2.25, 0.88, None)
+        teks(s, x + 1.35, 1.95, 4.45, 0.3, lab, BODY, "FFFFFF", True, M, KIRI)
+        teks(s, x + 1.35, 2.25, 4.45, 0.45, nama, 23, "FFFFFF", True, M, KIRI)
+        teks(s, x + 1.35, 2.75, 4.45, 0.62, tujuan, BODY, "FFFFFF", align=KIRI)
         for m, (ik, isi_) in enumerate(langkah):
-            y = 3.52 + m * 0.75
-            ikon(s, ik, x + 0.3, y, 0.6, w)
-            text(s, x + 1.05, y + 0.12, 4.7, 0.38, isi_, 14.5, "222222", align=KIRI)
-        kotak(s, x + 0.2, 5.82, 5.51, 0.64, "D7ECEC", sudut=0.25)
-        text(s, x + 0.25, 5.95, 5.41, 0.38, "Output: " + hasil, 13, NAVY, True)
+            y = 3.62 + m * 0.74
+            ikon(s, ik, x + 0.25, y + 0.05, 0.62, w)
+            teks(s, x + 1.05, y, 4.75, 0.72, isi_, 17, align=KIRI)
+        kotak(s, x + 0.18, 5.92, 5.55, 0.62, "D7ECEC", sudut=0.25)
+        teks(s, x + 0.2, 5.92, 5.51, 0.62, "Output: " + hasil, BODY, NAVY, True)
 
-# ---------------- 18. trainer
+# ---------------- 16. trainer
 s = kosong("TRAINER UTAMA", "Lead with Empathy, Innovate with Purpose")
-kotak(s, 0.67, 1.85, 4.1, 4.78, TEAL, sudut=0.04)
-kotak(s, 1.12, 2.3, 3.2, 3.2, "33BCCF", bentuk=MSO_SHAPE.OVAL)
-pic = s.shapes.add_picture(os.path.join(ASSET, "da-berdiri.png"), Inches(0), Inches(1.98), height=Inches(8.0))
+kotak(s, 0.67, 1.88, 3.6, 4.78, TEAL, sudut=0.04)
+kotak(s, 0.92, 2.35, 3.1, 3.1, "33BCCF", bentuk=MSO_SHAPE.OVAL)
+pic = s.shapes.add_picture(os.path.join(ASSET, "da-berdiri.png"), Inches(0), Inches(2.01), height=Inches(8.0))
 pic.crop_bottom = 1 - 4.65 / 8.0
 pic.height = Inches(4.65)
-pic.left = Inches(0.67 + 2.05) - pic.width // 2
-text(s, 5.05, 1.85, 7.6, 0.6, "Dwi Andi Rohmatika", 30, NAVY, True, M, KIRI)
-ikon(s, "graduation-cap", 5.15, 2.6, 0.5, UNGU)
-text(s, 5.75, 2.68, 6.9, 0.35, "MBA, Judge Business School, University of Cambridge", 14, "333333", align=KIRI)
-ikon(s, "briefcase", 5.15, 3.2, 0.5, BIRU)
-text(s, 5.75, 3.28, 6.9, 0.35, "CEO Sanggabiz, konsultan dan trainer", 14, "333333", align=KIRI)
-for k, (a, b, w) in enumerate([("400+", "proyek", TEAL), ("100+", "organisasi", BIRU), ("50+", "korporasi, BUMN, NGO, pemerintah", UNGU)]):
-    x = 5.15 + k * 2.54
-    kotak(s, x, 3.95, 2.44, 1.3, w, sudut=0.1)
-    text(s, x, 3.98, 2.44, 0.7, a, 32, "FFFFFF", True, M)
-    text(s, x + 0.1, 4.63, 2.24, 0.55, b, 11.5, "FFFFFF")
+pic.left = Inches(0.67 + 1.8) - pic.width // 2
+teks(s, 4.55, 1.85, 8.1, 0.6, "Dwi Andi Rohmatika", 32, NAVY, True, M, KIRI)
+ikon(s, "graduation-cap", 4.55, 2.55, 0.55, UNGU)
+teks(s, 5.25, 2.55, 7.4, 0.55, "MBA, Judge Business School, University of Cambridge", 17, align=KIRI)
+ikon(s, "briefcase", 4.55, 3.2, 0.55, BIRU)
+teks(s, 5.25, 3.2, 7.4, 0.55, "CEO Sanggabiz, konsultan dan trainer", 17, align=KIRI)
+for k, (a, b, w) in enumerate([("400+", "proyek", TEAL), ("100+", "organisasi", BIRU), ("50+", "korporasi, BUMN,\nNGO, pemerintah", UNGU)]):
+    x = 4.55 + k * 2.74
+    kotak(s, x, 3.92, 2.64, 1.42, w, sudut=0.1)
+    teks(s, x, 3.97, 2.64, 0.68, a, 34, "FFFFFF", True, M)
+    teks(s, x, 4.67, 2.64, 0.58, b, BODY, "FFFFFF")
 for k, t in enumerate(["Leadership for 1st Time Managers", "Job Description and KPI", "How to Sell and Close the Deal", "Basic Finance for Decision Making"]):
-    x, y = 5.15 + (k % 2) * 3.81, 5.47 + (k // 2) * 0.6
-    kotak(s, x, y, 3.71, 0.5, "F2F8F9", "CFE0E3", sudut=0.45)
-    text(s, x, y + 0.08, 3.71, 0.34, t, 12, NAVY, True)
+    x, y = 4.55 + (k % 2) * 4.11, 5.5 + (k // 2) * 0.6
+    kotak(s, x, y, 4.01, 0.54, "F2F8F9", "CFE0E3", sudut=0.45)
+    teks(s, x, y, 4.01, 0.54, t, BODY, NAVY)
 
-# ---------------- 19. pengalaman
+# ---------------- 17. pengalaman
 s = kosong("PENGALAMAN DAN TESTIMONI", "Dokumentasi kegiatan dan testimoni peserta pelatihan leadership")
-for k, (fn, a) in enumerate([("da-ojk.jpg", "Otoritas Jasa Keuangan"), ("da-indosat.jpg", "Indosat Ooredoo Hutchison"),
-                             ("da-pecahtelur.jpg", "Pecah Telur"), ("pelatihan-kelas.jpg", "Dokumentasi pelatihan")]):
+for k, (fn, a) in enumerate([("da-ojk.jpg", "Otoritas Jasa\nKeuangan"), ("da-indosat.jpg", "Indosat Ooredoo\nHutchison"),
+                             ("da-pecahtelur.jpg", "Pecah Telur"), ("pelatihan-kelas.jpg", "Dokumentasi\npelatihan")]):
     x = 0.67 + k * 3.04
-    foto(s, fn, x, 1.85, 2.88, 2.35)
-    kotak(s, x, 4.2, 2.88, 0.42, NAVY, bentuk=MSO_SHAPE.RECTANGLE)
-    text(s, x, 4.24, 2.88, 0.33, a, 11.5, "FFFFFF", True)
+    foto(s, fn, x, 1.88, 2.88, 2.0, 0.12)
+    kotak(s, x, 3.88, 2.88, 0.64, NAVY, bentuk=MSO_SHAPE.RECTANGLE)
+    teks(s, x, 3.88, 2.88, 0.64, a, BODY, "FFFFFF", True)
 for k, (t, n, w) in enumerate([
-        ("Pembicara sangat menguasai materi dan mampu menyampaikan dengan baik.", "Rizky, Manager, PT Ulive Education Center", TEAL),
-        ("Pelatihan leadership ini sangat relevan dengan pekerjaan saya di bidang HR.", "Septi, HR Supervisor, Whocpa Asia", BIRU),
-        ("Pelatihan ini memberikan manfaat nyata bagi pekerjaan saya.", "Ambar, CEO, PT VILABS", UNGU)]):
+        ("Pembicara sangat menguasai materi dan mampu menyampaikan dengan baik.", "Rizky, Manager\nPT Ulive Education Center", TEAL),
+        ("Pelatihan leadership ini sangat relevan dengan pekerjaan saya di bidang HR.", "Septi, HR Supervisor\nWhocpa Asia", BIRU),
+        ("Pelatihan ini memberikan manfaat nyata bagi pekerjaan saya.", "Ambar, CEO\nPT VILABS", UNGU)]):
     x = 0.67 + k * 4.06
-    kotak(s, x, 4.85, 3.88, 1.75, "F2F8F9", "CFE0E3", sudut=0.08)
-    kotak(s, x, 4.97, 0.08, 1.51, w, bentuk=MSO_SHAPE.RECTANGLE)
-    text(s, x + 0.2, 4.97, 3.55, 1.0, "\u201c" + t + "\u201d", 13.5, "222222", align=KIRI)
-    text(s, x + 0.2, 6.12, 3.6, 0.32, n, 10.5, w, True, align=KIRI)
+    kotak(s, x, 4.68, 3.88, 1.98, "F2F8F9", "CFE0E3", sudut=0.07)
+    kotak(s, x, 4.8, 0.08, 1.74, w, bentuk=MSO_SHAPE.RECTANGLE)
+    teks(s, x + 0.22, 4.76, 3.55, 1.1, "\u201c" + t + "\u201d", BODY, align=KIRI)
+    teks(s, x + 0.22, 5.95, 3.6, 0.6, n, BODY, w, True, align=KIRI)
 
-# ---------------- 20. yang didapat
+# ---------------- 18. output
 s = kosong("OUTPUT PELATIHAN", "Yang diterima peserta dan perusahaan")
 for k, (ic, a, b, w) in enumerate([
         ("route", "Action Plan 90 Hari", "Satu untuk setiap peserta", "C98F00"), ("chart-line", "KPI Divisi", "Lengkap dengan agenda rapat evaluasi", TEAL),
         ("target", "Sales Pipeline", "Target dan aktivitas mingguan", BIRU), ("shield-alert", "Risk Register", "Risiko, mitigasi, dan PIC", NAVY),
         ("award", "Modul dan Sertifikat", "Untuk setiap peserta", UNGU), ("file-text", "Laporan Evaluasi", "Hasil pre-test, post-test, dan rekomendasi", TEAL)]):
-    x, y = 0.67 + (k % 3) * 4.06, 1.9 + (k // 3) * 2.4
-    kotak(s, x, y, 3.88, 2.25, "F2F8F9", "CFE0E3", sudut=0.07)
-    ikon(s, ic, x + 1.49, y + 0.2, 0.9, w)
-    text(s, x, y + 1.2, 3.88, 0.42, a, 17, NAVY, True, M)
-    text(s, x, y + 1.65, 3.88, 0.35, b, 12.5, "555555")
+    x, y = 0.67 + (k % 3) * 4.06, 1.88 + (k // 3) * 2.43
+    kotak(s, x, y, 3.88, 2.33, "F2F8F9", "CFE0E3", sudut=0.07)
+    ikon(s, ic, x + 1.52, y + 0.15, 0.84, w)
+    teks(s, x, y + 1.05, 3.88, 0.42, a, 20, NAVY, True, M)
+    teks(s, x + 0.2, y + 1.5, 3.48, 0.65, b, BODY, "444444")
 
-# ---------------- 21. contoh aset
+# ---------------- 19. contoh action plan
 s = kosong("CONTOH ACTION PLAN 90 HARI", "Disusun peserta selama pelatihan dengan kerangka R.E.A.L™")
-s.shapes.add_picture(os.path.join(ASSET, "lembar-rencana-90-hari.png"), Inches(2.35), Inches(1.8), width=Inches(8.63))
+s.shapes.add_picture(os.path.join(ASSET, "lembar-rencana-90-hari.png"), Inches(0.67), Inches(1.84), width=Inches(12.0))
 
-# ---------------- 22. investasi
+# ---------------- 20. investasi
 HARGA = 20_000_000
 
 
@@ -476,42 +491,42 @@ def rp(v):
 s = kosong("INVESTASI PELATIHAN", "Untuk 5 - 7 peserta, 8 jam per hari")
 for k, (h, ket, w) in enumerate([(2, "7 topik dan studi kasus", TEAL), (3, "7 topik dan praktik lebih mendalam", NAVY)]):
     x = 0.67 + k * 6.09
-    kotak(s, x, 1.85, 5.91, 1.95, w, sudut=0.07)
-    text(s, x + 0.3, 1.97, 2.5, 0.4, f"Opsi {h} hari", 17, "FFFFFF", True, M, KIRI)
-    text(s, x + 0.3, 2.35, 5.4, 0.8, "Rp " + rp(HARGA * h), 38, "FFFFFF", True, M, KIRI)
-    text(s, x + 0.3, 3.25, 5.4, 0.35, f"Rp {rp(HARGA)} x {h} hari  |  {ket}", 12.5, "FFFFFF", align=KIRI)
+    kotak(s, x, 1.88, 5.91, 1.9, w, sudut=0.07)
+    teks(s, x + 0.25, 1.98, 2.0, 0.4, f"Opsi {h} hari", 19, "FFFFFF", True, M, KIRI)
+    teks(s, x + 2.5, 1.98, 3.2, 0.4, f"Rp {rp(HARGA)} x {h} hari", BODY, "FFFFFF", align=PP_ALIGN.RIGHT)
+    teks(s, x + 0.25, 2.42, 5.4, 0.78, "Rp " + rp(HARGA * h), 40, "FFFFFF", True, M, KIRI)
+    teks(s, x + 0.25, 3.25, 5.4, 0.4, ket, BODY, "FFFFFF", align=KIRI)
 for x, judul_, w, isi_ in [
-        (0.67, "Sudah termasuk", TEAL, [("presentation", "Trainer utama"), ("book-open", "Modul cetak"), ("award", "Sertifikat"), ("file-text", "Laporan evaluasi")]),
-        (6.76, "Belum termasuk", "6B7F8C", [("plane", "Transportasi trainer"), ("bed-double", "Akomodasi trainer"), ("utensils", "Konsumsi"), ("monitor", "Ruang dan proyektor")])]:
-    kotak(s, x, 3.98, 5.91, 1.85, "F2F8F9", "CFE0E3", sudut=0.07)
-    text(s, x + 0.2, 4.05, 5.5, 0.36, judul_, 14, w, True, M, KIRI)
+        (0.67, "Sudah termasuk", TEAL, [("presentation", "Trainer\nutama"), ("book-open", "Modul\ncetak"), ("award", "Sertifikat"), ("file-text", "Laporan evaluasi")]),
+        (6.76, "Belum termasuk", ABU, [("plane", "Transportasi trainer"), ("bed-double", "Akomodasi trainer"), ("utensils", "Konsumsi"), ("monitor", "Ruang dan proyektor")])]:
+    kotak(s, x, 3.92, 5.91, 2.02, "F2F8F9", "CFE0E3", sudut=0.07)
+    teks(s, x + 0.2, 3.98, 5.5, 0.4, judul_, 18, w, True, M, KIRI)
     for m, (ic, t) in enumerate(isi_):
-        xx = x + 0.12 + m * 1.42
-        ikon(s, ic, xx + 0.4, 4.47, 0.62, w)
-        text(s, xx, 5.13, 1.42, 0.6, t, 11.5, "222222", True)
-kotak(s, 0.67, 6.0, 12.0, 0.62, "FBF3FE", "E2A9F1", sudut=0.2)
-text(s, 0.8, 6.13, 11.74, 0.36, "Harga tidak dikenakan PPN (Sanggabiz non-PKP) dan sudah termasuk PPh final 0,5%.", 12.5, NAVY)
+        xx = x + 0.04 + m * 1.46
+        ikon(s, ic, xx + 0.39, 4.45, 0.68, w)
+        teks(s, xx, 5.2, 1.46, 0.64, t, BODY)
+pita(s, 6.08, 0.58, "Harga tidak dikenakan PPN (Sanggabiz non-PKP) dan sudah termasuk PPh final 0,5%.", BODY, False)
 
-# ---------------- 23. persiapan
+# ---------------- 21. persiapan
 s = kosong("TIMELINE PERSIAPAN", "Estimasi 4 minggu sejak konfirmasi")
-kotak(s, 1.5, 2.57, 10.3, 0.08, "CFE0E3", bentuk=MSO_SHAPE.RECTANGLE)
+kotak(s, 1.5, 2.33, 10.3, 0.08, "CFE0E3", bentuk=MSO_SHAPE.RECTANGLE)
 for k, (a, b, c, ic, w) in enumerate([
         ("Minggu 1", "Kick-off meeting", "Finalisasi opsi dan tanggal", "message-circle", TEAL),
-        ("Minggu 2", "Penyusunan materi", "Disesuaikan dengan bisnis Atrindo", "pen-line", BIRU),
+        ("Minggu 2", "Penyusunan materi", "Sesuai bisnis Atrindo", "pen-line", BIRU),
         ("Minggu 3", "Review materi", "Persetujuan dari Atrindo", "user-check", NAVY),
         ("Minggu 4", "Pelaksanaan", "2 atau 3 hari", "presentation", UNGU),
         ("Setelah pelatihan", "Laporan evaluasi", "Maksimal 7 hari kerja", "file-text", "C98F00")]):
     x = 0.67 + k * 2.4
-    ikon(s, ic, x + 0.65, 2.06, 1.1, w)
-    text(s, x, 3.26, 2.4, 0.32, a, 12, w, True, M)
-    text(s, x, 3.55, 2.4, 0.4, b, 15, NAVY, True, M)
-    text(s, x + 0.1, 3.95, 2.2, 0.55, c, 12, "444444")
-kotak(s, 0.67, 4.75, 12.0, 1.85, "F2F8F9", "CFE0E3", sudut=0.08)
-text(s, 0.67, 4.85, 12.0, 0.38, "Informasi yang dibutuhkan dari Atrindo", 15, NAVY, True, M)
-for k, (ic, t) in enumerate([("calendar-days", "Alternatif tanggal"), ("users", "Daftar peserta dan jabatan"), ("circle-question-mark", "Tantangan utama tiap divisi")]):
-    x = 1.0 + k * 3.9
-    ikon(s, ic, x, 5.45, 0.75, TEAL)
-    text(s, x + 0.85, 5.63, 2.95, 0.38, t, 13.5, "222222", True, align=KIRI)
+    ikon(s, ic, x + 0.7, 1.87, 1.0, w)
+    teks(s, x, 2.95, 2.4, 0.32, a, BODY, w, True, M)
+    teks(s, x, 3.27, 2.4, 0.38, b, 17, NAVY, True, M)
+    teks(s, x + 0.15, 3.68, 2.1, 0.62, c, BODY, "444444")
+kotak(s, 0.67, 4.6, 12.0, 2.05, "F2F8F9", "CFE0E3", sudut=0.08)
+teks(s, 0.67, 4.72, 12.0, 0.42, "Informasi yang dibutuhkan dari Atrindo", 19, NAVY, True, M)
+for k, (ic, t) in enumerate([("calendar-days", "Alternatif tanggal pelaksanaan"), ("users", "Daftar peserta dan jabatan"), ("circle-question-mark", "Tantangan utama tiap divisi")]):
+    x = 1.0 + k * 3.95
+    ikon(s, ic, x, 5.4, 0.85, TEAL)
+    teks(s, x + 1.0, 5.4, 2.6, 0.85, t, 17, bold=True, align=KIRI)
 
 # ------------------------------------------------------------------ buang halaman rujukan, lalu gabung
 sld = prs.slides._sldIdLst

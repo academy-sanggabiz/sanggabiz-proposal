@@ -463,7 +463,7 @@ for k, (ic, a, b, w) in enumerate([
 
 # ---------------- 21. contoh aset
 s = kosong("CONTOH ACTION PLAN 90 HARI", "Disusun peserta selama pelatihan dengan kerangka R.E.A.L™")
-s.shapes.add_picture(os.path.join(ASSET, "lembar-rencana-90-hari.png"), Inches(2.35), Inches(1.8), width=Inches(8.63))
+s.shapes.add_picture(os.path.join(ASSET, "lembar-rencana-90-hari-v5.png"), Inches(2.35), Inches(1.8), width=Inches(8.63))
 
 # ---------------- 22. investasi
 HARGA = 20_000_000
