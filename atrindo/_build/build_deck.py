@@ -26,7 +26,7 @@ from gabung_proposal import gabung  # noqa: E402
 
 TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-rujukan.pptx")
 ASSET = os.path.join(ROOT, "atrindo", "_build", "assets")
-OUT = os.path.join(ROOT, "atrindo", "proposal", "v3 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
+OUT = os.path.join(ROOT, "atrindo", "proposal", "v4 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -530,4 +530,13 @@ SAMPUL = {
 with tempfile.TemporaryDirectory() as d:
     isi = os.path.join(d, "isi.pptx")
     prs.save(isi)
-    print("slide:", gabung(isi, OUT, 0, SAMPUL))
+    gabung(isi, OUT, 0, SAMPUL)
+
+# Slide pembuka 3 dan 4 dibuang atas arahan tim, khusus proposal ini.
+hasil = Presentation(OUT)
+ids = hasil.slides._sldIdLst
+for el in list(ids)[2:4]:
+    hasil.part.drop_rel(el.get(qn("r:id")))
+    ids.remove(el)
+hasil.save(OUT)
+print("slide:", len(hasil.slides))

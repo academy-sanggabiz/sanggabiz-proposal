@@ -1,6 +1,6 @@
 # Catatan tim: PT Atrindo Asia Global, pelatihan manajer
 
-Dibuat 31 Desember 2026. Proposal: `proposal/v3 ...pptx` dan PDF, 23 slide. v1 dan v2 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py` dan `build_deck_v2.py`. Slide 1 sampai 8 dari rujukan standar, isi mulai slide 9. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
+Dibuat 31 Desember 2026. Proposal: `proposal/v4 ...pptx` dan PDF, 21 slide. v1 sampai v3 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py` sampai `build_deck_v3.py`. Slide 1 sampai 6 dari rujukan standar, isi mulai slide 7. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
 
 ## Permintaan klien (ditulis apa adanya)
 
@@ -23,7 +23,13 @@ Dokumen yang diminta: rincian biaya 2 dan 3 hari dengan yang termasuk dan belum,
 
 Judul sampul memakai kalimat Bu DA. Teks slide 9 sampai 23 dan contoh action plan ditulis ulang. Harga, jadwal, dan tata letak tetap.
 
-## Harga v2 dan v3
+## Arahan revisi v4 (31 Desember 2026, ditulis apa adanya)
+
+> Halaman 3-4 dicut aja
+
+Slide "What Our Experts Have Done" dan "Why We Exist" dibuang. Isi lain sama dengan v3. Tafsiran Claude: ini khusus proposal Atrindo, jadi standar slide 1 sampai 8 di `FORMAT-STANDAR-PROPOSAL.md` tidak diubah.
+
+## Harga v2 sampai v4
 
 | | 2 hari | 3 hari |
 |---|---|---|
@@ -48,7 +54,7 @@ Tafsiran Claude:
 
 1. Bidang usaha Atrindo (pengendalian hama) berasal dari ringkasan pencarian profil Glints dan JobStreet, 31 Desember 2026. Halamannya belum dibuka langsung.
 2. Angka 400+, 100+, 50+, foto, dan testimoni diambil dari Rate Card 2026. Testimoni dikutip satu kalimat utuh.
-3. Slide 8 menyebut "Other 200 Clients", sedangkan rate card "100 Clients". Samakan bila perlu.
+3. Slide 6 menyebut "Other 200 Clients", sedangkan rate card "100 Clients". Samakan bila perlu.
 4. Future Market dan Risk Management tidak tercantum sebagai topik di rate card. Materinya perlu disiapkan khusus.
 5. Isi contoh action plan adalah rekaan dan sudah diberi keterangan.
 6. Ikon dari Lucide, lisensi ISC, bebas dipakai komersial.
