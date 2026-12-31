@@ -10,7 +10,7 @@ Repo ini berisi proposal dan dokumen kerja Sanggabiz.
 2d. Untuk proyek yang membuka acara tatap muka berbayar bagi mitra (misalnya kreator online), baca `STANDAR-PENETRASI-OFFLINE.md`.
 2e. Untuk proposal kerja sama pembukaan kelas bersama mitra (kreator, pakar, komunitas, lembaga), ikuti `STANDAR-PROPOSAL-KERJA-SAMA-KELAS.md`: konsep tanpa angka uang lebih dulu, proposal lengkap setelah ide besar disepakati.
 2f. Proposal PPT selalu diawali slide 1 sampai 8 dari rujukan terbaru, sebelum silabus. Lihat `FORMAT-STANDAR-PROPOSAL.md` bagian "Standar proposal PPT".
-2g. Standar sejak 31 Desember 2026: setiap proposal baru memuat peran AI di langkah yang masuk akal, dan demo berdata rekaan bila ada produk yang bisa dicoba. Rujukannya proposal HMSI terbaru (v4) di `hino-hmsi/`. Lihat `FORMAT-STANDAR-PROPOSAL.md` bagian "Unsur AI di proposal".
+2g. Standar sejak 31 Desember 2026: setiap proposal baru memuat peran AI di langkah yang masuk akal, dan demo berdata rekaan bila ada produk yang bisa dicoba. Rujukannya proposal HMSI terbaru (v5) di `hino-hmsi/`. Lihat `FORMAT-STANDAR-PROPOSAL.md` bagian "Unsur AI di proposal".
 3. Sebelum commit, jalankan `python3 tools/cek-gaya.py` pada file yang ditulis atau diubah. Perbaiki semua temuan, kecuali di kutipan dan salinan sumber.
 4. Setiap proyek proposal punya foldernya sendiri (`tanoto/`, `slb-kaltim/`). Jangan mencampur aturan atau aset antarproyek.
 5. Kutipan chat dan dokumen sumber ditulis apa adanya. Tafsiran dipisah dan diberi label.

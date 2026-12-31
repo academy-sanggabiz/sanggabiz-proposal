@@ -26,7 +26,7 @@ TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-ru
 ASSET = os.path.join(ROOT, "hino-hmsi", "_build", "assets")
 ISI = os.path.join(ROOT, "hino-hmsi", "_build", "isi-sementara.pptx")
 OUT = os.path.join(ROOT, "hino-hmsi", "proposal",
-                   "v4 Proposal Inventory Data Automation - PT HMSI.pptx")
+                   "v5 Proposal Inventory Data Automation - PT HMSI.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -443,7 +443,7 @@ rundown("SILABUS HARI 1: MERAPIKAN DAN MENGGABUNGKAN DATA",
         "Training untuk seluruh peserta, 08.00 - 17.00 WIB, di kantor HMSI",
         "Peserta mengolah beberapa file ERP dari nol, lalu melihat datanya ikut berubah saat file bulan baru ditambahkan.",
         [("20", "PESERTA", "Dibagi empat kelompok, masing-masing lima orang."),
-         ("4", "TRAINER", "Mengajar bergantian dan mendampingi kelompok."),
+         ("2", "TRAINER", "Satu memandu kelas, satu mendampingi kelompok."),
          ("1", "LAPTOP PER ORANG", "Setiap peserta mengerjakan sendiri sebelum berdiskusi.")],
         [("08.00 - 08.30", "Pembukaan", "Tujuan program, hasil asesmen awal, dan pembagian kelompok."),
          ("08.30 - 10.00", "Modul 1. Mengambil data ERP", "Peserta menghubungkan Excel ke folder dan membaca beberapa report."),
@@ -587,36 +587,35 @@ for i, (a, b) in enumerate([("Yang langsung terlihat", "Depo dengan stok terlalu
 
 # ---------------- 21-22. trainer, dari CV yang dikirim 31 Desember 2026
 TR = [
-    ("TRAINER EXCEL, DATA, DAN AI", "Dua trainer yang memandu peserta mengolah data sampai menjadi dashboard.", [
-        ("trainer-muchson", "Muhammad Muchson Attoyibi", "Trainer Excel dan AI untuk pekerjaan",
-         "Memandu training dan pemakaian AI di setiap modul",
+    ("TRAINER YANG MENGAJAR TIM HMSI", "Dua trainer hadir di training dan live project.", [
+        ("trainer-muchson", "Muhammad Muchson Attoyibi", "Head of Academic Sanggabiz, spesialis AI",
+         "Memandu praktik Excel, Power Query, dan AI agent",
          ["Mengajar Microsoft Excel dan Google Sheets di Alterra Academy",
+          "Membangun AI agent untuk layanan pelanggan dan penjualan",
           "Memandu 20+ program pelatihan untuk lebih dari 1.500 peserta",
-          "Mengelola 400+ peserta Kampus Merdeka, kelulusan 97%, kepuasan 4,9 dari 5",
-          "Mengajar pemakaian AI untuk HR, manajemen proyek, dan produktivitas"],
-         "Excel, pengolahan data, AI, kurikulum", "S2 Pendidikan Kejuruan, Universitas Negeri Malang"),
-        ("trainer-amanatul", "Amanatul Amriyah", "Data scientist, Excel dan Power BI",
-         "Membangun query, data model, dan KPI bersama tim inti",
-         ["Data scientist di Angusta Systems (Sydney), Delta Dunia Makmur, dan Aisensum",
-          "Mencari pola dan kejanggalan di data keuangan dan transaksi untuk audit",
-          "Menganalisis data transaksi 20+ klien dari berbagai industri",
-          "Mengambil dan membersihkan data dari beberapa sumber saat magang di Telkom Indonesia"],
-         "Excel, Power BI, SQL, Python", "S1 Matematika, IPB University")]),
-    ("TRAINER KPI DAN OPERASIONAL", "Dua trainer yang membantu dashboard sesuai dengan cara kerja dan keputusan sehari-hari.", [
-        ("trainer-yoga", "Yoga Pratama Samsugiharja", "Konsultan analisis data dan perbaikan proses",
-         "Mendampingi definisi KPI dan cara membaca dashboard",
-         ["Menyusun ukuran KPI dan menilai 364 program kemitraan Pemerintah Kota Yogyakarta",
-          "Memperbaiki efisiensi kerja di PT Pupuk Iskandar Muda dengan Lean Six Sigma",
+          "Mengelola 400+ peserta Kampus Merdeka, kelulusan 97%, kepuasan 4,9 dari 5"],
+         "Excel, otomasi AI, pengembangan aplikasi", "S2 Pendidikan Kejuruan, Universitas Negeri Malang"),
+        ("trainer-yoga", "Yoga Pratama Samsugiharja", "Konsultan data dan perbaikan proses",
+         "Memandu perhitungan KPI dan cara membaca dashboard",
+         ["Memperbaiki proses kerja PT Pupuk Iskandar Muda dengan Lean Six Sigma",
+          "Menyusun ukuran KPI dan menilai 364 program kemitraan Pemerintah Kota Yogyakarta",
           "Membuat model prioritas kunjungan wajib pajak untuk BPKAD Kota Yogyakarta",
-          "Memimpin pertumbuhan 16 kota di GoTo, 2018 sampai 2023"],
-         "Lean Six Sigma, SQL, BigQuery, Python", "S1 Manajemen, Universitas Gadjah Mada"),
-        ("trainer-dwi-andi", "Dwi Andi Rohmatika", "Praktisi operasional dan soft skill",
-         "Menghubungkan dashboard dengan kebutuhan operasional",
-         ["13+ tahun memimpin operasi, layanan pelanggan, dan pengembangan produk",
-          "Mengelola ratusan ribu interaksi pelanggan dan menjaga mutu layanan",
-          "Memimpin tim lintas fungsi dengan transaksi berskala besar",
-          "Melatih leadership, komunikasi, dan kesiapan kerja"],
-         "Operasional, leadership, komunikasi", None)])]
+          "10+ tahun memakai data untuk keputusan bisnis, termasuk di GoTo dan AirAsia"],
+         "Lean Six Sigma, SQL, BigQuery, Python", "S1 Manajemen, Universitas Gadjah Mada")]),
+    ("TIM PENDUKUNG SANGGABIZ", "Membantu dari belakang layar sampai dashboard diserahkan ke HMSI.", [
+        ("trainer-amanatul", "Amanatul Amriyah", "Data Analyst dan Product Manager Sanggabiz",
+         "Memeriksa query dan dashboard selama pendampingan",
+         ["Memimpin analisis data, dashboard, dan KPI di Sanggabiz sejak Juni 2025",
+          "Membangun alur data otomatis di pekerjaan sebelumnya",
+          "Pernah menjadi data scientist di Angusta Systems (Australia), Delta Dunia Makmur, dan AiSensum",
+          "Menganalisis data transaksi 20+ klien dari berbagai industri"],
+         "Excel, Power BI, SQL, Python", "S1 Matematika, IPB University"),
+        ("trainer-dwi-andi", "Dwi Andi Rohmatika", "CEO dan Founder Sanggabiz",
+         "Penanggung jawab mutu program",
+         ["Memimpin operasional dengan 90+ anggota tim di Asia Tenggara",
+          "Pernah bekerja di ConocoPhillips Indonesia, eFishery, Payfazz, dan Schoters",
+          "Berpengalaman di pengembangan organisasi, produk, dan manajemen proyek"],
+         "Operasional, pengembangan tim, manajemen proyek", "MBA, Judge Business School, University of Cambridge")])]
 for judul, sub, dua in TR:
     s = halaman(judul, sub)
     for i, (f_, nama, bidang, peran, butir, ahli, didik) in enumerate(dua):
@@ -638,7 +637,7 @@ cards("YANG DIDAPAT PT HMSI", "Semua berkas kerja diserahkan dalam bentuk yang b
                                 "Data model dan dataset siap pakai", "Alih pengetahuan ke minimal 4 Key User"]),
        ("Dokumen serah terima", ["Peta data dan kamus data", "Definisi KPI dan rumus yang disetujui process owner",
                                  "Panduan pengguna dan dokumen teknis", "Laporan uji terima, pencocokan ERP, dan daftar isu"])],
-      ["Tim pelaksana. ", "Empat trainer Sanggabiz dan satu manajer proyek yang mengatur jadwal, data, serta pelaporan."])
+      ["Tim pelaksana. ", "Dua trainer, tim pendukung data, dan satu manajer proyek yang mengatur jadwal serta pelaporan."])
 
 # ---------------- 24. ukuran keberhasilan
 s = halaman("CARA KITA MELIHAT KEBERHASILAN",
@@ -663,20 +662,20 @@ catatan(s, 5.75, "Batas yang perlu diketahui. ",
 
 # ---------------- 25. anggaran
 GRUP = [
-    ("Persiapan", [("Manajer proyek: koordinasi, jadwal, dan pelaporan", 0.75, "orang-bulan", 8_000_000),
+    ("Persiapan", [("Manajer proyek: koordinasi, jadwal, dan pelaporan", 0.5, "orang-bulan", 8_000_000),
                    ("Pemeriksaan contoh data ERP dan definisi KPI", 2, "orang-hari", 2_000_000),
-                   ("Penyusunan modul, file latihan, dan soal kuis", 1, "paket", 5_000_000)]),
-    ("Training 2 hari", [("Tim trainer, tatap muka 8 jam per hari", 2, "hari", 20_000_000),
+                   ("Penyusunan modul, file latihan, dan soal kuis", 1, "paket", 4_000_000)]),
+    ("Training 2 hari", [("Dua trainer, tatap muka 8 jam per hari", 2, "hari", 9_000_000),
                          ("Modul cetak dan perlengkapan peserta", 20, "set", 75_000)]),
     ("Live project 3 hari", [("Trainer utama, pendamping project", 3, "orang-hari", 2_000_000),
-                             ("Asisten trainer, pendamping project", 3, "orang-hari", 1_000_000)]),
-    ("Pendampingan 1 bulan", [("Sesi konsultasi online, termasuk persiapan", 8, "sesi", 1_000_000),
-                              ("Perbaikan query dan dashboard di antara sesi", 8, "orang-hari", 1_000_000),
-                              ("Pendampingan uji terima dan pencocokan ERP", 2, "orang-hari", 1_000_000),
+                             ("Trainer kedua, pendamping project", 3, "orang-hari", 1_000_000)]),
+    ("Pendampingan 1 bulan", [("Sesi konsultasi online, termasuk persiapan", 8, "sesi", 750_000),
+                              ("Perbaikan query dan dashboard di antara sesi", 6, "orang-hari", 1_000_000),
+                              ("Pendampingan uji terima dan pencocokan ERP", 1, "orang-hari", 1_000_000),
                               ("Sesi akhir dan serah terima tatap muka", 1, "orang-hari", 2_000_000),
-                              ("Panduan pengguna, kamus data, dan dokumen teknis", 1, "paket", 3_000_000)]),
-    ("Evaluasi dan pendukung", [("Asesmen awal, penilaian, survei, dan laporan akhir", 1, "paket", 3_000_000),
-                                ("Transport tim ke Jatake", 16, "orang-hari", 150_000),
+                              ("Panduan pengguna, kamus data, dan dokumen teknis", 1, "paket", 2_500_000)]),
+    ("Evaluasi dan pendukung", [("Asesmen awal, penilaian, survei, dan laporan akhir", 1, "paket", 2_500_000),
+                                ("Transport lokal tim ke Jatake", 12, "orang-hari", 150_000),
                                 ("Kesekretariatan dan sertifikat elektronik", 1, "paket", 750_000)]),
 ]
 
@@ -692,11 +691,10 @@ for g, items in GRUP:
         no += 1
         total += vol * harga
         rows.append(("i", [str(no), nama, f"{str(vol).replace('.', ',')} {sat}", rp(harga), rp(vol * harga)]))
-TRAINER = 2 * 20_000_000  # tarif paket, sudah memuat fee (keputusan pengguna 31 Desember 2026)
-fee = (total - TRAINER) * 0.10
+fee = total * 0.10
 akhir = total + fee
 rows += [("s", [" ", "Jumlah biaya langsung", " ", " ", rp(total)]),
-         ("f", [" ", "Fee 10 persen, di luar baris tim trainer training", " ", " ", rp(fee)]),
+         ("f", [" ", "Fee 10 persen", " ", " ", rp(fee)]),
          ("t", [" ", "Total penawaran", " ", " ", rp(akhir)])]
 s = new_slide(R_BIAYA)
 header(s, "RINCIAN ANGGARAN", "Satu paket untuk 20 peserta: training, live project, dan pendampingan 1 bulan di kantor HMSI, Jatake.")
@@ -710,15 +708,15 @@ for c in tb._element.iter(qn("a:tcPr")):
 set_text(find(s, "TextBox 18"), ["Total penawaran", "Rp " + rp(akhir),
                                  "Tidak ada tambahan PPN karena Sanggabiz bukan PKP."])
 set_text(find(s, "TextBox 20"), ["Sudah termasuk",
-                                 "• Empat trainer dan satu manajer proyek",
+                                 "• Dua trainer, tim pendukung, dan manajer proyek",
                                  "• Modul, file latihan, dan sertifikat elektronik",
                                  "• 8 sesi online dan 1 sesi akhir tatap muka",
                                  "• Workbook, dashboard, dan seluruh dokumen",
-                                 "• Transport tim ke kantor HMSI"])
+                                 "• Transport lokal tim ke kantor HMSI"])
 set_text(find(s, "TextBox 22"), ["Disediakan HMSI",
                                  "• Ruang, proyektor, internet, dan konsumsi",
                                  "• Laptop dengan Excel Desktop dan akun AI yang diizinkan"])
-set_text(find(s, "TextBox 24"), "Konsumsi dan penginapan tidak termasuk. Transport dihitung dari sekitar Jakarta dan Tangerang. "
+set_text(find(s, "TextBox 24"), "Belum termasuk konsumsi, perjalanan antarkota, dan penginapan trainer. "
          "Penambahan modul di luar delapan modul TNA dihitung terpisah.")
 
 # ---------------- 26. langkah berikutnya

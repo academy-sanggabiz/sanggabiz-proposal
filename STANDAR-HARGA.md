@@ -236,6 +236,7 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 21 Desember 2026 | Jasa pengelolaan penyelenggara, tarif paruh waktu dan tenaga lepas | Admin paruh waktu 1.000.000 per 3 minggu atau 1.500.000 per bulan, desain promosi 750.000 - 1.000.000 per paket, pengelolaan iklan 500.000 per kelas online atau 1.500.000 per bulan, operator Zoom 500.000 per sesi, koordinator acara 3.000.000 per acara, desain buku kerja dan alat kerja 2.500.000 [E] | Estimasi | Kelas online 60 dan 40 peserta, kelas offline 30 peserta | Modernpreneur v13 |
 | 30 Desember 2026 | Trainer dan pendamping project Excel Power Query | Trainer 1.000.000 per jam mengajar atau 2.000.000 per hari project, asisten 1.000.000 per hari, sesi online 1.000.000 per sesi [E], belum ada penawaran | Bagian 4A dan log 16 Desember 2026 | Training 2 hari, live project 3 hari, pendampingan 1 bulan, Tangerang | PT HMSI |
 | 31 Desember 2026 | Tim trainer Sanggabiz, tatap muka sehari penuh | 20.000.000 per hari 8 jam, maksimal 16 orang, sudah termasuk fee. Tidak termasuk transport, konsumsi, dan akomodasi | Tarif internal, arahan pengguna akun academy | Training offline. HMSI dikecualikan menjadi 20 orang dalam satu kelas | PT HMSI v3 |
+| 31 Desember 2026 | Dua trainer Sanggabiz, harga penawaran ringan | 9.000.000 per hari untuk dua orang, belum termasuk fee. Sesi online 750.000 per sesi [E] | Arahan pengguna untuk total di bawah 70.000.000 | Training 2 hari, 20 peserta. Tarif tim 20.000.000 tidak dipakai | PT HMSI v5 |
 
 ## 9. Sumber
 

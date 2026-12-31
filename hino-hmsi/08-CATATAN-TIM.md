@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v4 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v3 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v3.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v5 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v4 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v4.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -12,7 +12,7 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 
 ## Daftar isian sebelum dikirim
 
-1. Konfirmasi kesediaan empat trainer dan pembagian peran di slide 21 dan 22. CV Dwi Andi Rohmatika belum diterima.
+1. Konfirmasi kesediaan Muchson dan Yoga sebagai pengajar, serta peran Amanatul dan Dwi Andi sebagai pendukung (slide 21 dan 22).
 2. Termin pembayaran dan masa berlaku penawaran. Belum ditulis di proposal.
 3. Tanggal pelaksanaan. TNA tidak menyebutnya.
 4. Bagikan demo dashboard dari halamannya di claude.ai supaya bisa dibuka tanpa akun Sanggabiz, lalu coba tautannya di jendela privat. Selama belum dibagikan, tautan di slide 19 hanya terbuka untuk pemilik akun.
@@ -79,6 +79,22 @@ Pengguna mengirim CV Amanatul Amriyah, Yoga Pratama Samsugiharja, dan Muhammad M
 4. Ketiga CV tidak menyebut Power Query, data ERP, atau inventory suku cadang. Yang ada: Excel (Muchson dan Amanatul) dan Power BI (Amanatul). Bila klien bertanya, jawab sesuai kenyataan.
 5. CV Amanatul mencatat pengalaman sampai 2024. Tambahkan kegiatan setelah itu bila ada.
 6. Anggaran tidak berubah dari v3.
+
+## Perubahan v5, arahan pengguna 31 Desember 2026
+
+Kutipan chat, tidak diubah:
+
+> Hmmm kalo misal in total semuanya 60 juta masih bisa ga ya anggarannya?
+> Kemungkinan yang akan ngajar pak yoga dan mas Muchson. Bukan pagunya, tapi coba di harga yang paling awal 70 juta kayaknya masih bisa masuk.
+
+Tafsiran Claude: total dibuat di bawah Rp 70.000.000 dengan susunan harga v1, cakupan tetap penuh.
+
+1. Total Rp 69.355.000. Biaya langsung Rp 63.050.000, fee 10 persen Rp 6.305.000.
+2. Dua trainer training Rp 9.000.000 per hari, sama dengan jumlah trainer utama dan asisten di v1. Tarif Rp 20.000.000 per hari tidak dipakai di versi ini.
+3. Yang dihemat dari v1: manajer proyek 0,5 orang-bulan, modul Rp 4.000.000, sesi online Rp 750.000 per sesi, perbaikan 6 hari, uji terima 1 hari, dokumen dan evaluasi masing-masing Rp 2.500.000. Angka ini [E].
+4. Profil diperbarui dari gambar "Founding Team" yang dikirim pengguna. Amanatul dan Dwi Andi menjadi tim pendukung. Peran mereka usulan Claude. Waktu Amanatul masuk ke baris perbaikan query dan dashboard.
+5. Perjalanan antarkota dan penginapan tidak termasuk. CV Yoga beralamat di Yogyakarta, jadi biaya ini kemungkinan ada. Perkiraan memakai log harga 21 Desember 2026 (kereta Rp 1.000.000 pulang pergi, kamar Rp 600.000 per malam) [E]: satu orang untuk lima hari kerja berturut-turut dengan 5 malam sekitar Rp 4.000.000, ditambah sesi akhir 1 malam sekitar Rp 1.600.000.
+6. Nama di gambar tertulis "Attoyib", di CV dan PDF "Attoyibi". Dipakai versi CV.
 
 ## Hitungan internal
 
