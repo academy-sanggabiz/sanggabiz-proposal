@@ -12,9 +12,9 @@ Status per 31 Desember 2026, pukul 10.15 WIB: panduan dan kedua lampiran resmi s
 | `02-RISET-PROGRAM.md` | Latar program dan hibah British Council sebelumnya |
 | `03-MODAL-SANGGABIZ.md` | Bukti yang bisa dipakai, celah, dan kelengkapan dokumen |
 | `04-RENCANA.md` | Jalur, rancangan, jadwal kerja, dan keputusan yang ditunggu |
-| `lamaran/` | Annex 1, Annex 2, CV tim, templat fasilitator, dan surat dukungan |
+| `lamaran/` | `v2 Annex 1` dan `v2 Annex 2` (yang dipakai), versi lama tanpa nomor, CV tim, dan templat fasilitator. Templat surat dukungan ada di `lamaran/cadangan/` |
 | `05-DAFTAR-KIRIM.md` | Daftar periksa dan draf surel |
-| `_build/` | Skrip pengisi. Menjalankannya menimpa isian manual di `lamaran/` |
+| `_build/` | Skrip pengisi. Menjalankannya menimpa isian manual di `lamaran/`. Berkas berakhiran `_v1` membuat versi lama |
 | `sumber/` | Poster, caption, panduan, Annex 1, dan Annex 2 asli. Jangan diubah. Salin dulu sebelum diisi |
 
 Proyek ini terpisah dari proyek lain di repo. Jangan mencampur aset atau klaim.

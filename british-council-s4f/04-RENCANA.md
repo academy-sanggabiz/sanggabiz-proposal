@@ -1,5 +1,7 @@
 # Rencana
 
+**Perubahan 31 Desember 2026:** atas permintaan tim, lamaran ditulis tanpa mitra organisasi disabilitas (`v2 Annex 1` dan `v2 Annex 2`). Rekrutmen lewat alumni Futuremakers di DIY, layanan disabilitas kampus, dan karang taruna. Kerja sama dengan organisasi disabilitas menjadi rencana sebelum rekrutmen. Total anggaran tetap.
+
 Versi 2, 31 Desember 2026, setelah panduan resmi terbaca. Isinya usulan Claude sampai disetujui tim. Versi 1 mengusulkan 40 peserta dengan 30 persen penyandang disabilitas. Angka itu tidak sesuai panduan dan tidak dipakai lagi.
 
 ## 1. Jalur
@@ -8,7 +10,7 @@ Ambil **Youth Connect: Skills for Future di DI Yogyakarta**, maksimum Rp 140.000
 ## 2. Syarat lanjut
 Lamaran layak dikirim bila tiga hal ini ada paling lambat Minggu, 3 Januari:
 1. Dua fasilitator yang memenuhi syarat dan bisa di Jakarta 16 sampai 20 Januari.
-2. Sedikitnya satu organisasi disabilitas di DIY yang bersedia membantu merekrut 16 peserta penyandang disabilitas.
+2. Jalur yang masuk akal untuk merekrut 16 peserta penyandang disabilitas. Syarat ini semula berupa satu organisasi disabilitas yang bersedia, dan diubah tim pada 31 Desember 2026.
 3. Laporan keuangan PT Sangga Pelatihan Anda untuk 2025 dan 2026.
 
 Bila salah satu tidak ada, kami sarankan tidak mengirim.
@@ -17,7 +19,7 @@ Bila salah satu tidak ada, kami sarankan tidak mengirim.
 | Hal | Usulan |
 |---|---|
 | Peserta | 30 orang, dua kelompok berisi 15. Tiap kelompok sedikitnya 8 perempuan dan 8 penyandang disabilitas |
-| Persiapan | Rekrutmen bersama organisasi disabilitas, tanya kebutuhan akses tiap orang, cek tempat, 21 sampai 31 Januari |
+| Persiapan | Rekrutmen lewat alumni, layanan disabilitas kampus, dan karang taruna, seleksi bersama penyandang disabilitas yang dibayar, tanya kebutuhan akses tiap orang, cek tempat, 21 sampai 31 Januari |
 | Kelompok 1 | 1 sampai 4 Februari 2027 |
 | Kelompok 2 | 22 sampai 25 Maret 2027 |
 | Tindak lanjut | Hari ke-30 dan ke-90, dihubungkan ke mitra usaha, pelatihan lanjutan, atau usaha sendiri bila peserta setuju |
@@ -52,8 +54,9 @@ Honor JBI belum punya acuan di `../STANDAR-HARGA.md`. Harga konsumsi di sana mem
 3. Tanpa fee 10 persen: setuju, karena tidak semua proyek harus memakai fee.
 4. Fasilitator: sudah ada calon. Tim meminta templat CV dan profil.
 5. Angka FYEP boleh dikutip.
+6. Lamaran ditulis tanpa mitra organisasi disabilitas dulu.
 
-Masih ditunggu: nama dua fasilitator, nama organisasi disabilitas, petugas perlindungan peserta, dan petugas keuangan. Nama koordinator serta petugas MEL di formulir adalah usulan Claude.
+Masih ditunggu: nama dua fasilitator, petugas perlindungan peserta, dan petugas keuangan. Nama koordinator serta petugas MEL di formulir adalah usulan Claude.
 
 ## 6. Dasar angka di Annex 2
 Total Rp 138.300.000. Staf Rp 26.000.000 atau 18,8 persen.

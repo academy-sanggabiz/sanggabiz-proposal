@@ -108,4 +108,4 @@ for x in ('share accessible invitations with our members and networks','join the
 w(d.add_paragraph(),'We understand that at least eight of the 15 participants in each group must be young people with disabilities aged 18 to 35, and that training is free. Sanggabiz will cover agreed costs for our work. This letter does not commit us to recruit a fixed number of people.')
 w(d.add_paragraph(),'Contact person: [ISI TIM: nama, jabatan, telepon, dan surel]')
 w(d.add_paragraph(),'\nSincerely,\n\n\n[ISI TIM: tanda tangan dan cap]\n[ISI TIM: nama dan jabatan pimpinan]')
-d.save('lamaran/Surat Dukungan Organisasi Disabilitas (templat).docx')
+d.save('lamaran/cadangan/Surat Dukungan Organisasi Disabilitas (templat).docx')

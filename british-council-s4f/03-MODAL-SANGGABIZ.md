@@ -43,11 +43,31 @@ Diputuskan tim pada 31 Desember 2026.
 | Laporan keuangan 2025 dan 2026 | **Belum ditemukan.** Yang ada milik PT Sangga Bisnis Anda, tidak boleh dipakai |
 | CV dua fasilitator | Templat siap |
 | CV tim inti | Draf siap, perlu dilengkapi |
-| Surat dukungan organisasi disabilitas | Templat siap. Tidak wajib |
+| Surat dukungan organisasi disabilitas | Tidak wajib dan tidak dilampirkan. Templat disimpan sebagai cadangan |
 
 Karena PT berdiri pada 2025, laporan dua tahun berarti 2025 dan 2026. Laporan 2026 bisa berupa laporan manajemen yang belum diaudit, disebut apa adanya.
 
-## 5. Celah
-1. Penyandang disabilitas di dua proyek berjumlah 34 orang, sedangkan hibah ini meminta 16 dari 30 peserta.
+## 5. Inclusive Business Accelerator (IBA) 2026
+Penyelenggara: **PT Sangga Bisnis Anda** menurut kop semua ToR, bekerja sama dengan Jogja Startup Forum. Ini bukan pengalaman PT Sangga Pelatihan Anda, jadi Annex 1 menyebut nama PT-nya dan menulis bahwa keduanya badan hukum terpisah.
+
+| Hal | Angka |
+|---|---|
+| Waktu | 25 Oktober sampai 7 November 2026 |
+| Bentuk | 7 pertemuan daring, lalu pitching di Garuda Spark, Yogyakarta |
+| Pendaftar | 41 pendaftaran, 10 menyatakan penyandang disabilitas |
+| Peserta terpilih | 30 orang: 9 penyandang disabilitas, 11 perempuan, 16 berdomisili di DIY |
+| Penyandang disabilitas yang berdomisili di DIY | 4 dari 9 orang |
+| Tampil di pitching | 21 orang, 6 di antaranya penyandang disabilitas |
+| Kehadiran rata-rata | 73,33 persen dari 8 sesi |
+
+Sumber di Drive, dibaca 31 Desember 2026: tanggapan pendaftaran dan lembar "Rangking", "One Stop Sistem Inkubasi Sanggabiz", "Peringkat Akhir Kelas Inkubasi - IBA 2026.xlsx", dan ToR. Status disabilitas menurut pengakuan peserta di formulir. Angka gabungan dihitung Claude.
+
+Catatan:
+- Juru bahasa isyarat tercatat 2 sesi, 25 dan 26 Oktober, di "Rekap Payment Sanggabiz Academy Team" dengan nama kegiatan "Kelas Inkubasi JBEO". Untuk sesi lain belum ada buktinya.
+- Tanggal pitching ditulis 7 November di ToR dan lembar nilai, tetapi 6 November di lembar kehadiran.
+- ToR menulis pitching tatap muka, sedangkan rundown menulis hibrida. Jumlah yang hadir langsung belum diketahui, jadi Annex 1 menulis "hybrid".
+
+## 6. Celah
+1. Penyandang disabilitas di dua proyek berjumlah 34 orang, sedangkan hibah ini meminta 16 dari 30 peserta. Belum ada organisasi disabilitas yang menjadi mitra, jadi penilai bisa meragukan rekrutmennya.
 2. FYEP sebagian besar daring. TechPath menjadi bukti tatap muka.
 3. Bukti komunitas di DIY: 72 peserta FYEP dan job fair di UAD, 5 dan 6 Mei 2026, dengan 28 perusahaan.

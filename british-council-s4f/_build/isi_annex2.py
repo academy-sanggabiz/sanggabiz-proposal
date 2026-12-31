@@ -24,7 +24,7 @@ def row(r,a,u,q,p,k,n,h=60):
     for c in 'ABCDEFGH':
         al=copy.copy(ws[f'{c}{r}'].alignment); al.wrap_text=True; al.vertical='top'; ws[f'{c}{r}'].alignment=al
         ft=copy.copy(ws[f'{c}{r}'].font); ft.i=False; ws[f'{c}{r}'].font=ft
-S=[('Koordinator Proyek, Muhammad Muchson Attoyib','orang-hari',40,350000,'Rencana kerja, mitra, mutu, dan pelaporan','Paruh waktu, Januari sampai Desember 2027'),
+S=[('Koordinator Proyek, Muhammad Muchson Attoyib','orang-hari',40,350000,'Rencana kerja, penjangkauan, mutu, dan pelaporan','Paruh waktu, Januari sampai Desember 2027'),
 ('Petugas Keuangan dan Administrasi [ISI TIM: nama]','orang-hari',25,200000,'Pembayaran, bukti, dan laporan keuangan','Paruh waktu'),
 ("Petugas MEL dan Pelaporan, Lu'lu' Al Adhliyani",'orang-hari',20,200000,'Data awal dan akhir, laporan kelompok, laporan akhir','Paruh waktu'),
 ('Petugas Perlindungan Peserta [ISI TIM: nama]','orang-hari',12,250000,'Penilaian risiko, pembekalan, dan saluran pelaporan','8 hari pelatihan dan 4 hari persiapan')]
@@ -41,8 +41,8 @@ B=[('Honor fasilitator komunitas (CBF), hari pelatihan','orang-hari',16,1000000,
 ('Buku kerja, alat tulis, dan perlengkapan peserta','orang',30,75000,'Bahan belajar','1 set per peserta'),
 ('Penyesuaian bahan ke format yang mudah diakses','kelompok',2,1250000,'Teks besar, teks alternatif, takarir, atau braille','Sesuai kebutuhan peserta tiap kelompok'),
 ('Sewa perangkat dan koneksi internet','kelompok',2,1500000,'Literasi digital','Sewa, tanpa pembelian peralatan'),
-('Penjangkauan dan seleksi bersama organisasi disabilitas','kelompok',2,1500000,'Rekrutmen 30 peserta','Pertemuan, transpor penjangkau, dan bahan undangan yang mudah diakses'),
-('Pemeriksaan akses tempat bersama penyandang disabilitas','kelompok',2,750000,'Daftar periksa akses','Honor dan transpor pemeriksa')]
+('Penjangkauan lewat alumni Futuremakers di DIY, layanan disabilitas kampus, dan karang taruna, serta seleksi peserta','kelompok',2,1500000,'Rekrutmen 30 peserta','Transpor penjangkau, bahan undangan yang mudah diakses, dan honor penyandang disabilitas dalam tim seleksi'),
+('Pemeriksaan akses tempat bersama penyandang disabilitas','kelompok',2,750000,'Daftar periksa akses','Honor dan transpor pemeriksa penyandang disabilitas')]
 rb=[22]+list(range(24,36))
 for r,x in zip(rb,B): row(r,*x)
 C=[('Tempat pertemuan CoP yang mudah diakses','pertemuan',2,1000000,'CoP tatap muka, Mei dan Oktober 2027','Setengah hari'),
@@ -83,4 +83,4 @@ for r in list(range(7,11))+[15]+rb+list(range(39,45))+list(range(48,52)):
         ft=copy.copy(ws[f'{c}{r}'].font); ft.color=Color(rgb='FF000000'); ws[f'{c}{r}'].font=ft
     if 'ISI TIM' in str(ws[f'A{r}'].value): ws[f'A{r}'].fill=PatternFill('solid',fgColor='FFFF00')
 for r in (17,18): ws.row_dimensions[r].height=15
-wb.save('lamaran/Annex 2 - Budget Form - PT Sangga Pelatihan Anda (draf).xlsx')
+wb.save('lamaran/v2 Annex 2 - Budget Form - PT Sangga Pelatihan Anda (draf).xlsx')
