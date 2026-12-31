@@ -1,77 +1,56 @@
 # Rencana
 
-Disusun 31 Desember 2026. Isinya usulan Claude sampai disetujui tim.
+Versi 2, 31 Desember 2026, setelah panduan resmi terbaca. Isinya usulan Claude sampai disetujui tim. Versi 1 mengusulkan 40 peserta dengan 30 persen penyandang disabilitas. Angka itu tidak sesuai panduan dan tidak dipakai lagi.
 
-## 1. Usulan jalur
-Ambil **Youth Connect: Skills for Future di DI Yogyakarta**, maksimum Rp 140.000.000.
-
-Alasannya: kantor Sanggabiz di Sleman, 72 peserta FYEP berdomisili di DIY, job fair pernah diadakan di Yogyakarta, dan materinya sesuai pengalaman kita di keterampilan digital, komunikasi, dan penempatan kerja. Tanpa biaya menginap, dana lebih banyak dipakai untuk peserta.
-
-Jalur bahasa Inggris tidak diusulkan sebagai pilihan utama. Yogyakarta tidak termasuk lokasinya dan bukti mengajar bahasa Inggris belum ada.
+## 1. Jalur
+Ambil **Youth Connect: Skills for Future di DI Yogyakarta**, maksimum Rp 140.000.000. Kantor kita di Sleman, 72 peserta FYEP berdomisili di DIY, dan job fair pernah diadakan di Yogyakarta. Jalur bahasa Inggris tidak dibuka di Yogyakarta.
 
 ## 2. Syarat lanjut
-Pastikan PT boleh melamar. Bila tidak boleh, pilihannya yayasan atau organisasi disabilitas sebagai pelamar utama dengan Sanggabiz sebagai pelaksana, selama panduan mengizinkan. Bila tidak ada mitra yang siap sampai 3 Januari, kami sarankan tidak melamar.
+Lamaran layak dikirim bila tiga hal ini ada paling lambat Minggu, 3 Januari:
+1. Dua fasilitator yang memenuhi syarat dan bisa di Jakarta 16 sampai 20 Januari.
+2. Sedikitnya satu organisasi disabilitas di DIY yang bersedia membantu merekrut 16 peserta penyandang disabilitas.
+3. Laporan keuangan 2024 dan 2025.
 
-## 3. Konsep awal
-Angka di tabel ini titik awal diskusi. Semuanya disesuaikan setelah panduan terbaca.
+Bila salah satu tidak ada, kami sarankan tidak mengirim.
 
+## 3. Rancangan
 | Hal | Usulan |
 |---|---|
-| Peserta | 40 orang usia 18 sampai 35 tahun di DIY, dua kelas berisi 20 orang |
-| Komposisi | Sedikitnya 12 penyandang disabilitas (30 persen) dan 24 perempuan (60 persen) |
-| Masa | Sekitar lima bulan |
-| Tahap 1 | Rekrutmen bersama organisasi disabilitas, wawancara kebutuhan akses tiap peserta |
-| Tahap 2 | Pelatihan tatap muka: ketangguhan, beradaptasi, komunikasi, keterampilan digital |
-| Tahap 3 | Proyek nyata bersama UMKM, hasilnya menjadi portofolio peserta |
-| Tahap 4 | Pendampingan, temu pemberi kerja, dan pencatatan hasil |
-| Akses | Juru bahasa isyarat, materi berteks, ruang ramah kursi roda, bantuan transpor |
+| Peserta | 30 orang, dua kelompok berisi 15. Tiap kelompok sedikitnya 8 perempuan dan 8 penyandang disabilitas |
+| Persiapan | Rekrutmen bersama organisasi disabilitas, tanya kebutuhan akses tiap orang, cek tempat, 21 sampai 31 Januari |
+| Kelompok 1 | 1 sampai 4 Februari 2027 |
+| Kelompok 2 | 22 sampai 25 Maret 2027 |
+| Tindak lanjut | Hari ke-30 dan ke-90, dihubungkan ke mitra usaha, pelatihan lanjutan, atau usaha sendiri bila peserta setuju |
+| Komunitas praktik | April sampai Desember 2027 |
 
-Biaya per peserta pada pagu penuh: Rp 140.000.000 dibagi 40, yaitu Rp 3.500.000.
+Jeda dua kelompok menghindari Ramadan, yang diperkirakan mulai sekitar 8 Februari, dan Idulfitri sekitar 10 Maret 2027. Tanggal resminya perlu dicek ke pemerintah.
 
-## 4. Yang akan dibuat
-1. Formulir aplikasi yang terisi, dalam bahasa yang diminta panduan.
-2. Anggaran di templat British Council, dengan harga dari `../STANDAR-HARGA.md`.
-3. Rencana kegiatan, jadwal, ukuran hasil, dan daftar risiko, sejauh diminta formulir.
-4. Draf kebijakan perlindungan peserta untuk disahkan pimpinan.
-5. Draf surat dukungan untuk organisasi disabilitas mitra.
-6. Paket dokumen legal dan surel pengiriman.
+Risiko jadwal: laporan kelompok 2 baru selesai sekitar 1 April, sedangkan cicilan 10 persen dijadwalkan Maret. Bila dana penuh, Rp 14.000.000 perlu ditalangi dulu. Pilihan lain adalah mengadakan kelompok 2 pada bulan Ramadan dengan jam yang disesuaikan.
 
-Proposal PPT standar tidak dibuat kecuali diminta, karena lamaran memakai formulir British Council.
+Nilai jual untuk kriteria keberlanjutan: toolkit dipakai di kelas kerja Sanggabiz berikutnya, dua fasilitator menetap di DIY, dan lulusan terhubung ke mitra usaha.
 
-## 5. Jadwal
-| Tanggal | Pekerjaan | Siapa |
+## 4. Pembagian kerja
+Lamaran ditulis dalam bahasa Inggris, mengikuti bahasa formulir. Keterangan anggaran dalam bahasa Indonesia, mengikuti templat.
+
+| Tanggal | Claude | Tim |
 |---|---|---|
-| Kamis, 31 Desember | Unduh berkas resmi, kirim pertanyaan ke British Council, putuskan jalur | Tim |
-| Jumat, 1 Januari | Baca panduan, cek kelayakan, susun kerangka jawaban | Claude |
-| Sabtu, 2 Januari | Draf formulir dan anggaran. Tim menghubungi organisasi disabilitas | Claude dan tim |
-| Minggu, 3 Januari | Keputusan lanjut atau berhenti, tinjau draf 1 | Tim |
-| Senin, 4 Januari | Perbaikan, tanda tangan, surat dukungan | Tim dan Claude |
-| Selasa, 5 Januari | Pemeriksaan akhir dan **kirim** | Tim |
-| Rabu, 6 Januari | Cadangan. Batas pukul 23.59 WIB | |
+| Kamis, 31 Desember | Menyiapkan kerangka | Jawab bagian 5, hubungi calon fasilitator dan organisasi disabilitas |
+| Jumat, 1 Januari | Draf bagian 1 sampai 5 Annex 1 | Kirim CV dan laporan keuangan |
+| Sabtu, 2 Januari | Draf anggaran, risiko, komunikasi | Cek harga tempat, JBI, dan konsumsi di DIY |
+| Minggu, 3 Januari | Rapikan sesuai nama fasilitator | **Keputusan lanjut atau berhenti** |
+| Senin, 4 Januari | Perbaikan | Tinjauan pimpinan |
+| Selasa, 5 Januari | Pemeriksaan akhir | Tanda tangan dan **kirim** |
+| Rabu, 6 Januari | Cadangan | Batas 23.59 WIB |
 
-Tahun baru dan akhir pekan jatuh di dalam jadwal ini. Jawaban British Council mungkin baru datang Senin, 4 Januari.
+Keluaran: Annex 1, Annex 2, catatan tim berisi dasar tiap harga, draf surat dukungan, draf kebijakan perlindungan peserta, dan draf surel pengiriman.
 
-## 6. Keputusan yang ditunggu
+Honor JBI belum punya acuan di `../STANDAR-HARGA.md`. Harga konsumsi di sana memakai acuan Kalimantan Timur. Keduanya perlu harga DIY.
+
+## 5. Keputusan yang ditunggu
 1. Setuju jalur S4F di DI Yogyakarta?
-2. Lembaga mana yang melamar?
-3. Siapa penanggung jawab program dan siapa yang menandatangani?
-4. Organisasi disabilitas mana yang sudah dikenal tim? Calon untuk dihubungi: SIGAB, SAPDA, Pusat Rehabilitasi Yakkum. Program dan kontak terbarunya belum kami cek.
-5. Fee 10 persen (`../ARAHAN-PRIYO.md`) mungkin tidak boleh masuk anggaran hibah. Bila dilarang, apakah tim tetap mau melamar dengan biaya nyata saja?
-6. Bila formulir meminta silabus, gaya mana yang dipakai: A, B, atau C di `../FORMAT-STANDAR-PROPOSAL.md`?
-
-## 7. Draf surel pertanyaan
-Belum dikirim. Periksa panduan dulu, lalu hapus pertanyaan yang sudah terjawab.
-
-> Subject: Question on S4F Implementing Partners call: eligibility
->
-> Dear British Council Society team,
->
-> We are preparing an application for the Youth Connect: Skills for Future grant in DI Yogyakarta. Before we submit, could you please confirm the following?
->
-> 1. Is a limited liability company (PT) that delivers youth training eligible to apply as the lead organisation?
-> 2. If not, may a company join as a delivery partner of a foundation or an organisation of persons with disabilities?
-> 3. Are management fees or overheads allowed in the budget, and is there a cap?
->
-> Thank you for your time.
->
-> [ISI TIM: nama, jabatan, lembaga]
+2. Setuju melamar tanpa fee 10 persen? Pendapatan Sanggabiz hanya dari biaya staf, paling banyak Rp 28.000.000, dan honor fasilitator bila orangnya dari tim. Ini pengecualian dari `../ARAHAN-PRIYO.md`, jadi perlu persetujuan Pak Priyo.
+3. Siapa dua fasilitatornya?
+4. Organisasi disabilitas mana yang dihubungi? Calon: SIGAB, SAPDA, Pusat Rehabilitasi Yakkum. Program dan kontak terbarunya belum kami cek.
+5. Lembaga pelamar: usul kami PT Sangga Bisnis Anda, karena pengalaman FYEP atas nama Sanggabiz.
+6. Siapa pimpinan penanda tangan, koordinator proyek, dan petugas perlindungan peserta?
+7. Apakah Plan mengizinkan angka FYEP dikutip?

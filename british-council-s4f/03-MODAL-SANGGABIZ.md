@@ -22,21 +22,29 @@ Profil peserta ini dekat dengan sasaran S4F.
 3. Laporan menyarankan juru bahasa isyarat dan materi berteks, serta pendampingan sejak satu atau dua sesi pertama.
 4. Kelulusan naik menjadi 86,3 persen di Batch 4, setelah format diubah menjadi belajar mandiri, dua sesi langsung, dan proyek akhir.
 
-Pelajaran ini bisa menjadi alasan rancangan kita: kelas tatap muka kecil dengan akses yang disiapkan sejak hari pertama.
+Annex 1 meminta "lessons learned", jadi angka ini bisa dipakai sebagai pelajaran. Alasannya kuat: kelas tatap muka berisi 15 orang dengan akses yang disiapkan sejak awal menjawab hambatan yang kami temukan sendiri.
 
 ## 3. Bukti lain
 - TechPath Bojonegoro: 69 peserta, Desember 2025 sampai Maret 2026 (compro slide 17). Angka ini berbeda dari ucapan Plan di rapat teknis (84 diterima), jadi samakan dulu.
 - LingoTalk: pengelolaan 350 lebih kelas bahasa Inggris bisnis (compro slide 28). Sanggabiz mengurus administrasi kelas, bukan mengajar. Jangan ditulis sebagai pengalaman mengajar bahasa Inggris.
 - Compro slide 2 menyebut Sanggabiz melibatkan perempuan dan penyandang disabilitas. `[ISI TIM: jumlah dan contoh]`
 
-## 4. Dokumen legal yang terlihat di Drive
-Ada: akta pendirian dan perubahan, NIB, NPWP perusahaan, laporan keuangan 2025. NIB memuat KBLI pelatihan kerja, sebagian sertifikat standarnya berstatus belum terverifikasi.
+## 4. Kelengkapan dokumen
+Dicek dari nama berkas di Drive pada 31 Desember 2026. Isinya belum diperiksa, kecuali NIB dan laporan FYEP.
 
-Belum ditemukan: kebijakan perlindungan peserta (safeguarding), laporan keuangan teraudit, surat dukungan organisasi penyandang disabilitas.
-
-Di Drive ada juga akta dan NIB PT Sangga Pelatihan Anda. `[ISI TIM: hubungan dengan PT Sangga Bisnis Anda dan lembaga mana yang melamar]`
+| Dokumen wajib | Status |
+|---|---|
+| Akta dan NIB PT Sangga Bisnis Anda | Ada |
+| Nomor SK AHU | `[ISI TIM: nomor SK Kemenkumham]` |
+| Halaman depan rekening lembaga | Ada berkas "HALAMAN DEPAN BUKU TABUNGAN". Pastikan milik lembaga pelamar, karena ada juga berkas untuk PT Sangga Pelatihan Anda |
+| Laporan keuangan 2025 | Ada |
+| Laporan keuangan 2024 | **Belum ditemukan.** Yang ada hanya gambar SPT 2024 |
+| CV dua fasilitator | Belum ada nama |
+| CV tim inti | `[ISI TIM: nama]` |
+| Surat dukungan organisasi disabilitas | Belum ada. Tidak wajib, tetapi menguatkan nilai jaringan lokal |
+| Kebijakan perlindungan peserta | Belum ditemukan |
 
 ## 5. Celah
-1. Sanggabiz berbentuk PT. Kelayakannya belum pasti.
-2. Belum ada mitra organisasi disabilitas untuk proyek ini di repo.
-3. Pengalaman FYEP berupa kelas daring. Hibah 2025 meminta pengalaman tatap muka.
+1. Porsi disabilitas minimal 50 persen jauh di atas pengalaman FYEP, yaitu 6,4 persen. Mitra organisasi disabilitas menjadi penentu.
+2. Pengalaman FYEP berupa kelas daring. TechPath Bojonegoro bisa menjadi bukti tatap muka. `[ISI TIM: pastikan format dan jumlah peserta]`
+3. Pengalaman di DI Yogyakarta perlu bukti kegiatan komunitas, tidak cukup alamat kantor. Job fair Yogyakarta bisa dipakai.
