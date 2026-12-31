@@ -105,6 +105,8 @@ Batas bawah adalah angka terendah yang masih kami pakai. Batas atas adalah angka
 | Fasilitator atau pendamping kelompok | per hari | 300.000 | 600.000 | 1.000.000 | [E] | Batas bawah sama dengan honor anggota panitia SBM Rp 300.000 (hlm 6) |
 | Manajer proyek | per orang-bulan | UMK Balikpapan 2026 | 8.000.000 | 12.000.000 | [P] dan [E] | UMK Balikpapan 2026 Rp 4.344.068 menurut WageIndicator (belum dicocokkan dengan SK Gubernur). Pakai pecahan orang-bulan sesuai keterlibatan, misalnya 0,5 untuk acara satu hari dengan persiapan 3 sampai 6 minggu |
 
+Tarif tim trainer Sanggabiz untuk training offline sehari penuh (31 Desember 2026): Rp 20.000.000 per hari 8 jam, maksimal 16 orang. Sudah termasuk fee, jadi baris ini tidak dikenai fee 10 persen lagi. Transport, konsumsi, dan akomodasi ditulis di baris lain. Tarif ini berlaku untuk tim, setara Rp 2.500.000 per jam, dan berada di atas rentang narasumber perorangan di tabel. Untuk klien yang memakai SBM, siapkan alasan tertulis (bagian 5).
+
 Persiapan materi narasumber tidak dihitung per jam. Persiapan masuk ke komponen penyusunan modul.
 
 ### B. Konsumsi dan tempat (acuan Kalimantan Timur)
@@ -233,6 +235,7 @@ Terlalu tinggi, klien akan memotong atau menolak:
 | 21 Desember 2026 | Honor narasumber kelas berbayar bagi hasil | 1.000.000 per jam mengajar, standar bagian 4A | Bagian 4A | Kelas online 1,5 jam, kelas offline 6 jam | Modernpreneur v12 |
 | 21 Desember 2026 | Jasa pengelolaan penyelenggara, tarif paruh waktu dan tenaga lepas | Admin paruh waktu 1.000.000 per 3 minggu atau 1.500.000 per bulan, desain promosi 750.000 - 1.000.000 per paket, pengelolaan iklan 500.000 per kelas online atau 1.500.000 per bulan, operator Zoom 500.000 per sesi, koordinator acara 3.000.000 per acara, desain buku kerja dan alat kerja 2.500.000 [E] | Estimasi | Kelas online 60 dan 40 peserta, kelas offline 30 peserta | Modernpreneur v13 |
 | 30 Desember 2026 | Trainer dan pendamping project Excel Power Query | Trainer 1.000.000 per jam mengajar atau 2.000.000 per hari project, asisten 1.000.000 per hari, sesi online 1.000.000 per sesi [E], belum ada penawaran | Bagian 4A dan log 16 Desember 2026 | Training 2 hari, live project 3 hari, pendampingan 1 bulan, Tangerang | PT HMSI |
+| 31 Desember 2026 | Tim trainer Sanggabiz, tatap muka sehari penuh | 20.000.000 per hari 8 jam, maksimal 16 orang, sudah termasuk fee. Tidak termasuk transport, konsumsi, dan akomodasi | Tarif internal, arahan pengguna akun academy | Training offline. HMSI dikecualikan menjadi 20 orang dalam satu kelas | PT HMSI v3 |
 
 ## 9. Sumber
 

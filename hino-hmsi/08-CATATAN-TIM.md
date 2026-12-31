@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v2 ...pptx` dan PDF. Versi v1 disimpan, skripnya `_build/build_deck_v1.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v3 ...pptx` dan PDF (31 Desember 2026). Versi v1 dan v2 disimpan, skripnya `_build/build_deck_v1.py` dan `_build/build_deck_v2.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -12,7 +12,7 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 
 ## Daftar isian sebelum dikirim
 
-1. Nama dan pengalaman trainer utama serta asisten (slide 21, stabilo kuning).
+1. Konfirmasi kesediaan empat trainer dan pembagian peran di slide 21.
 2. Termin pembayaran dan masa berlaku penawaran. Belum ditulis di proposal.
 3. Tanggal pelaksanaan. TNA tidak menyebutnya.
 4. Bagikan demo dashboard dari halamannya di claude.ai supaya bisa dibuka tanpa akun Sanggabiz, lalu coba tautannya di jendela privat. Selama belum dibagikan, tautan di slide 19 hanya terbuka untuk pemilik akun.
@@ -48,21 +48,45 @@ Yang dikerjakan:
 4. TNA tidak meminta AI. Hasil akhir tetap di Excel dan tetap bisa di-refresh tanpa AI.
 5. Anggaran tidak berubah. Akun AI peserta ditulis sebagai kebutuhan dari HMSI. Bila Sanggabiz yang menyediakan, biayanya belum masuk.
 
+## Perubahan v3, arahan pengguna 31 Desember 2026
+
+Kutipan chat, tidak diubah:
+
+> Untuk trainernya pake bu DA, pak Yoga, mas Muchson, dan mbak Amanatul pake profile yang aku kirimkan pada pdf ini. Untuk harga full day 8 jam trainer aja offline 20 juta maks 16 orang, tapi exclude transportasi, konsumsi, akomodasi
+
+Jawaban pengguna atas pertanyaan lanjutan:
+
+1. Satu kelas 20 orang. Batas 16 orang dikecualikan untuk HMSI.
+2. Live project tetap memakai tarif lama, Rp 3.000.000 per hari untuk satu trainer dan satu asisten.
+3. Tarif Rp 20.000.000 sudah termasuk fee, jadi fee 10 persen dihitung dari komponen lain saja.
+
+Tafsiran Claude, koreksi bila keliru:
+
+1. "bu DA" adalah Dwi Andi Rohmatika. Profil diringkas dari PDF, tanpa kalimat tentang retail dan kesiapan kerja karena tidak terkait HMSI.
+2. Peran tiap trainer di slide 21 disusun Claude dari profilnya. PDF tidak menyebut pengalaman Power Query, ERP, atau inventory, jadi pengalaman itu tidak ditulis. Bila ada, tambahkan karena klien akan mencarinya.
+3. Rp 20.000.000 dibaca sebagai tarif satu hari untuk seluruh tim trainer, bukan per orang.
+4. Transport menjadi baris terpisah di anggaran: empat orang x 2 hari training, dua orang x 3 hari live project, dan dua orang di sesi akhir, jadi 16 orang-hari. Konsumsi dari HMSI. Penginapan tidak termasuk.
+
+Yang mungkin ditanyakan klien: trainer training Rp 20.000.000 per hari, sedangkan trainer live project Rp 2.000.000 per hari. Siapkan penjelasannya, misalnya training diisi empat trainer dan mencakup 20 peserta.
+
 ## Hitungan internal
 
-Biaya langsung Rp 72.050.000. Fee 10 persen Rp 7.205.000. Total Rp 79.255.000. PPh Pasal 23 dipotong klien dan tidak menambah harga.
+Hitungan v3: tim trainer training Rp 40.000.000 (sudah memuat fee). Komponen lain Rp 54.650.000. Fee 10 persen dari komponen lain Rp 5.465.000. Total Rp 100.115.000. Selisih dari v2 Rp 20.860.000.
+
+Hitungan v1 dan v2: biaya langsung Rp 72.050.000. Fee 10 persen Rp 7.205.000. Total Rp 79.255.000. PPh Pasal 23 dipotong klien dan tidak menambah harga.
 
 | Baris | Dasar | Tingkat bukti |
 |---|---|---|
 | Manajer proyek 0,75 orang-bulan x 8.000.000 | Standar 4A. Program sekitar 7 minggu, keterlibatan paruh waktu | [E] |
-| Trainer utama 16 jam x 1.000.000 | Standar 4A. Rentang itu untuk acara setengah hari, perlu tarif pembanding trainer Power Query | [R] dan [PP] |
+| Tim trainer training 2 hari x 20.000.000 (v3) | Arahan pengguna 31 Desember 2026. Setara Rp 2.500.000 per jam untuk tim | Tarif internal |
+| Trainer utama 16 jam x 1.000.000 (v1 dan v2, tidak dipakai lagi) | Standar 4A. Rentang itu untuk acara setengah hari, perlu tarif pembanding trainer Power Query | [R] dan [PP] |
 | Trainer utama per hari 2.000.000 (persiapan, live project, serah terima) | Log harga 16 Desember 2026, tarif harian ketua tim. Lebih rendah dari tarif mengajar karena pekerjaan project | [E] |
 | Asisten 1.000.000 per hari | Batas atas fasilitator 4A, karena perlu menguasai Power Query | [E] |
 | Sesi online 1.000.000 per sesi | Setengah hari trainer utama, termasuk persiapan | [E] |
 | Perbaikan di antara sesi, 8 orang-hari | Dua hari per minggu selama empat minggu | [E] |
 | Modul 5.000.000, evaluasi 3.000.000, dokumen 3.000.000 | Standar 4D. Baris dokumen memakai acuan bahan ajar | [E] |
 | Kit 75.000 | Standar 4C | [PP] |
-| Transport 150.000 per orang-hari, 12 orang-hari | Angka Resinda. Dua orang x 5 hari, ditambah satu kunjungan akhir dua orang | [E] |
+| Transport 150.000 per orang-hari, 12 orang-hari | Angka Resinda. v3: 16 orang-hari, lihat bagian perubahan v3 | [E] |
 | Kesekretariatan 750.000 | 4E | [PP] |
 
 Baris [E] perlu dicek dengan calon trainer sebelum dikirim. Risiko biaya terbesar ada di pendampingan: bila data ERP belum rapi, 10 orang-hari asisten bisa kurang.

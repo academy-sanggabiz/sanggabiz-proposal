@@ -88,7 +88,7 @@ Cara menerapkan (tafsiran Claude, koreksi bila keliru):
 2. Pakai satu halaman berisi tiga kolom: langkah, yang dibantu AI, dan yang diperiksa manusia. Lalu masukkan kegiatannya ke silabus.
 3. Tulis cara menjaga data klien dan alat AI yang diizinkan klien. Jangan menjanjikan angka hasil dari AI tanpa dasar.
 4. Bila ada produk yang bisa dicoba, sertakan tautan demo dengan data rekaan. Beri tahu bila bagian AI di demo hanya simulasi.
-5. Rujukan isi (slide 9 dan seterusnya): `hino-hmsi/proposal/v2 Proposal Inventory Data Automation - PT HMSI.pptx`. Slide 12 untuk peran AI, slide 13 sampai 18 untuk AI di dalam silabus, slide 19 dan 20 untuk demo. Skripnya `hino-hmsi/_build/build_deck.py`.
+5. Rujukan isi (slide 9 dan seterusnya): `hino-hmsi/proposal/v3 Proposal Inventory Data Automation - PT HMSI.pptx`. Slide 12 untuk peran AI, slide 13 sampai 18 untuk AI di dalam silabus, slide 19 dan 20 untuk demo, slide 21 untuk profil trainer. Skripnya `hino-hmsi/_build/build_deck.py`.
 6. Slide 1 sampai 8 tetap diambil dari rujukan Resinda pada bagian "Standar proposal PPT".
 7. Rujukan demo dashboard: `hino-hmsi/demo-dashboard/index.html`. Untuk klien lain, salin ke folder proyeknya lalu ganti isi dan data rekaannya.
 
