@@ -26,7 +26,7 @@ from gabung_proposal import gabung  # noqa: E402
 
 TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-rujukan.pptx")
 ASSET = os.path.join(ROOT, "atrindo", "_build", "assets")
-OUT = os.path.join(ROOT, "atrindo", "proposal", "v2 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
+OUT = os.path.join(ROOT, "atrindo", "proposal", "v3 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -258,31 +258,31 @@ TOPIK = [("Business Knowledge", "chart-line", TEAL), ("Future Market", "telescop
          ("People Management", "users", NAVY), ("Growth Mindset", "sprout", UNGU), ("Leadership", "compass", UNGU)]
 
 # ---------------- 9. kebutuhan
-s = kosong("TUJUH TOPIK, SATU RENCANA KERJA", "Pelatihan tatap muka untuk para manajer PT Atrindo Asia Global")
+s = kosong("KEBUTUHAN PELATIHAN", "In-house training untuk level manajer PT Atrindo Asia Global")
 foto(s, "da-dialog.jpg", 0.67, 1.9, 5.6, 3.95)
-for k, (ic, a, b, w) in enumerate([("users", "5 - 7", "manajer, tiap orang membawa kasusnya", TEAL),
-                                   ("book-open", "7", "topik wajib, semuanya dibahas", BIRU),
-                                   ("calendar-days", "2 / 3", "hari, di kantor pusat Atrindo, Tebet", UNGU)]):
+for k, (ic, a, b, w) in enumerate([("users", "5 - 7", "peserta level manajer", TEAL),
+                                   ("book-open", "7", "topik sesuai kebutuhan Atrindo", BIRU),
+                                   ("calendar-days", "2 / 3", "hari tatap muka di Wisma Pede, Tebet", UNGU)]):
     y = 1.9 + k * 1.35
     kotak(s, 6.5, y, 6.17, 1.25, "F2F8F9", "CFE0E3", sudut=0.12)
     ikon(s, ic, 6.7, y + 0.2, 0.85, w)
     text(s, 7.7, y + 0.27, 1.75, 0.7, a, 32, w, True, M)
     text(s, 9.5, y + 0.33, 3.05, 0.65, b, 14, "333333", align=KIRI)
-pita(s, 6.06, 0.56, "Hasil akhir: tiap manajer pulang membawa rencana kerja 90 hari", 15)
+pita(s, 6.06, 0.56, "Hasil akhir: setiap manajer memiliki action plan 90 hari untuk divisinya", 15)
 
 # ---------------- 10. kerangka
-s = kosong("KERANGKA R.E.A.L™", "Cara Dwi Andi Rohmatika mengubah strategi menjadi gerak sehari-hari")
+s = kosong("KERANGKA R.E.A.L™", "Dasar setiap pelatihan yang dibawakan Dwi Andi Rohmatika")
 for k, (h, nama, ic, arti, warna, tp) in enumerate([
-        ("R", "Rhythm", "repeat", "Bangun ritme kerja tim", TEAL, [0, 1]),
-        ("E", "Execution", "rocket", "Ubah prioritas jadi tindakan", BIRU, [2, 3]),
-        ("A", "Alignment", "handshake", "Satukan orang dan tujuan", NAVY, [4]),
-        ("L", "Leadership", "flag", "Pimpin dengan contoh", UNGU, [5, 6])]):
+        ("R", "Rhythm", "repeat", "Membangun pola kerja yang konsisten", TEAL, [0, 1]),
+        ("E", "Execution", "rocket", "Mengubah prioritas menjadi tindakan terukur", BIRU, [2, 3]),
+        ("A", "Alignment", "handshake", "Menyelaraskan orang, target, dan fungsi", NAVY, [4]),
+        ("L", "Leadership", "flag", "Memimpin dengan arah yang jelas dan akuntabel", UNGU, [5, 6])]):
     x = 0.67 + k * 3.04
     kotak(s, x, 1.9, 2.88, 4.7, warna, sudut=0.05)
     text(s, x + 0.2, 1.95, 1.4, 1.3, h, 66, "FFFFFF", True, M, KIRI)
     ikon(s, ic, x + 2.0, 2.2, 0.62, None)
     text(s, x + 0.2, 3.2, 2.5, 0.45, nama, 20, "FFFFFF", True, M, KIRI)
-    text(s, x + 0.2, 3.65, 2.5, 0.65, arti, 14, "FFFFFF", align=KIRI)
+    text(s, x + 0.2, 3.65, 2.5, 0.75, arti, 13, "FFFFFF", align=KIRI)
     kotak(s, x + 0.13, 4.5, 2.62, 1.97, "FFFFFF", sudut=0.06)
     for m, i in enumerate(tp):
         y = 4.5 + (0.28 if len(tp) == 2 else 0.7) + m * 0.86
@@ -290,21 +290,21 @@ for k, (h, nama, ic, arti, warna, tp) in enumerate([
         text(s, x + 0.86, y + 0.1, 1.9, 0.36, TOPIK[i][0], 11.5, NAVY, True, align=KIRI)
 
 # ---------------- 11. perjalanan belajar
-s = kosong("PERJALANAN BELAJAR", "Hasil tiap topik menjadi satu bagian dari rencana kerja")
+s = kosong("ALUR MATERI", "Output setiap topik menjadi bahan penyusunan action plan")
 kotak(s, 1.4, 3.42, 10.6, 0.08, "CFE0E3", bentuk=MSO_SHAPE.RECTANGLE)
-HASIL = ["Angka penting", "Peluang pasar", "Papan penjualan", "Peta risiko", "Tugas yang jelas", "Satu percobaan", "Komitmen diri"]
-for k, (nama, ic, w) in enumerate(TOPIK + [("Rencana 90 hari", "route", "E0A100")]):
+HASIL = ["KPI divisi", "Peluang pasar", "Sales pipeline", "Risk register", "Peran tim", "Perbaikan", "Pengembangan diri"]
+for k, (nama, ic, w) in enumerate(TOPIK + [("Action Plan 90 Hari", "route", "E0A100")]):
     x = 0.67 + k * 1.5
     ikon(s, ic, x + 0.22, 2.93, 1.06, w)
-    text(s, x, 2.4, 1.5, 0.4, str(k + 1) if k < 7 else "Hasil", 18, w, True, M)
+    text(s, x, 2.4, 1.5, 0.4, str(k + 1) if k < 7 else "Output", 18, w, True, M)
     text(s, x + 0.05, 4.12, 1.4, 0.6, nama, 13, NAVY, True)
     if k < 7:
         kotak(s, x + 0.08, 4.85, 1.34, 0.62, "F2F8F9", "CFE0E3", sudut=0.2)
-        text(s, x + 0.08, 4.9 if len(HASIL[k]) > 13 else 4.98, 1.34, 0.5, HASIL[k], 11, "333333")
-pita(s, 5.95, 0.56, "Setiap topik dimulai dari kasus, dilanjutkan latihan, lalu ditutup dengan satu hasil", 14)
+        text(s, x + 0.08, 4.9 if len(HASIL[k]) > 14 else 4.98, 1.34, 0.5, HASIL[k], 11, "333333")
+pita(s, 5.95, 0.56, "Metode: pemaparan singkat, studi kasus, diskusi, dan praktik", 14)
 
 # ---------------- 12-13. jadwal
-REHAT, SIANG = ("", "coffee", None), ("Istirahat", "utensils", None)
+REHAT, SIANG = ("", "coffee", None), ("Ishoma", "utensils", None)
 
 
 def j(t):
@@ -312,7 +312,7 @@ def j(t):
 
 
 def jadwal(judul, hari):
-    s = kosong(judul, "Pukul 09.00 - 17.00 WIB di kantor pusat Atrindo, Wisma Pede, Tebet")
+    s = kosong(judul, "09.00 - 17.00 WIB, kantor pusat Atrindo, Wisma Pede, Tebet")
     x0, per = 2.03, 1.33
     n = len(hari)
     for h in range(9, 18):
@@ -341,59 +341,59 @@ def jadwal(judul, hari):
     return s
 
 
-BUKA, KUIS = ("Buka", "presentation", "6B7F8C"), ("Kuis akhir", "award", "6B7F8C")
-CATAT, RENC = ("Catat hasil", "pen-line", "6B7F8C"), ("Rencana 90 hari", "route", "C98F00")
+BUKA, KUIS = ("Pre-test", "presentation", "6B7F8C"), ("Post-test", "award", "6B7F8C")
+CATAT, RENC = ("Review", "pen-line", "6B7F8C"), ("Action Plan 90 Hari", "route", "C98F00")
 T = TOPIK
-jadwal("SILABUS OPSI 2 HARI", [
+jadwal("JADWAL PELATIHAN: 2 HARI", [
     ("Hari 1", "Rhythm\nExecution", [
         ("09.00", "09.30", BUKA), ("09.30", "10.45", T[0]), ("10.45", "11.00", REHAT), ("11.00", "12.15", T[1]), ("12.15", "13.15", SIANG),
         ("13.15", "14.45", T[2]), ("14.45", "15.00", REHAT), ("15.00", "16.30", T[3]), ("16.30", "17.00", CATAT)]),
     ("Hari 2", "Alignment\nLeadership", [
-        ("09.00", "09.30", ("Ulas", "repeat", "6B7F8C")), ("09.30", "11.00", T[4]), ("11.00", "11.15", REHAT), ("11.15", "12.15", T[5]), ("12.15", "13.15", SIANG),
+        ("09.00", "09.30", ("Review", "repeat", "6B7F8C")), ("09.30", "11.00", T[4]), ("11.00", "11.15", REHAT), ("11.15", "12.15", T[5]), ("12.15", "13.15", SIANG),
         ("13.15", "14.45", T[6]), ("14.45", "15.00", REHAT), ("15.00", "16.30", RENC), ("16.30", "17.00", KUIS)])])
-jadwal("SILABUS OPSI 3 HARI", [
+jadwal("JADWAL PELATIHAN: 3 HARI", [
     ("Hari 1", "Rhythm", [
-        ("09.00", "09.30", BUKA), ("09.30", "10.45", T[0]), ("10.45", "11.00", REHAT), ("11.00", "12.00", ("Latihan angka tim", "clipboard-list", TEAL)), ("12.00", "13.00", SIANG),
-        ("13.00", "14.45", T[1]), ("14.45", "15.00", REHAT), ("15.00", "16.30", ("Latihan peta pasar", "map", TEAL)), ("16.30", "17.00", CATAT)]),
+        ("09.00", "09.30", BUKA), ("09.30", "10.45", T[0]), ("10.45", "11.00", REHAT), ("11.00", "12.00", ("Studi kasus KPI", "clipboard-list", TEAL)), ("12.00", "13.00", SIANG),
+        ("13.00", "14.45", T[1]), ("14.45", "15.00", REHAT), ("15.00", "16.30", ("Studi kasus pasar", "map", TEAL)), ("16.30", "17.00", CATAT)]),
     ("Hari 2", "Execution\nAlignment", [
-        ("09.00", "10.30", T[2]), ("10.30", "10.45", REHAT), ("10.45", "12.00", ("Latihan rapat penjualan", "messages-square", BIRU)), ("12.00", "13.00", SIANG),
+        ("09.00", "10.30", T[2]), ("10.30", "10.45", REHAT), ("10.45", "12.00", ("Role play sales meeting", "messages-square", BIRU)), ("12.00", "13.00", SIANG),
         ("13.00", "14.45", T[3]), ("14.45", "15.00", REHAT), ("15.00", "16.30", T[4]), ("16.30", "17.00", CATAT)]),
     ("Hari 3", "Alignment\nLeadership", [
-        ("09.00", "10.30", ("Latihan percakapan sulit", "message-circle", NAVY)), ("10.30", "10.45", REHAT), ("10.45", "12.00", T[5]), ("12.00", "13.00", SIANG),
+        ("09.00", "10.30", ("Role play feedback", "message-circle", NAVY)), ("10.30", "10.45", REHAT), ("10.45", "12.00", T[5]), ("12.00", "13.00", SIANG),
         ("13.00", "14.45", T[6]), ("14.45", "15.00", REHAT), ("15.00", "16.30", RENC), ("16.30", "17.00", KUIS)])])
 
 # ---------------- 14-17. modul
 MODUL = [
-    ("MODUL 1", 0, "Angka apa yang perlu saya lihat tiap minggu?",
-     [("search", "Membaca laporan perusahaan contoh"), ("list-checks", "Memilih lima angka terpenting"), ("calendar-clock", "Menyusun jadwal rapat rutin")],
-     "Daftar angka dan jadwal rapat tim"),
-    ("MODUL 2", 1, "Ke mana kebutuhan pelanggan bergerak?",
-     [("map", "Memetakan perubahan di lapangan"), ("shuffle", "Membayangkan pasar naik dan turun"), ("lightbulb", "Memilih peluang yang dicoba dulu")],
-     "Dua peluang dan langkah awalnya"),
-    ("MODUL 3", 2, "Bagaimana target menjadi pekerjaan tim?",
-     [("route", "Menggambar jalan dari kontak ke kontrak"), ("grid-2x2", "Membagi target per minggu"), ("messages-square", "Memimpin rapat penjualan tiruan")],
-     "Papan penjualan dan agenda rapat"),
-    ("MODUL 4", 3, "Apa yang bisa salah, dan siapa yang menjaga?",
-     [("triangle-alert", "Mengambil kartu kejadian lapangan"), ("grid-2x2", "Menilai seberapa sering dan berat"), ("user-check", "Menunjuk penanggung jawab")],
-     "Peta tiga risiko utama"),
-    ("MODUL 5", 4, "Bagaimana tim jelas tugasnya dan mau maju?",
-     [("pen-line", "Menulis ulang tugas yang kabur"), ("message-circle", "Berlatih memberi masukan"), ("repeat", "Bertukar peran dengan rekan")],
-     "Pembagian tugas yang jelas"),
-    ("MODUL 6", 5, "Apa yang dipelajari saat target meleset?",
-     [("search", "Membedah satu target yang meleset"), ("circle-question-mark", "Mengganti kritik dengan pertanyaan"), ("rocket", "Memilih satu percobaan baru")],
-     "Satu percobaan untuk minggu depan"),
-    ("MODUL 7", 6, "Contoh apa yang terlihat dari saya?",
-     [("timer", "Memutuskan dalam situasi mendesak"), ("messages-square", "Menerima masukan dari rekan"), ("flag", "Memilih satu perilaku untuk diubah")],
-     "Satu komitmen yang terlihat oleh tim"),
-    ("PENUTUP", None, "Apa yang saya jalankan mulai minggu depan?",
-     [("clipboard-list", "Menggabungkan hasil tujuh modul"), ("presentation", "Mempresentasikan rencana"), ("handshake", "Menerima saran trainer dan rekan")],
-     "Rencana kerja 90 hari"),
+    ("MODUL 1", 0, "Memahami angka bisnis untuk mengambil keputusan",
+     [("search", "Membaca laporan keuangan sederhana"), ("list-checks", "Menentukan KPI utama divisi"), ("calendar-clock", "Menyusun agenda rapat evaluasi rutin")],
+     "KPI dan agenda rapat divisi"),
+    ("MODUL 2", 1, "Membaca tren pasar dan peluang bisnis",
+     [("map", "Mengidentifikasi tren dan kebutuhan pelanggan"), ("search", "Menganalisis posisi kompetitor"), ("lightbulb", "Menentukan peluang prioritas")],
+     "Daftar peluang pasar prioritas"),
+    ("MODUL 3", 2, "Mengelola target, pipeline, dan tim sales",
+     [("route", "Memetakan sales pipeline"), ("grid-2x2", "Menurunkan target menjadi aktivitas mingguan"), ("messages-square", "Role play memimpin sales meeting")],
+     "Sales pipeline dan target mingguan"),
+    ("MODUL 4", 3, "Mengenali dan mengendalikan risiko bisnis",
+     [("triangle-alert", "Mengidentifikasi risiko di setiap divisi"), ("grid-2x2", "Menilai kemungkinan dan dampaknya"), ("user-check", "Menetapkan mitigasi dan PIC")],
+     "Risk register"),
+    ("MODUL 5", 4, "Mengelola kinerja dan mengembangkan tim",
+     [("pen-line", "Menyusun pembagian peran dan tanggung jawab"), ("message-circle", "Praktik memberi feedback"), ("users", "Role play coaching anggota tim")],
+     "Pembagian peran dan tanggung jawab tim"),
+    ("MODUL 6", 5, "Membangun budaya belajar di dalam tim",
+     [("lightbulb", "Mengenali fixed mindset dan growth mindset"), ("search", "Mengevaluasi target yang belum tercapai"), ("rocket", "Menentukan langkah perbaikan")],
+     "Rencana perbaikan"),
+    ("MODUL 7", 6, "Mengambil keputusan dan memimpin tim",
+     [("compass", "Mengenali gaya kepemimpinan masing-masing"), ("timer", "Simulasi pengambilan keputusan"), ("messages-square", "Diskusi dan feedback antarpeserta")],
+     "Rencana pengembangan diri"),
+    ("PENUTUP", None, "Menerapkan hasil pelatihan di divisi masing-masing",
+     [("clipboard-list", "Menyusun prioritas 30, 60, dan 90 hari"), ("presentation", "Presentasi action plan setiap peserta"), ("handshake", "Masukan dari trainer dan peserta lain")],
+     "Action plan 90 hari"),
 ]
-for i, judul_ in enumerate(["RHYTHM: MEMBANGUN RITME KERJA", "EXECUTION: MENJALANKAN PRIORITAS",
-                            "ALIGNMENT DAN LEADERSHIP: MENGGERAKKAN ORANG", "LEADERSHIP: MEMIMPIN DAN MERENCANAKAN"]):
-    s = kosong(judul_, "Yang dilakukan peserta di ruang pelatihan")
+for i, judul_ in enumerate(["SILABUS: RHYTHM", "SILABUS: EXECUTION",
+                            "SILABUS: ALIGNMENT DAN LEADERSHIP", "SILABUS: LEADERSHIP DAN ACTION PLAN"]):
+    s = kosong(judul_, "Tujuan, aktivitas, dan output setiap modul")
     for k, (lab, t, tanya, langkah, hasil) in enumerate(MODUL[i * 2:i * 2 + 2]):
-        nama, ic, w = TOPIK[t] if t is not None else ("Rencana 90 hari", "route", "C98F00")
+        nama, ic, w = TOPIK[t] if t is not None else ("Action Plan 90 Hari", "route", "C98F00")
         x = 0.67 + k * 6.09
         kotak(s, x, 1.85, 5.91, 4.78, "FFFFFF", "CFE0E3", sudut=0.04)
         kotak(s, x, 1.85, 5.91, 1.5, w, sudut=0.1)
@@ -406,7 +406,7 @@ for i, judul_ in enumerate(["RHYTHM: MEMBANGUN RITME KERJA", "EXECUTION: MENJALA
             ikon(s, ik, x + 0.3, y, 0.6, w)
             text(s, x + 1.05, y + 0.12, 4.7, 0.38, isi_, 14.5, "222222", align=KIRI)
         kotak(s, x + 0.2, 5.82, 5.51, 0.64, "D7ECEC", sudut=0.25)
-        text(s, x + 0.25, 5.95, 5.41, 0.38, "Dibawa pulang: " + hasil, 13, NAVY, True)
+        text(s, x + 0.25, 5.95, 5.41, 0.38, "Output: " + hasil, 13, NAVY, True)
 
 # ---------------- 18. trainer
 s = kosong("TRAINER UTAMA", "Lead with Empathy, Innovate with Purpose")
@@ -432,9 +432,9 @@ for k, t in enumerate(["Leadership for 1st Time Managers", "Job Description and 
     text(s, x, y + 0.08, 3.71, 0.34, t, 12, NAVY, True)
 
 # ---------------- 19. pengalaman
-s = kosong("PENGALAMAN DAN KATA PESERTA", "Kegiatan Ibu Dwi Andi dan tanggapan peserta pelatihan kepemimpinannya")
+s = kosong("PENGALAMAN DAN TESTIMONI", "Dokumentasi kegiatan dan testimoni peserta pelatihan leadership")
 for k, (fn, a) in enumerate([("da-ojk.jpg", "Otoritas Jasa Keuangan"), ("da-indosat.jpg", "Indosat Ooredoo Hutchison"),
-                             ("da-pecahtelur.jpg", "Pecah Telur"), ("pelatihan-kelas.jpg", "Bersama peserta")]):
+                             ("da-pecahtelur.jpg", "Pecah Telur"), ("pelatihan-kelas.jpg", "Dokumentasi pelatihan")]):
     x = 0.67 + k * 3.04
     foto(s, fn, x, 1.85, 2.88, 2.35)
     kotak(s, x, 4.2, 2.88, 0.42, NAVY, bentuk=MSO_SHAPE.RECTANGLE)
@@ -450,11 +450,11 @@ for k, (t, n, w) in enumerate([
     text(s, x + 0.2, 6.12, 3.6, 0.32, n, 10.5, w, True, align=KIRI)
 
 # ---------------- 20. yang didapat
-s = kosong("YANG DIDAPAT ATRINDO", "Langsung dipakai sesudah pelatihan")
+s = kosong("OUTPUT PELATIHAN", "Yang diterima peserta dan perusahaan")
 for k, (ic, a, b, w) in enumerate([
-        ("route", "Rencana 90 hari", "Satu untuk tiap manajer", "C98F00"), ("chart-line", "Angka penting", "Ditinjau di rapat rutin", TEAL),
-        ("target", "Papan penjualan", "Dari kontak sampai kontrak", BIRU), ("shield-alert", "Peta risiko", "Dengan penanggung jawabnya", NAVY),
-        ("award", "Modul dan sertifikat", "Untuk tiap peserta", UNGU), ("file-text", "Laporan evaluasi", "Hasil kuis dan saran lanjutan", TEAL)]):
+        ("route", "Action Plan 90 Hari", "Satu untuk setiap peserta", "C98F00"), ("chart-line", "KPI Divisi", "Lengkap dengan agenda rapat evaluasi", TEAL),
+        ("target", "Sales Pipeline", "Target dan aktivitas mingguan", BIRU), ("shield-alert", "Risk Register", "Risiko, mitigasi, dan PIC", NAVY),
+        ("award", "Modul dan Sertifikat", "Untuk setiap peserta", UNGU), ("file-text", "Laporan Evaluasi", "Hasil pre-test, post-test, dan rekomendasi", TEAL)]):
     x, y = 0.67 + (k % 3) * 4.06, 1.9 + (k // 3) * 2.4
     kotak(s, x, y, 3.88, 2.25, "F2F8F9", "CFE0E3", sudut=0.07)
     ikon(s, ic, x + 1.49, y + 0.2, 0.9, w)
@@ -462,7 +462,7 @@ for k, (ic, a, b, w) in enumerate([
     text(s, x, y + 1.65, 3.88, 0.35, b, 12.5, "555555")
 
 # ---------------- 21. contoh aset
-s = kosong("CONTOH BAWAAN PESERTA: RENCANA 90 HARI", "Satu lembar, diisi bertahap selama pelatihan")
+s = kosong("CONTOH ACTION PLAN 90 HARI", "Disusun peserta selama pelatihan dengan kerangka R.E.A.L™")
 s.shapes.add_picture(os.path.join(ASSET, "lembar-rencana-90-hari.png"), Inches(2.35), Inches(1.8), width=Inches(8.63))
 
 # ---------------- 22. investasi
@@ -473,8 +473,8 @@ def rp(v):
     return f"{int(round(v)):,}".replace(",", ".")
 
 
-s = kosong("INVESTASI PROGRAM", "Untuk 5 - 7 manajer, tatap muka 8 jam per hari")
-for k, (h, ket, w) in enumerate([(2, "Ringkas, tujuh topik lengkap", TEAL), (3, "Waktu latihan lebih panjang", NAVY)]):
+s = kosong("INVESTASI PELATIHAN", "Untuk 5 - 7 peserta, 8 jam per hari")
+for k, (h, ket, w) in enumerate([(2, "7 topik dan studi kasus", TEAL), (3, "7 topik dan praktik lebih mendalam", NAVY)]):
     x = 0.67 + k * 6.09
     kotak(s, x, 1.85, 5.91, 1.95, w, sudut=0.07)
     text(s, x + 0.3, 1.97, 2.5, 0.4, f"Opsi {h} hari", 17, "FFFFFF", True, M, KIRI)
@@ -482,7 +482,7 @@ for k, (h, ket, w) in enumerate([(2, "Ringkas, tujuh topik lengkap", TEAL), (3, 
     text(s, x + 0.3, 3.25, 5.4, 0.35, f"Rp {rp(HARGA)} x {h} hari  |  {ket}", 12.5, "FFFFFF", align=KIRI)
 for x, judul_, w, isi_ in [
         (0.67, "Sudah termasuk", TEAL, [("presentation", "Trainer utama"), ("book-open", "Modul cetak"), ("award", "Sertifikat"), ("file-text", "Laporan evaluasi")]),
-        (6.76, "Di luar harga", "6B7F8C", [("plane", "Transportasi trainer"), ("bed-double", "Akomodasi trainer"), ("utensils", "Konsumsi"), ("monitor", "Ruang dan proyektor")])]:
+        (6.76, "Belum termasuk", "6B7F8C", [("plane", "Transportasi trainer"), ("bed-double", "Akomodasi trainer"), ("utensils", "Konsumsi"), ("monitor", "Ruang dan proyektor")])]:
     kotak(s, x, 3.98, 5.91, 1.85, "F2F8F9", "CFE0E3", sudut=0.07)
     text(s, x + 0.2, 4.05, 5.5, 0.36, judul_, 14, w, True, M, KIRI)
     for m, (ic, t) in enumerate(isi_):
@@ -490,26 +490,25 @@ for x, judul_, w, isi_ in [
         ikon(s, ic, xx + 0.4, 4.47, 0.62, w)
         text(s, xx, 5.13, 1.42, 0.6, t, 11.5, "222222", True)
 kotak(s, 0.67, 6.0, 12.0, 0.62, "FBF3FE", "E2A9F1", sudut=0.2)
-text(s, 0.8, 6.13, 11.74, 0.36, f"Tanpa PPN karena Sanggabiz non-PKP. Harga sudah termasuk PPh final 0,5% "
-     f"(Rp {rp(HARGA * 2 * .005)} untuk 2 hari, Rp {rp(HARGA * 3 * .005)} untuk 3 hari).", 12.5, NAVY)
+text(s, 0.8, 6.13, 11.74, 0.36, "Harga tidak dikenakan PPN (Sanggabiz non-PKP) dan sudah termasuk PPh final 0,5%.", 12.5, NAVY)
 
 # ---------------- 23. persiapan
-s = kosong("DARI KONFIRMASI SAMPAI PELAKSANAAN", "Perkiraan waktu persiapan 4 minggu")
+s = kosong("TIMELINE PERSIAPAN", "Estimasi 4 minggu sejak konfirmasi")
 kotak(s, 1.5, 2.57, 10.3, 0.08, "CFE0E3", bentuk=MSO_SHAPE.RECTANGLE)
 for k, (a, b, c, ic, w) in enumerate([
-        ("Minggu 1", "Obrolan awal", "Pilih opsi dan tanggal", "message-circle", TEAL),
-        ("Minggu 2", "Susun materi", "Kasus sesuai bidang Atrindo", "pen-line", BIRU),
-        ("Minggu 3", "Persetujuan", "Atrindo meninjau isi", "user-check", NAVY),
-        ("Minggu 4", "Pelatihan", "2 atau 3 hari", "presentation", UNGU),
-        ("Sesudahnya", "Laporan", "Paling lambat 7 hari kerja", "file-text", "C98F00")]):
+        ("Minggu 1", "Kick-off meeting", "Finalisasi opsi dan tanggal", "message-circle", TEAL),
+        ("Minggu 2", "Penyusunan materi", "Disesuaikan dengan bisnis Atrindo", "pen-line", BIRU),
+        ("Minggu 3", "Review materi", "Persetujuan dari Atrindo", "user-check", NAVY),
+        ("Minggu 4", "Pelaksanaan", "2 atau 3 hari", "presentation", UNGU),
+        ("Setelah pelatihan", "Laporan evaluasi", "Maksimal 7 hari kerja", "file-text", "C98F00")]):
     x = 0.67 + k * 2.4
     ikon(s, ic, x + 0.65, 2.06, 1.1, w)
     text(s, x, 3.26, 2.4, 0.32, a, 12, w, True, M)
-    text(s, x, 3.55, 2.4, 0.4, b, 17, NAVY, True, M)
+    text(s, x, 3.55, 2.4, 0.4, b, 15, NAVY, True, M)
     text(s, x + 0.1, 3.95, 2.2, 0.55, c, 12, "444444")
 kotak(s, 0.67, 4.75, 12.0, 1.85, "F2F8F9", "CFE0E3", sudut=0.08)
-text(s, 0.67, 4.85, 12.0, 0.38, "Yang kami perlukan dari Atrindo", 15, NAVY, True, M)
-for k, (ic, t) in enumerate([("calendar-days", "Dua pilihan tanggal"), ("users", "Daftar manajer dan bagiannya"), ("circle-question-mark", "Tantangan yang sering muncul")]):
+text(s, 0.67, 4.85, 12.0, 0.38, "Informasi yang dibutuhkan dari Atrindo", 15, NAVY, True, M)
+for k, (ic, t) in enumerate([("calendar-days", "Alternatif tanggal"), ("users", "Daftar peserta dan jabatan"), ("circle-question-mark", "Tantangan utama tiap divisi")]):
     x = 1.0 + k * 3.9
     ikon(s, ic, x, 5.45, 0.75, TEAL)
     text(s, x + 0.85, 5.63, 2.95, 0.38, t, 13.5, "222222", True, align=KIRI)
@@ -521,11 +520,11 @@ for el in list(sld)[:N_REF]:
     sld.remove(el)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 SAMPUL = {
-    "PROPOSAL TEAM BUILDING": "PROPOSAL PELATIHAN MANAJER",
-    "Dari Hafal Menjadi Kebiasaan": "Dari Strategi Menjadi Gerak",
+    "PROPOSAL TEAM BUILDING": "PROPOSAL IN-HOUSE TRAINING",
+    "Dari Hafal Menjadi Kebiasaan": "Dari Strategi Menuju Eksekusi",
     "Internalisasi Visi, Misi, dan Core Values Resinda Group di Resinda Hotel Karawang":
-        "Tujuh topik kepemimpinan dan bisnis bersama Dwi Andi Rohmatika, dengan kerangka R.E.A.L™",
-    "26 - 27 Januari 2027   ·   Sekitar 200 peserta": "Opsi 2 atau 3 hari   ·   5 - 7 manajer",
+        "Pelatihan 7 topik manajerial bersama Dwi Andi Rohmatika",
+    "26 - 27 Januari 2027   ·   Sekitar 200 peserta": "2 atau 3 hari   ·   5 - 7 peserta",
     "Untuk: Resinda Group": "Untuk: PT Atrindo Asia Global",
 }
 with tempfile.TemporaryDirectory() as d:

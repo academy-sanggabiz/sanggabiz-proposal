@@ -1,6 +1,6 @@
 # Catatan tim: PT Atrindo Asia Global, pelatihan manajer
 
-Dibuat 31 Desember 2026. Proposal: `proposal/v2 ...pptx` dan PDF, 23 slide. v1 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py`. Slide 1 sampai 8 dari rujukan standar, isi mulai slide 9. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
+Dibuat 31 Desember 2026. Proposal: `proposal/v3 ...pptx` dan PDF, 23 slide. v1 dan v2 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py` dan `build_deck_v2.py`. Slide 1 sampai 8 dari rujukan standar, isi mulai slide 9. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
 
 ## Permintaan klien (ditulis apa adanya)
 
@@ -16,7 +16,14 @@ Dokumen yang diminta: rincian biaya 2 dan 3 hari dengan yang termasuk dan belum,
 
 > Harganya 20juta/8 jam offline exclude transportasi, konsumsi, akomodasi. Terus untuk yang PPN kita non PKP jadi dikenakan PPH 0,5%. Buat lebih cantik dong isiannya, ga wordy banget
 
-## Harga v2
+## Arahan revisi v3 dari Bu DA (31 Desember 2026, ditulis apa adanya)
+
+> Dari Strategi Menuju Eksekusi
+> Bahasa-bahasa nya very AI dan aneh 🥲 Tolong di redo copywriting nya Gaes
+
+Judul sampul memakai kalimat Bu DA. Teks slide 9 sampai 23 dan contoh action plan ditulis ulang. Harga, jadwal, dan tata letak tetap.
+
+## Harga v2 dan v3
 
 | | 2 hari | 3 hari |
 |---|---|---|
@@ -43,7 +50,7 @@ Tafsiran Claude:
 2. Angka 400+, 100+, 50+, foto, dan testimoni diambil dari Rate Card 2026. Testimoni dikutip satu kalimat utuh.
 3. Slide 8 menyebut "Other 200 Clients", sedangkan rate card "100 Clients". Samakan bila perlu.
 4. Future Market dan Risk Management tidak tercantum sebagai topik di rate card. Materinya perlu disiapkan khusus.
-5. Isi lembar rencana 90 hari adalah rekaan dan sudah diberi keterangan.
+5. Isi contoh action plan adalah rekaan dan sudah diberi keterangan.
 6. Ikon dari Lucide, lisensi ISC, bebas dipakai komersial.
 
 ## Cara membuat ulang

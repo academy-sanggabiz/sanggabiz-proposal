@@ -56,6 +56,18 @@ Contoh perbaikan:
 - Buruk: "Program ini memberdayakan guru secara holistik melalui pendekatan komprehensif."
 - Baik: "Guru belajar menyusun satu modul ajar yang bisa dipakai di kelasnya minggu depan."
 
+## 4a. Bahasa untuk klien korporat
+Arahan Bu DA (CEO), 31 Desember 2026, saat meninjau proposal Atrindo v2. Kutipan, tidak diubah:
+
+> Dari Strategi Menuju Eksekusi
+> Bahasa-bahasa nya very AI dan aneh 🥲 Tolong di redo copywriting nya Gaes
+
+Cara menerapkan (tafsiran Claude, koreksi bila keliru). Untuk klien korporat, bagian ini mendahului `ATURAN-PROPOSAL.md` bagian 0 butir 4.
+1. Pakai istilah kerja yang memang dipakai manajer: KPI, action plan, sales pipeline, risk register, PIC, role play, feedback, coaching, kick-off meeting, pre-test, post-test, output, timeline.
+2. Jangan membuat terjemahan atau kiasan sendiri. Contoh yang ditolak: "menjadi gerak", "papan penjualan", "peta risiko dengan penjaganya", "dibawa pulang", "obrolan awal", "ritme kerja", "kartu kejadian".
+3. Judul slide menyebut isinya dengan istilah lazim: "Kebutuhan Pelatihan", "Jadwal Pelatihan", "Silabus", "Output Pelatihan", "Investasi", "Timeline Persiapan".
+4. Tujuan modul ditulis sebagai pernyataan dengan kata kerja, tidak sebagai pertanyaan.
+
 ## 5. Format dan angka
 - Angka Indonesia: titik untuk ribuan, koma untuk desimal. Rp 13.500.000 dan 14,83 persen.
 - Tanggal: 7 Oktober 2026. Jam: 08.00 WIB.
