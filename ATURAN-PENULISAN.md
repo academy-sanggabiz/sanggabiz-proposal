@@ -43,6 +43,21 @@ Hindari pola berikut.
 - Tebal (bold) di mana-mana. Pakai hanya untuk istilah kunci atau angka penting.
 - Basa-basi lawan bicara: "Tentu saja", "Pertanyaan bagus", "Mari kita".
 
+## 3a. Copywriting proposal harus terdengar wajar
+Arahan D. A. Rohmatika (CEO), 31 Desember 2026, untuk proposal HMSI v6. Kutipan chat, tidak diubah:
+
+> Bahasa-bahasa nya very AI dan aneh 🥲 Tolong di redo copywriting nya Gaes
+
+Cara menerapkan (tafsiran Claude, koreksi bila keliru). Ringkas tidak berarti kalimatnya dipotong sampai janggal.
+
+| Jangan | Pakai |
+|---|---|
+| Judul berupa slogan atau perintah: "Taruh File, Klik Refresh All" | Judul yang menyebut isi: "Cara Kerja Dashboard" |
+| Potongan kata yang tidak lengkap: "Tim cek: rancangan terbaik" | Frasa utuh: "Diperiksa tim: kesesuaian dengan kebutuhan" |
+| Kiasan: "data mengalir", "merawat dashboard" | Kata kerja biasa: "data diperbarui", "mengelola dashboard" |
+| Terjemahan paksa: "uji terima", "contoh perintah AI" | Istilah yang dipakai klien: "UAT", "contoh prompt AI" |
+| Poin berupa perintah ke pembaca: "Satukan file bulanan" | Kegiatan yang jelas: "Menggabungkan report dari beberapa bulan" |
+
 ## 4. Kata yang dihindari
 Kata ini tidak dilarang mutlak, tetapi biasanya dipakai tanpa makna. Ganti dengan hal yang konkret.
 

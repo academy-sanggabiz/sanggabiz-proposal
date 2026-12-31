@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v6 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v5 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v5.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v7 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v6 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v6.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -103,6 +103,14 @@ Kutipan chat, tidak diubah: "Coba buat supaya ga sewordy itu banget dong utamany
 1. Slide 9 sampai akhir ditulis ulang menjadi frasa pendek. Jumlah kata di bagian itu turun dari sekitar 3.100 menjadi 1.300, dihitung dari teks PDF.
 2. Jumlah slide dari 26 menjadi 23. Silabus tiap hari menjadi satu slide, dan profil tim menjadi satu slide.
 3. Harga dan cakupan sama dengan v5. Rundown lengkap, rincian modul, dan profil panjang tetap ada di v5 bila klien memintanya.
+
+## Perubahan v7, arahan D. A. Rohmatika (CEO) 31 Desember 2026
+
+Arahan: copywriting ditulis ulang karena bahasanya terasa buatan AI dan aneh. Kutipan lengkap ada di `ATURAN-PENULISAN.md` bagian 3a.
+
+1. Semua teks slide 9 sampai 23 dan subjudul sampul ditulis ulang. Istilah mengikuti TNA HMSI: data cleaning, data model, Key User, UAT, rekonsiliasi.
+2. Susunan slide, cakupan, dan harga sama dengan v6. Nama beberapa baris anggaran disesuaikan.
+3. Slide 2 sampai 8 tidak diubah karena berasal dari rujukan standar. Ada salah ketik bawaan di sana: "Recruitmen", "Orang-di Indonesia", "Asessment", "Improvment", dan "Goverment".
 
 ## Hitungan internal
 
