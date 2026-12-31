@@ -1,6 +1,6 @@
 # Catatan tim: PT Atrindo Asia Global, pelatihan manajer
 
-Dibuat 31 Desember 2026. Proposal: `proposal/v4 ...pptx` dan PDF, 21 slide. v1 sampai v3 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py` sampai `build_deck_v3.py`. Slide 1 sampai 6 dari rujukan standar, isi mulai slide 7. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
+Dibuat 31 Desember 2026. Proposal: `proposal/v5 ...pptx` dan PDF, 21 slide. v1 sampai v4 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py` sampai `build_deck_v4.py`. Slide 1 sampai 6 dari rujukan standar, isi mulai slide 7. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
 
 ## Permintaan klien (ditulis apa adanya)
 
@@ -29,7 +29,13 @@ Judul sampul memakai kalimat Bu DA. Teks slide 9 sampai 23 dan contoh action pla
 
 Slide "What Our Experts Have Done" dan "Why We Exist" dibuang. Isi lain sama dengan v3. Tafsiran Claude: ini khusus proposal Atrindo, jadi standar slide 1 sampai 8 di `FORMAT-STANDAR-PROPOSAL.md` tidak diubah.
 
-## Harga v2 sampai v4
+## Arahan revisi v5 (31 Desember 2026, ditulis apa adanya)
+
+> Halaman 4-5 dicut aja, terus itu yang bagian framework bagian define, design, deliver, dan discuss di rapiin lagi sampingannya. Apakah itu gambar?
+
+Nomor halaman dibaca menurut v3. Slide "Why We Exist" dan "Impact Progress" dibuang, dan "What Our Experts Have Done" yang dibuang di v4 dikembalikan. Slide Framework disusun ulang karena keterangannya tidak sejajar di berkas rujukan. Rujukan standar belum diubah.
+
+## Harga v2 sampai v5
 
 | | 2 hari | 3 hari |
 |---|---|---|

@@ -26,7 +26,7 @@ from gabung_proposal import gabung  # noqa: E402
 
 TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-rujukan.pptx")
 ASSET = os.path.join(ROOT, "atrindo", "_build", "assets")
-OUT = os.path.join(ROOT, "atrindo", "proposal", "v4 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
+OUT = os.path.join(ROOT, "atrindo", "proposal", "v5 Proposal Pelatihan Manajer - PT Atrindo Asia Global.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -532,11 +532,42 @@ with tempfile.TemporaryDirectory() as d:
     prs.save(isi)
     gabung(isi, OUT, 0, SAMPUL)
 
-# Slide pembuka 3 dan 4 dibuang atas arahan tim, khusus proposal ini.
-hasil = Presentation(OUT)
-ids = hasil.slides._sldIdLst
-for el in list(ids)[2:4]:
-    hasil.part.drop_rel(el.get(qn("r:id")))
+
+# ------------------------------------------------------------------ penyesuaian slide pembuka khusus Atrindo
+def rapikan_kerangka(s):
+    """Slide Framework: tiap kata Define, Design, Deliver, Discuss sejajar dengan keterangannya."""
+    grup, kotak_teks = find(s, "Group 16"), find(s, "TextBox 15")
+    ket = [sh.text_frame.text.strip() for g in [grup] for sh in semua_teks(g)]
+    ket.sort(key=lambda k: ["Knowledge", "Curriculum", "Breakthrough", "Improvement"].index(
+        next(w for w in ["Knowledge", "Curriculum", "Breakthrough", "Improvement"] if w in k)))
+    assert len(ket) == 4, ket
+    grup._element.getparent().remove(grup._element)
+    for p in kotak_teks.text_frame._txBody.findall(qn("a:p"))[1:]:
+        p.getparent().remove(p)
+    for i, (kata, k) in enumerate(zip(["Define", "Design", "Deliver", "Discuss"], ket)):
+        y = 7.2 + i * 0.85
+        if i:
+            kotak(s, 0.98, y - 0.1, 6.9, 0.015, "8FC1CF", bentuk=MSO_SHAPE.RECTANGLE)
+        for x, w, t, tebal in ((0.98, 2.1, kata, True), (3.1, 4.95, k, False)):
+            text(s, x, y, w, 0.6, t, 28 if tebal else 22, "FFFFFF", tebal, "Mont 1 Bold" if tebal else "Mont 1", KIRI)
+            tf = s.shapes[-1].text_frame
+            tf.margin_left = tf.margin_right = tf.margin_top = tf.margin_bottom = 0
+            tf.vertical_anchor = MSO_ANCHOR.MIDDLE
+
+
+def semua_teks(g):
+    for sh in g.shapes:
+        if sh.shape_type == 6:
+            yield from semua_teks(sh)
+        elif sh.has_text_frame and sh.text_frame.text.strip():
+            yield sh
+
+
+akhir = Presentation(OUT)
+rapikan_kerangka(akhir.slides[5])
+ids = akhir.slides._sldIdLst
+for el in list(ids)[3:5]:  # slide 4 Why We Exist dan slide 5 Impact Progress
+    akhir.part.drop_rel(el.get(qn("r:id")))
     ids.remove(el)
-hasil.save(OUT)
-print("slide:", len(hasil.slides))
+akhir.save(OUT)
+print("slide akhir:", len(akhir.slides))
