@@ -3,7 +3,7 @@
 Batas kirim: **Rabu, 6 Januari 2027, pukul 23.59 WIB**, ke society.indonesia@britishcouncil.org.
 Subjek surel: `S4F Grant – [Organisation name] – [Location]`, disalin dari panduan.
 
-Status per 31 Desember 2026, pukul 10.15 WIB: panduan dan kedua lampiran resmi sudah dibaca. Lamaran belum ditulis. Menunggu keputusan tim di `04-RENCANA.md` bagian 5.
+Status per 31 Desember 2026, pukul 10.15 WIB: panduan dan kedua lampiran resmi sudah dibaca. Draf lamaran ada di `lamaran/`. Yang belum terisi ditandai `[ISI TIM: ...]` dengan stabilo kuning.
 
 ## Isi folder
 | Berkas | Isi |
@@ -12,6 +12,9 @@ Status per 31 Desember 2026, pukul 10.15 WIB: panduan dan kedua lampiran resmi s
 | `02-RISET-PROGRAM.md` | Latar program dan hibah British Council sebelumnya |
 | `03-MODAL-SANGGABIZ.md` | Bukti yang bisa dipakai, celah, dan kelengkapan dokumen |
 | `04-RENCANA.md` | Jalur, rancangan, jadwal kerja, dan keputusan yang ditunggu |
+| `lamaran/` | Annex 1, Annex 2, CV tim, templat fasilitator, dan surat dukungan |
+| `05-DAFTAR-KIRIM.md` | Daftar periksa dan draf surel |
+| `_build/` | Skrip pengisi. Menjalankannya menimpa isian manual di `lamaran/` |
 | `sumber/` | Poster, caption, panduan, Annex 1, dan Annex 2 asli. Jangan diubah. Salin dulu sebelum diisi |
 
 Proyek ini terpisah dari proyek lain di repo. Jangan mencampur aset atau klaim.

@@ -9,7 +9,7 @@ Ambil **Youth Connect: Skills for Future di DI Yogyakarta**, maksimum Rp 140.000
 Lamaran layak dikirim bila tiga hal ini ada paling lambat Minggu, 3 Januari:
 1. Dua fasilitator yang memenuhi syarat dan bisa di Jakarta 16 sampai 20 Januari.
 2. Sedikitnya satu organisasi disabilitas di DIY yang bersedia membantu merekrut 16 peserta penyandang disabilitas.
-3. Laporan keuangan 2024 dan 2025.
+3. Laporan keuangan PT Sangga Pelatihan Anda untuk 2025 dan 2026.
 
 Bila salah satu tidak ada, kami sarankan tidak mengirim.
 
@@ -23,9 +23,9 @@ Bila salah satu tidak ada, kami sarankan tidak mengirim.
 | Tindak lanjut | Hari ke-30 dan ke-90, dihubungkan ke mitra usaha, pelatihan lanjutan, atau usaha sendiri bila peserta setuju |
 | Komunitas praktik | April sampai Desember 2027 |
 
-Jeda dua kelompok menghindari Ramadan, yang diperkirakan mulai sekitar 8 Februari, dan Idulfitri sekitar 10 Maret 2027. Tanggal resminya perlu dicek ke pemerintah.
+Jeda dua kelompok menghindari Ramadan, yang diperkirakan mulai sekitar 8 Februari, dan Idulfitri 10 sampai 11 Maret 2027 menurut pemberitaan SKB 3 Menteri. Jumat, 26 Maret adalah Jumat Agung.
 
-Risiko jadwal: laporan kelompok 2 baru selesai sekitar 1 April, sedangkan cicilan 10 persen dijadwalkan Maret. Bila dana penuh, Rp 14.000.000 perlu ditalangi dulu. Pilihan lain adalah mengadakan kelompok 2 pada bulan Ramadan dengan jam yang disesuaikan.
+Risiko jadwal: laporan kelompok 2 baru selesai sekitar 1 April, sedangkan cicilan 10 persen dijadwalkan Maret. Paling banyak Rp 13.830.000 perlu ditalangi dulu. Pilihan lain adalah mengadakan kelompok 2 pada bulan Ramadan dengan jam yang disesuaikan.
 
 Nilai jual untuk kriteria keberlanjutan: toolkit dipakai di kelas kerja Sanggabiz berikutnya, dua fasilitator menetap di DIY, dan lulusan terhubung ke mitra usaha.
 
@@ -46,11 +46,30 @@ Keluaran: Annex 1, Annex 2, catatan tim berisi dasar tiap harga, draf surat duku
 
 Honor JBI belum punya acuan di `../STANDAR-HARGA.md`. Harga konsumsi di sana memakai acuan Kalimantan Timur. Keduanya perlu harga DIY.
 
-## 5. Keputusan yang ditunggu
-1. Setuju jalur S4F di DI Yogyakarta?
-2. Setuju melamar tanpa fee 10 persen? Pendapatan Sanggabiz hanya dari biaya staf, paling banyak Rp 28.000.000, dan honor fasilitator bila orangnya dari tim. Ini pengecualian dari `../ARAHAN-PRIYO.md`, jadi perlu persetujuan Pak Priyo.
-3. Siapa dua fasilitatornya?
-4. Organisasi disabilitas mana yang dihubungi? Calon: SIGAB, SAPDA, Pusat Rehabilitasi Yakkum. Program dan kontak terbarunya belum kami cek.
-5. Lembaga pelamar: usul kami PT Sangga Bisnis Anda, karena pengalaman FYEP atas nama Sanggabiz.
-6. Siapa pimpinan penanda tangan, koordinator proyek, dan petugas perlindungan peserta?
-7. Apakah Plan mengizinkan angka FYEP dikutip?
+## 5. Keputusan tim, 31 Desember 2026
+1. Jalur Youth Connect di DI Yogyakarta: setuju.
+2. Pelamar: PT Sangga Pelatihan Anda.
+3. Tanpa fee 10 persen: setuju, karena tidak semua proyek harus memakai fee.
+4. Fasilitator: sudah ada calon. Tim meminta templat CV dan profil.
+5. Angka FYEP boleh dikutip.
+
+Masih ditunggu: nama dua fasilitator, nama organisasi disabilitas, petugas perlindungan peserta, dan petugas keuangan. Nama koordinator serta petugas MEL di formulir adalah usulan Claude.
+
+## 6. Dasar angka di Annex 2
+Total Rp 138.300.000. Staf Rp 26.000.000 atau 18,8 persen.
+
+| Baris | Tarif | Dasar |
+|---|---|---|
+| JBI | 1.000.000 per hari | Dua sesi x Rp 500.000, tarif per sesi di proposal TechPath 2.0 |
+| Honor CBF mengajar | 1.000.000 per hari | Batas atas fasilitator di `../STANDAR-HARGA.md` [E] |
+| Honor CBF persiapan, tindak lanjut | 500.000 per hari | Di dalam rentang fasilitator [E] |
+| Koordinator | 350.000 per hari | Sekitar Rp 8.000.000 per bulan dibagi 22 hari |
+| Petugas lain | 200.000 sampai 250.000 per hari | Perkiraan [E] |
+| Makan siang dan dua kudapan | 75.000 per orang | Rp 35.000 dan 2 x Rp 20.000, acuan Kaltim |
+| Perlengkapan peserta | 75.000 per orang | `../STANDAR-HARGA.md` |
+| Tempat | 1.250.000 per hari | Perkiraan [E], **cek ke tempat di DIY** |
+| Transpor, pendamping, format bahan, sewa perangkat, penjangkauan, operasional | Lihat Annex 2 | Perkiraan [E] |
+
+Semua harga [E] belum punya penawaran vendor. Prioritas cek: tempat, JBI, konsumsi, dan transpor yang mudah diakses.
+
+Rumus subtotal sudah diperbaiki. Baris contoh sudah diganti.

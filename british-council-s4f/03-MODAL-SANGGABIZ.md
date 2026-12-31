@@ -24,27 +24,30 @@ Profil peserta ini dekat dengan sasaran S4F.
 
 Annex 1 meminta "lessons learned", jadi angka ini bisa dipakai sebagai pelajaran. Alasannya kuat: kelas tatap muka berisi 15 orang dengan akses yang disiapkan sejak awal menjawab hambatan yang kami temukan sendiri.
 
-## 3. Bukti lain
-- TechPath Bojonegoro: 69 peserta, Desember 2025 sampai Maret 2026 (compro slide 17). Angka ini berbeda dari ucapan Plan di rapat teknis (84 diterima), jadi samakan dulu.
-- LingoTalk: pengelolaan 350 lebih kelas bahasa Inggris bisnis (compro slide 28). Sanggabiz mengurus administrasi kelas, bukan mengajar. Jangan ditulis sebagai pengalaman mengajar bahasa Inggris.
-- Compro slide 2 menyebut Sanggabiz melibatkan perempuan dan penyandang disabilitas. `[ISI TIM: jumlah dan contoh]`
+## 3. TechPath Bojonegoro
+Sumber: "Report Akhir TechPath Bojonegoro" di Drive, masih berjudul kerangka. Kontrak 154/Contract/FY26/YPII/CO/XI/2025 atas nama PT Sangga Pelatihan Anda.
+- Tatap muka di BLK Bojonegoro, Desember 2025 sampai Februari 2026, 15 pertemuan. Tim memakai juru bahasa isyarat.
+- 306 pendaftar, 84 lolos administrasi, 69 peserta aktif: 47 perempuan dan 4 penyandang disabilitas (3 tuli dan 1 kurang dengar). Ini menjelaskan beda angka 84 dan 69.
+- Kehadiran rata-rata 78,74 persen. Nilai soft skill 65,00 menjadi 72,67. Kepuasan 4,47 dari 5, dari 43 responden.
+- Pengumpul tugas turun dari 57 menjadi 33 orang. Jumlah pembagian kelas di laporan (28, 26, 16) berbeda satu orang dari total 69.
 
-## 4. Kelengkapan dokumen
-Dicek dari nama berkas di Drive pada 31 Desember 2026. Isinya belum diperiksa, kecuali NIB dan laporan FYEP.
+## 4. Lembaga pelamar: PT Sangga Pelatihan Anda
+Diputuskan tim pada 31 Desember 2026.
+- Berdiri 6 Januari 2025, disahkan 6 Februari 2025. Direktur: Dwi Andi Rohmatika. Komisaris: Priyo Pamungkas dan Yoga Pratama Samsugiharja.
+- Surat amandemen Juli 2026 menunjukkan proyek FYEP (077/Contract/FY26/YPII/CO/IX/2025) juga dijalankan atas nama PT ini, jadi pengalamannya boleh dipakai.
 
-| Dokumen wajib | Status |
+| Dokumen | Status |
 |---|---|
-| Akta dan NIB PT Sangga Bisnis Anda | Ada |
-| Nomor SK AHU | `[ISI TIM: nomor SK Kemenkumham]` |
-| Halaman depan rekening lembaga | Ada berkas "HALAMAN DEPAN BUKU TABUNGAN". Pastikan milik lembaga pelamar, karena ada juga berkas untuk PT Sangga Pelatihan Anda |
-| Laporan keuangan 2025 | Ada |
-| Laporan keuangan 2024 | **Belum ditemukan.** Yang ada hanya gambar SPT 2024 |
-| CV dua fasilitator | Belum ada nama |
-| CV tim inti | `[ISI TIM: nama]` |
-| Surat dukungan organisasi disabilitas | Belum ada. Tidak wajib, tetapi menguatkan nilai jaringan lokal |
-| Kebijakan perlindungan peserta | Belum ditemukan |
+| Akta, SK Kemenkumham, NIB | Ada di Drive |
+| Halaman depan rekening | Ada di folder dokumen PT Sangga Pelatihan Anda. Isinya belum dibuka, jadi cek nama pemiliknya |
+| Laporan keuangan 2025 dan 2026 | **Belum ditemukan.** Yang ada milik PT Sangga Bisnis Anda, tidak boleh dipakai |
+| CV dua fasilitator | Templat siap |
+| CV tim inti | Draf siap, perlu dilengkapi |
+| Surat dukungan organisasi disabilitas | Templat siap. Tidak wajib |
+
+Karena PT berdiri pada 2025, laporan dua tahun berarti 2025 dan 2026. Laporan 2026 bisa berupa laporan manajemen yang belum diaudit, disebut apa adanya.
 
 ## 5. Celah
-1. Porsi disabilitas minimal 50 persen jauh di atas pengalaman FYEP, yaitu 6,4 persen. Mitra organisasi disabilitas menjadi penentu.
-2. Pengalaman FYEP berupa kelas daring. TechPath Bojonegoro bisa menjadi bukti tatap muka. `[ISI TIM: pastikan format dan jumlah peserta]`
-3. Pengalaman di DI Yogyakarta perlu bukti kegiatan komunitas, tidak cukup alamat kantor. Job fair Yogyakarta bisa dipakai.
+1. Penyandang disabilitas di dua proyek berjumlah 34 orang, sedangkan hibah ini meminta 16 dari 30 peserta.
+2. FYEP sebagian besar daring. TechPath menjadi bukti tatap muka.
+3. Bukti komunitas di DIY: 72 peserta FYEP dan job fair di UAD, 5 dan 6 Mei 2026, dengan 28 perusahaan.
