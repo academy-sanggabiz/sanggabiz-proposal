@@ -76,17 +76,21 @@ Cara menerapkan (tafsiran Claude, koreksi bila keliru):
 5. Slide 6 memuat kerangka Define, Design, Deliver, Discuss. `ATURAN-PROPOSAL.md` bagian 1 butir 2 melarang kerangka itu. Untuk proposal PPT, arahan 23 Desember 2026 di atas yang diikuti sampai tim memutuskan lain.
 
 ## Unsur AI di proposal
-Usulan Muchson (Head Academy Sanggabiz), 30 Desember 2026. Kutipan chat, tidak diubah:
+Ditetapkan sebagai standar pada 31 Desember 2026 oleh pengguna akun academy, dari usulan Muchson (Head Academy Sanggabiz) 30 Desember 2026. Kutipan chat, tidak diubah:
 
 > tambahkan bau2 AI ya, ai di setiap langkah kalau emang masuk akal
 > kayaknya itu bisa jadi standart proposal kedepan deh, apapun ada bau AI nya kwwkw
+
+> gak usah dulu, sekarang push semua ke repo ya, dan jadikan standart baru kita
 
 Cara menerapkan (tafsiran Claude, koreksi bila keliru):
 1. Untuk setiap proposal baru, periksa langkah mana yang terbantu AI. Tulis hanya yang masuk akal untuk kegiatan itu.
 2. Pakai satu halaman berisi tiga kolom: langkah, yang dibantu AI, dan yang diperiksa manusia. Lalu masukkan kegiatannya ke silabus.
 3. Tulis cara menjaga data klien dan alat AI yang diizinkan klien. Jangan menjanjikan angka hasil dari AI tanpa dasar.
 4. Bila ada produk yang bisa dicoba, sertakan tautan demo dengan data rekaan. Beri tahu bila bagian AI di demo hanya simulasi.
-5. Contoh: `hino-hmsi/` v2, slide 12, 19, dan 20.
+5. Rujukan isi (slide 9 dan seterusnya): `hino-hmsi/proposal/v2 Proposal Inventory Data Automation - PT HMSI.pptx`. Slide 12 untuk peran AI, slide 13 sampai 18 untuk AI di dalam silabus, slide 19 dan 20 untuk demo. Skripnya `hino-hmsi/_build/build_deck.py`.
+6. Slide 1 sampai 8 tetap diambil dari rujukan Resinda pada bagian "Standar proposal PPT".
+7. Rujukan demo dashboard: `hino-hmsi/demo-dashboard/index.html`. Untuk klien lain, salin ke folder proyeknya lalu ganti isi dan data rekaannya.
 
 ## Gaya silabus yang sudah ada
 Arahan tim, 26 November 2026: **setiap kali diminta membuat silabus, tanyakan dulu gaya mana yang dipakai.** Jangan memilih sendiri. Pilihan saat ini:
