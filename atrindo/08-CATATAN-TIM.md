@@ -1,6 +1,6 @@
 # Catatan tim: PT Atrindo Asia Global, pelatihan manajer
 
-Dibuat 31 Desember 2026. Proposal: `proposal/v1 ...pptx` dan PDF, 26 slide. Slide 1 sampai 8 dari rujukan standar, isi mulai slide 9. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
+Dibuat 31 Desember 2026. Proposal: `proposal/v2 ...pptx` dan PDF, 23 slide. v1 disimpan sebagai arsip dengan skrip `_build/build_deck_v1.py`. Slide 1 sampai 8 dari rujukan standar, isi mulai slide 9. Gaya silabus: B dengan bentuk Tipe 4, dipilih Claude dari permintaan "layout biasanya".
 
 ## Permintaan klien (ditulis apa adanya)
 
@@ -12,39 +12,40 @@ Dibuat 31 Desember 2026. Proposal: `proposal/v1 ...pptx` dan PDF, 26 slide. Slid
 
 Dokumen yang diminta: rincian biaya 2 dan 3 hari dengan yang termasuk dan belum, silabus tujuh topik, profil trainer, dan waktu persiapan. Arahan tim: pakai kerangka dan profil Ibu Dwi Andi (DA), yang menjadi trainer utama.
 
-## Yang perlu diputuskan atau dicek sebelum dikirim
+## Arahan revisi v2 (31 Desember 2026, ditulis apa adanya)
 
-1. **Tarif trainer.** Proposal memakai batas bawah rate card, Rp 60.000.000 per hari. Lihat hitungan pembanding di bawah.
-2. **Fee 10 persen atas tarif trainer.** Fee dikenakan ke semua biaya sesuai `STANDAR-HARGA.md`. Bila rate card sudah memuat keuntungan Sanggabiz, fee cukup dari biaya lain.
-3. **Status PKP Sanggabiz.** Penanda stabilo ada di slide 24 dan 25.
-4. **Asal kota Ibu DA dan fasilitator.** Perjalanan dan penginapan dihitung untuk 2 orang dari Yogyakarta. Bila keduanya di Jakarta, hapus dua baris itu.
-5. **Jadwal Ibu DA** untuk 2 atau 3 hari penuh, dan persetujuannya atas pemetaan tujuh topik ke R.E.A.L.
-6. **Waktu persiapan 4 minggu dan laporan 7 hari kerja** adalah usulan Claude.
-7. **Konsumsi, ruang, dan proyektor** ditulis disediakan Atrindo. Klien belum mengonfirmasi.
+> Harganya 20juta/8 jam offline exclude transportasi, konsumsi, akomodasi. Terus untuk yang PPN kita non PKP jadi dikenakan PPH 0,5%. Buat lebih cantik dong isiannya, ga wordy banget
+
+## Harga v2
+
+| | 2 hari | 3 hari |
+|---|---|---|
+| Rp 20.000.000 per hari (8 jam) | 40.000.000 | 60.000.000 |
+| PPh final 0,5%, di dalam harga | 200.000 | 300.000 |
+
+Tafsiran Claude:
+1. Delapan jam dihitung 09.00 - 17.00 termasuk istirahat.
+2. Modul, sertifikat, dan laporan evaluasi masuk harga, karena arahan hanya mengecualikan transportasi, konsumsi, dan akomodasi.
+3. PPh 0,5 persen ditanggung Sanggabiz dari harga itu, tidak ditambahkan ke tagihan.
+4. Baris fee 10 persen tidak dipakai karena harga ditetapkan tim sebagai paket. Ini berbeda dari `STANDAR-HARGA.md` bagian 2.
+5. Fasilitator pendamping dihapus. Bu DA mengajar sendiri.
+
+## Dicek sebelum dikirim
+
+1. **PPh final 0,5 persen.** Menurut ringkasan pencarian berita Juni 2026, PP 20 Tahun 2026 mengeluarkan PT biasa dari tarif ini. PT yang terdaftar sebelumnya boleh memakai sampai jangka waktunya habis. Teks peraturan belum dibaca. Cek ke bagian pajak apakah Sanggabiz masih berhak.
+2. Jadwal Bu DA, dan persetujuannya atas penempatan tujuh topik ke R.E.A.L.
+3. Waktu persiapan 4 minggu dan laporan 7 hari kerja adalah usulan Claude.
+4. Ruang dan proyektor ditulis di luar harga karena acara di kantor Atrindo. Klien belum mengonfirmasi.
 
 ## Daftar cek klaim
 
 1. Bidang usaha Atrindo (pengendalian hama) berasal dari ringkasan pencarian profil Glints dan JobStreet, 31 Desember 2026. Halamannya belum dibuka langsung.
-2. Angka 400+ proyek, 100+ organisasi, 50+ korporasi, foto, keterangan foto, dan testimoni diambil dari Rate Card 2026. Slide 8 menyebut "Other 200 Clients", sedangkan rate card "100 Clients". Samakan bila perlu.
-3. Rate card menyebut nama dan fungsi keempat bagian R.E.A.L. Penempatan tujuh topik ke bagian itu adalah susunan Claude.
-4. Modul Future Market dan Risk Management tidak tercantum sebagai topik di rate card. Materinya perlu disiapkan khusus.
+2. Angka 400+, 100+, 50+, foto, dan testimoni diambil dari Rate Card 2026. Testimoni dikutip satu kalimat utuh.
+3. Slide 8 menyebut "Other 200 Clients", sedangkan rate card "100 Clients". Samakan bila perlu.
+4. Future Market dan Risk Management tidak tercantum sebagai topik di rate card. Materinya perlu disiapkan khusus.
 5. Isi lembar rencana 90 hari adalah rekaan dan sudah diberi keterangan.
-
-## Hitungan internal
-
-| Uraian | 2 hari | 3 hari |
-|---|---|---|
-| Biaya langsung | 137.195.000 | 201.795.000 |
-| Fee 10 persen | 13.719.500 | 20.179.500 |
-| Total sebelum PPN | 150.914.500 | 221.974.500 |
-| Total dengan PPN 11 persen | 167.515.095 | 246.391.695 |
-
-Untuk 7 peserta, total sebelum PPN sekitar Rp 21,6 juta per orang (2 hari) dan Rp 31,7 juta per orang (3 hari).
-
-Pembanding bila honor trainer memakai standar bagian 4A, Rp 1.000.000 per jam dan 6 jam per hari: total sebelum PPN menjadi Rp 32.114.500 (2 hari) dan Rp 43.774.500 (3 hari). Klien belum menyebut pagu. Tanyakan kisaran anggarannya sebelum mengirim angka.
-
-Dasar tarif di luar rentang: rate card resmi trainer. Rate card tidak memuat tarif 3 hari, jadi dihitung tiga kali tarif harian. Baris lain memakai rentang `STANDAR-HARGA.md` bagian 4 dan log Modernpreneur v12 untuk perjalanan dan penginapan [E].
+6. Ikon dari Lucide, lisensi ISC, bebas dipakai komersial.
 
 ## Cara membuat ulang
 
-Jalankan `node atrindo/_build/render_lembar.js`, lalu `python3 atrindo/_build/build_deck.py`.
+Jalankan `node atrindo/_build/render_lembar.js` dan `node atrindo/_build/render_ikon.js`, lalu `python3 atrindo/_build/build_deck.py`.

@@ -16,6 +16,7 @@ Aturan yang diturunkan (tafsiran Claude, koreksi bila keliru). Bagian ini mendah
 6. **Alat dan media ditulis umum.** Sebut benda yang dipakai di ruangan: penutup mata, kartu, kertas plano, spidol, stiker, pengatur waktu, ponsel peserta. Jangan mencampur dengan slide atau nama berkas aset, dan jangan merujuk ke lampiran.
 7. **Meyakinkan lewat gambaran perubahan.** Tunjukkan kondisi sekarang dan kondisi yang dituju, cara mengukur hasil dengan bahasa sederhana, dan batas yang jujur. Hindari tabel teknis yang panjang.
 8. Panjang yang wajar untuk pelatihan satu hari dengan pendampingan: sekitar 10 sampai 12 halaman termasuk sampul.
+9. **Slide proposal PPT dibuat visual dan hemat kata** (arahan tim, 31 Desember 2026, proposal Atrindo). Kutipan, tidak diubah: "Buat lebih cantik dong isiannya, ga wordy banget". Penerapan: satu ikon dan satu frasa per butir, jadwal sebagai balok waktu, modul sebagai kartu tiga langkah, foto kegiatan asli. Contoh: `atrindo/_build/build_deck.py`.
 
 Contoh penerapan: `aqiqah-alkautsar/proposal/v1 Proposal Training CS Closing - Aqiqah Al Kautsar.docx` dan kartu saku di `aqiqah-alkautsar/aset/`.
 
