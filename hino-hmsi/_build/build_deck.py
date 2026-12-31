@@ -26,7 +26,7 @@ TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-ru
 ASSET = os.path.join(ROOT, "hino-hmsi", "_build", "assets")
 ISI = os.path.join(ROOT, "hino-hmsi", "_build", "isi-sementara.pptx")
 OUT = os.path.join(ROOT, "hino-hmsi", "proposal",
-                   "v3 Proposal Inventory Data Automation - PT HMSI.pptx")
+                   "v4 Proposal Inventory Data Automation - PT HMSI.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -585,31 +585,52 @@ for i, (a, b) in enumerate([("Yang langsung terlihat", "Depo dengan stok terlalu
     kotak(s, gx, 1.85 + i * 1.6, 12.67 - gx, 1.5, [(a, 12.5, "15908F", True), (b, 11, "222222", False)],
           "F2F8F9", "C9D3D8", anchor=MSO_ANCHOR.MIDDLE, pad=0.18)
 
-# ---------------- 21. trainer
-s = halaman("TRAINER YANG MENDAMPINGI TIM HMSI", "Dua trainer analisis data, didukung trainer yang berpengalaman di operasional dan analitik digital.")
-TR = [("trainer-muchson", "Muhammad Muchson Attoyibi", "SME Data Analyst",
-       ["5+ tahun memimpin program pelatihan dan proyek pendidikan nasional", "Memfasilitasi 20+ program bagi 1.500+ peserta",
-        "Tingkat kelulusan 97% dan skor kepuasan 4,9 dari 5"], "Memandu training dan menyusun data model"),
-      ("trainer-amanatul", "Amanatul Amriyah", "SME Data Analyst",
-       ["5+ tahun di analisis data lintas industri", "Menangani 20+ klien, termasuk analisis data transaksi",
-        "Menguasai Python, SQL, dan Power BI"], "Membangun query, KPI, dan dashboard bersama tim"),
-      ("trainer-dwi-andi", "Dwi Andi Rohmatika", "SME Soft Skill",
-       ["13+ tahun memimpin operasi, layanan pelanggan, dan produk", "Mengelola transaksi besar dan tim lintas fungsi",
-        "Pelatih leadership dan komunikasi"], "Menghubungkan KPI dengan kebutuhan operasional"),
-      ("trainer-yoga", "Yoga Pratama Samsugiharja", "SME Digital Marketing",
-       ["10+ tahun memimpin strategi digital", "Menaikkan transaksi 23% lewat segmentasi machine learning",
-        "Pelatih digital marketing, SEO, dan analitik"], "Mendampingi penggunaan AI dan cara membaca dashboard")]
-for i, (f_, nama, sme, butir, peran) in enumerate(TR):
-    x = 0.67 + i * 3.06
-    kotak(s, x, 1.85, 2.82, 4.6, latar="FFFFFF", garis="C9D3D8")
-    s.shapes.add_picture(os.path.join(ASSET, f_ + ".png"), Inches(x + 0.76), Inches(1.98), Inches(1.3))
-    text(s, x - 0.05, 3.32, 2.92, 0.3, nama, 11, "13314F", True, "Montserrat")
-    text(s, x + 0.05, 3.6, 2.72, 0.26, sme, 10.5, "15908F", True)
-    kotak(s, x + 0.05, 3.9, 2.72, 1.6, [("•  " + b, 10.5, "222222", False) for b in butir])
-    kotak(s, x + 0.12, 5.55, 2.58, 0.8, [("Peran di program ini", 9.5, "15908F", True), (peran, 10.5, "13314F", True)],
-          "D7ECEC", anchor=MSO_ANCHOR.MIDDLE)
+# ---------------- 21-22. trainer, dari CV yang dikirim 31 Desember 2026
+TR = [
+    ("TRAINER EXCEL, DATA, DAN AI", "Dua trainer yang memandu peserta mengolah data sampai menjadi dashboard.", [
+        ("trainer-muchson", "Muhammad Muchson Attoyibi", "Trainer Excel dan AI untuk pekerjaan",
+         "Memandu training dan pemakaian AI di setiap modul",
+         ["Mengajar Microsoft Excel dan Google Sheets di Alterra Academy",
+          "Memandu 20+ program pelatihan untuk lebih dari 1.500 peserta",
+          "Mengelola 400+ peserta Kampus Merdeka, kelulusan 97%, kepuasan 4,9 dari 5",
+          "Mengajar pemakaian AI untuk HR, manajemen proyek, dan produktivitas"],
+         "Excel, pengolahan data, AI, kurikulum", "S2 Pendidikan Kejuruan, Universitas Negeri Malang"),
+        ("trainer-amanatul", "Amanatul Amriyah", "Data scientist, Excel dan Power BI",
+         "Membangun query, data model, dan KPI bersama tim inti",
+         ["Data scientist di Angusta Systems (Sydney), Delta Dunia Makmur, dan Aisensum",
+          "Mencari pola dan kejanggalan di data keuangan dan transaksi untuk audit",
+          "Menganalisis data transaksi 20+ klien dari berbagai industri",
+          "Mengambil dan membersihkan data dari beberapa sumber saat magang di Telkom Indonesia"],
+         "Excel, Power BI, SQL, Python", "S1 Matematika, IPB University")]),
+    ("TRAINER KPI DAN OPERASIONAL", "Dua trainer yang membantu dashboard sesuai dengan cara kerja dan keputusan sehari-hari.", [
+        ("trainer-yoga", "Yoga Pratama Samsugiharja", "Konsultan analisis data dan perbaikan proses",
+         "Mendampingi definisi KPI dan cara membaca dashboard",
+         ["Menyusun ukuran KPI dan menilai 364 program kemitraan Pemerintah Kota Yogyakarta",
+          "Memperbaiki efisiensi kerja di PT Pupuk Iskandar Muda dengan Lean Six Sigma",
+          "Membuat model prioritas kunjungan wajib pajak untuk BPKAD Kota Yogyakarta",
+          "Memimpin pertumbuhan 16 kota di GoTo, 2018 sampai 2023"],
+         "Lean Six Sigma, SQL, BigQuery, Python", "S1 Manajemen, Universitas Gadjah Mada"),
+        ("trainer-dwi-andi", "Dwi Andi Rohmatika", "Praktisi operasional dan soft skill",
+         "Menghubungkan dashboard dengan kebutuhan operasional",
+         ["13+ tahun memimpin operasi, layanan pelanggan, dan pengembangan produk",
+          "Mengelola ratusan ribu interaksi pelanggan dan menjaga mutu layanan",
+          "Memimpin tim lintas fungsi dengan transaksi berskala besar",
+          "Melatih leadership, komunikasi, dan kesiapan kerja"],
+         "Operasional, leadership, komunikasi", None)])]
+for judul, sub, dua in TR:
+    s = halaman(judul, sub)
+    for i, (f_, nama, bidang, peran, butir, ahli, didik) in enumerate(dua):
+        y = 1.85 + i * 2.37
+        kotak(s, 0.67, y, 12.0, 2.22, latar="FFFFFF", garis="C9D3D8")
+        s.shapes.add_picture(os.path.join(ASSET, f_ + ".png"), Inches(0.87), Inches(y + 0.26), Inches(1.7))
+        kotak(s, 2.7, y + 0.14, 3.2, 1.05, [(nama, 13.5, "13314F", True), (bidang, 11, "15908F", True)], pad=0.05)
+        kotak(s, 2.75, y + 1.2, 3.1, 0.82, [("Peran di program ini", 9.5, "15908F", True), (peran, 10.5, "13314F", True)],
+              "D7ECEC", anchor=MSO_ANCHOR.MIDDLE)
+        kotak(s, 6.05, y + 0.14, 4.2, 1.95, [("Pengalaman", 11, "15908F", True)] + [("•  " + b_, 10.5, "222222", False) for b_ in butir])
+        kotak(s, 10.3, y + 0.14, 2.3, 1.95, [("Keahlian", 11, "15908F", True), (ahli, 10.5, "222222", False)]
+              + ([("Pendidikan", 11, "15908F", True), (didik, 10.5, "222222", False)] if didik else []))
 
-# ---------------- 22. yang didapat
+# ---------------- 23. yang didapat
 cards("YANG DIDAPAT PT HMSI", "Semua berkas kerja diserahkan dalam bentuk yang bisa diedit.",
       [("Untuk seluruh peserta", ["Asesmen awal untuk melihat kebutuhan tiap orang", "Modul cetak dan file latihan dua hari",
                                   "Query dan dashboard buatan sendiri", "Contoh permintaan ke AI untuk pekerjaan inventory", "Sertifikat elektronik"]),
@@ -619,7 +640,7 @@ cards("YANG DIDAPAT PT HMSI", "Semua berkas kerja diserahkan dalam bentuk yang b
                                  "Panduan pengguna dan dokumen teknis", "Laporan uji terima, pencocokan ERP, dan daftar isu"])],
       ["Tim pelaksana. ", "Empat trainer Sanggabiz dan satu manajer proyek yang mengatur jadwal, data, serta pelaporan."])
 
-# ---------------- 23. ukuran keberhasilan
+# ---------------- 24. ukuran keberhasilan
 s = halaman("CARA KITA MELIHAT KEBERHASILAN",
             "Ukuran dan kriteria penerimaan mengikuti TNA HMSI bagian 11 dan 13. Target final disepakati setelah waktu kerja dan kualitas data awal diketahui.")
 tabel(s, 0.67, 1.85, [2.3, 2.35, 3.1], ["Yang dilihat", "Tanda berhasil", "Cara memeriksa"], [
@@ -640,7 +661,7 @@ catatan(s, 5.75, "Batas yang perlu diketahui. ",
         "Hasil tiap modul bergantung pada ketersediaan dan konsistensi data sumber. Bila ada kolom yang belum tersedia, "
         "kami mencatatnya di Hari 3 dan membahas pilihannya dengan process owner.", 0.75)
 
-# ---------------- 24. anggaran
+# ---------------- 25. anggaran
 GRUP = [
     ("Persiapan", [("Manajer proyek: koordinasi, jadwal, dan pelaporan", 0.75, "orang-bulan", 8_000_000),
                    ("Pemeriksaan contoh data ERP dan definisi KPI", 2, "orang-hari", 2_000_000),
@@ -700,7 +721,7 @@ set_text(find(s, "TextBox 22"), ["Disediakan HMSI",
 set_text(find(s, "TextBox 24"), "Konsumsi dan penginapan tidak termasuk. Transport dihitung dari sekitar Jakarta dan Tangerang. "
          "Penambahan modul di luar delapan modul TNA dihitung terpisah.")
 
-# ---------------- 25. langkah berikutnya
+# ---------------- 26. langkah berikutnya
 cards("LANGKAH BERIKUTNYA", "Agar tiga hari live project dipakai untuk membangun, data perlu siap sebelum Hari 1.",
       [("Yang kami perlukan dari HMSI", ["Daftar report ERP dan contoh filenya, idealnya 3 - 6 bulan, dengan data sensitif disamarkan",
                                          "Definisi resmi aging, excess, slow moving, stock month, fill rate, dan availability",

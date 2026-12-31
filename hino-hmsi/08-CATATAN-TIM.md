@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v3 ...pptx` dan PDF (31 Desember 2026). Versi v1 dan v2 disimpan, skripnya `_build/build_deck_v1.py` dan `_build/build_deck_v2.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v4 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v3 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v3.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -12,7 +12,7 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 
 ## Daftar isian sebelum dikirim
 
-1. Konfirmasi kesediaan empat trainer dan pembagian peran di slide 21.
+1. Konfirmasi kesediaan empat trainer dan pembagian peran di slide 21 dan 22. CV Dwi Andi Rohmatika belum diterima.
 2. Termin pembayaran dan masa berlaku penawaran. Belum ditulis di proposal.
 3. Tanggal pelaksanaan. TNA tidak menyebutnya.
 4. Bagikan demo dashboard dari halamannya di claude.ai supaya bisa dibuka tanpa akun Sanggabiz, lalu coba tautannya di jendela privat. Selama belum dibagikan, tautan di slide 19 hanya terbuka untuk pemilik akun.
@@ -68,6 +68,17 @@ Tafsiran Claude, koreksi bila keliru:
 4. Transport menjadi baris terpisah di anggaran: empat orang x 2 hari training, dua orang x 3 hari live project, dan dua orang di sesi akhir, jadi 16 orang-hari. Konsumsi dari HMSI. Penginapan tidak termasuk.
 
 Yang mungkin ditanyakan klien: trainer training Rp 20.000.000 per hari, sedangkan trainer live project Rp 2.000.000 per hari. Siapkan penjelasannya, misalnya training diisi empat trainer dan mencakup 20 peserta.
+
+## Perubahan v4, 31 Desember 2026
+
+Pengguna mengirim CV Amanatul Amriyah, Yoga Pratama Samsugiharja, dan Muhammad Muchson Attoyibi, dengan pesan (tidak diubah): "Ini CV trainernya, bisa di generate ulang dari data di atas". CV tidak disimpan di repo karena memuat nomor telepon, surel, dan alamat.
+
+1. Profil trainer menjadi dua slide (21 dan 22). Semua butir berasal dari CV, kecuali Dwi Andi Rohmatika yang memakai PDF profil sebelumnya.
+2. Sebutan bidang diganti dari label PDF (SME Data Analyst, SME Digital Marketing) menjadi sebutan yang sesuai isi CV dan kebutuhan HMSI.
+3. Peran diubah dari v3: Muchson memegang AI karena CV-nya memuat pelatihan AI. Yoga memegang KPI karena CV-nya memuat penyusunan KPI dan Lean Six Sigma. Pembagian ini usulan Claude.
+4. Ketiga CV tidak menyebut Power Query, data ERP, atau inventory suku cadang. Yang ada: Excel (Muchson dan Amanatul) dan Power BI (Amanatul). Bila klien bertanya, jawab sesuai kenyataan.
+5. CV Amanatul mencatat pengalaman sampai 2024. Tambahkan kegiatan setelah itu bila ada.
+6. Anggaran tidak berubah dari v3.
 
 ## Hitungan internal
 
