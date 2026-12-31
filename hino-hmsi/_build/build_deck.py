@@ -26,7 +26,7 @@ TPL = os.path.join(ROOT, "reference", "format-standar", "05-silabus-satu-hari-ru
 ASSET = os.path.join(ROOT, "hino-hmsi", "_build", "assets")
 ISI = os.path.join(ROOT, "hino-hmsi", "_build", "isi-sementara.pptx")
 OUT = os.path.join(ROOT, "hino-hmsi", "proposal",
-                   "v7 Proposal Inventory Data Automation - PT HMSI.pptx")
+                   "v8 Proposal Inventory Data Automation - PT HMSI.pptx")
 
 prs = Presentation(TPL)
 REF = list(prs.slides)
@@ -638,6 +638,37 @@ for sl in akhir_prs.slides:
                 for r in p.runs:
                     if DEMO[8:] in r.text:
                         r.hyperlink.address = DEMO
+# slide framework: empat tahap disusun ulang menjadi baris sejajar (arahan pengguna 31 Desember 2026)
+fw = akhir_prs.slides[5]
+for sh in list(fw.shapes):
+    if sh.shape_type == 6 and any(g.has_text_frame and g.text_frame.text.startswith("the Knowledge") for g in sh.shapes):
+        sh._element.getparent().remove(sh._element)
+    elif sh.has_text_frame and "continuous learning" in sh.text_frame.text:
+        for p in list(sh.text_frame.paragraphs)[1:]:
+            p._p.getparent().remove(p._p)
+        sh.height = Inches(1.5)
+for i, (kata, ket) in enumerate([("Define", "the Knowledge Gap"), ("Design", "the Tailored Curriculum"),
+                                 ("Deliver", "the Breakthrough Training"), ("Discuss", "the Improvement Post-Training")]):
+    y = 7.05 + i * 0.92
+    for x, w_, isi, warna, latar, tebal in ((0.98, 1.95, kata, "145B78", "FFFFFF", True), (3.03, 5.2, ket, "FFFFFF", "145B78", False)):
+        b = fw.shapes.add_shape(MSO_SHAPE.RECTANGLE, Inches(x), Inches(y), Inches(w_), Inches(0.78))
+        b.fill.solid()
+        b.fill.fore_color.rgb = RGBColor.from_string(latar)
+        b.line.fill.background()
+        b.shadow.inherit = False
+        tf = b.text_frame
+        tf.vertical_anchor, tf.word_wrap = MSO_ANCHOR.MIDDLE, True
+        tf.margin_left = Inches(0.22)
+        r = tf.paragraphs[0].add_run()
+        tf.paragraphs[0].alignment = PP_ALIGN.LEFT
+        r.text, r.font.size, r.font.bold, r.font.name = isi, Pt(22), tebal, "Inter"
+        r.font.color.rgb = RGBColor.from_string(warna)
+# slide 4 (Why We Exist) dan 5 (Impact Progress) tidak dipakai di proposal ini
+daftar = akhir_prs.slides._sldIdLst
+for el in list(daftar)[3:5]:
+    akhir_prs.part.drop_rel(el.get(qn("r:id")))
+    daftar.remove(el)
+n = len(daftar)
 akhir_prs.save(OUT)
 os.remove(ISI)
 print("tersimpan:", OUT, "slide", n, "langsung", rp(total), "total", rp(akhir))

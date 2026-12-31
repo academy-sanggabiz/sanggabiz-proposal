@@ -1,6 +1,6 @@
 # Catatan tim: PT Hino Motors Sales Indonesia, Inventory Data Automation & Dashboard Development
 
-Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v7 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v6 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v6.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
+Dibuat 30 Desember 2026. Proposal terbaru: `proposal/v8 ...pptx` dan PDF (31 Desember 2026). Versi v1 sampai v7 disimpan, skripnya `_build/build_deck_v1.py` sampai `_build/build_deck_v7.py`. Sumber: TNA HMSI, 8 halaman, dikirim pengguna lewat chat. Berkas TNA tidak disimpan di repo karena repo ini publik dan TNA memuat nomor telepon serta surel kontak klien.
 
 Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 12 MB karena slide pembuka memuat foto.
 
@@ -12,7 +12,7 @@ Batas ukuran file penawaran dari HMSI adalah 5 MB. Kirim PDF. File pptx sekitar 
 
 ## Daftar isian sebelum dikirim
 
-1. Konfirmasi kesediaan Muchson dan Yoga sebagai pengajar, serta peran Amanatul dan Dwi Andi sebagai pendukung (slide 19).
+1. Konfirmasi kesediaan Muchson dan Yoga sebagai pengajar, serta peran Amanatul dan Dwi Andi sebagai pendukung (slide 17).
 2. Termin pembayaran dan masa berlaku penawaran. Belum ditulis di proposal.
 3. Tanggal pelaksanaan. TNA tidak menyebutnya.
 4. Bagikan demo dashboard dari halamannya di claude.ai supaya bisa dibuka tanpa akun Sanggabiz, lalu coba tautannya di jendela privat. Selama belum dibagikan, tautan di slide 19 hanya terbuka untuk pemilik akun.
@@ -111,6 +111,14 @@ Arahan: copywriting ditulis ulang karena bahasanya terasa buatan AI dan aneh. Ku
 1. Semua teks slide 9 sampai 23 dan subjudul sampul ditulis ulang. Istilah mengikuti TNA HMSI: data cleaning, data model, Key User, UAT, rekonsiliasi.
 2. Susunan slide, cakupan, dan harga sama dengan v6. Nama beberapa baris anggaran disesuaikan.
 3. Slide 2 sampai 8 tidak diubah karena berasal dari rujukan standar. Ada salah ketik bawaan di sana: "Recruitmen", "Orang-di Indonesia", "Asessment", "Improvment", dan "Goverment".
+
+## Perubahan v8, arahan pengguna 31 Desember 2026
+
+Kutipan chat, tidak diubah: "Halaman 4-5 dicut aja, terus itu yang bagian framework bagian define, design, deliver, dan discuss di rapiin lagi sampingannya. Apakah itu gambar?"
+
+1. Slide "Why We Exist" dan "Impact Progress" dibuang. Jumlah slide menjadi 21, dan semua nomor setelah slide 3 maju dua.
+2. Empat tahap di slide Framework (sekarang slide 4) disusun ulang menjadi baris sejajar yang bisa diedit. Lingkaran Cambridge tetap gambar dari rujukan.
+3. Berlaku untuk proposal HMSI saja. Rujukan standar slide 1 sampai 8 belum diubah.
 
 ## Hitungan internal
 
